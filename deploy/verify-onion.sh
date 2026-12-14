@@ -14,7 +14,7 @@ echo "onion: $ONION"
 
 TD=$(mktemp -d)
 trap 'pkill -f "DataDirectory $TD" 2>/dev/null; rm -rf "$TD"' EXIT
-tor --DataDirectory "$TD" --SocksPort 19099 --Log "err" --RunAsDaemon 1
+tor --ignore-missing-torrc -f /dev/null --DataDirectory "$TD" --SocksPort 19099 --Log "err" --RunAsDaemon 1
 for i in $(seq 1 30); do
   curl -s --socks5-hostname 127.0.0.1:19099 -o /dev/null https://check.torproject.org/ && break || sleep 2
 done
