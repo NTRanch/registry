@@ -1,10 +1,10 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-14T20:25:01Z",
+  "generated_at": "2026-12-14T20:49:23Z",
   "census_tool": "firsthand frontmatter census by the registry lane",
   "seed": "initial seed, 2026-12-14 — every custom skill whose frontmatter of record carries content_label nsfw or nsfw-pure",
-  "amended": "2026-12-14 — unlabelled-residual joins: 9 skills classified from SKILL.md content by the unlabelled-server-audit lane (record: unlabelled-server-audit-20261214) under the NTRanch-origin default rule; local-mature-avatar-pipeline held for an Owner ruling"
+  "amended": "2026-12-14 — unlabelled-residual joins: 9 skills classified from SKILL.md content by the unlabelled-server-audit lane (record: unlabelled-server-audit-20261214) under the NTRanch-origin default rule; local-mature-avatar-pipeline held for an Owner ruling; 2026-12-14 — Q-2 resolved: the Owner ruled local-mature-avatar-pipeline nsfw (12:45 PT); the skill was stamped at the source (content_label: nsfw) and joined by the mature-avatar-join lane (record: mature-avatar-join-20261214) — skill index 59 → 60"
  },
  "skills": [
   {
@@ -195,6 +195,13 @@
    "content_label": "nsfw",
    "description": "The Lovense API contract for Strobe (the HYPNOSYNC mod / the original Strobe product): the published API families and which one Strobe uses, the Game Mode LAN transport behind the plugin's Lovense bridge, pattern design, toy discovery, ports-as-config, and the full contract tables in references/API-REFERENCE.md. Use when building, reviewing, or debugging any Lovense integration for Strobe, or for any question about what the Lovense APIs can and cannot do.",
    "entry": "/registry/skills/v1/local-lovense-api.json"
+  },
+  {
+   "name": "local-mature-avatar-pipeline",
+   "dir_name": "local-mature-avatar-pipeline",
+   "content_label": "nsfw",
+   "description": "Build mature-appearance full-body sprite variants with Aseprite-native Lua: write and gate the Lua helpers first, trial on one character with pixel-identical round-trip and adversarial cases, compare honestly against the reference implementation with pixel-diff stats, and run the fleet only after explicit user approval. Trigger when the Owner asks for mature variants of the Light Show companions or to run/extend the mature pipeline.",
+   "entry": "/registry/skills/v1/local-mature-avatar-pipeline.json"
   },
   {
    "name": "local-mesmer",
