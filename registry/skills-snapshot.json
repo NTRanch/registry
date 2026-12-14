@@ -1,9 +1,10 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-14T20:11:32Z",
+  "generated_at": "2026-12-14T20:25:01Z",
   "census_tool": "firsthand frontmatter census by the registry lane",
-  "seed": "initial seed, 2026-12-14 — every custom skill whose frontmatter of record carries content_label nsfw or nsfw-pure"
+  "seed": "initial seed, 2026-12-14 — every custom skill whose frontmatter of record carries content_label nsfw or nsfw-pure",
+  "amended": "2026-12-14 — unlabelled-residual joins: 9 skills classified from SKILL.md content by the unlabelled-server-audit lane (record: unlabelled-server-audit-20261214) under the NTRanch-origin default rule; local-mature-avatar-pipeline held for an Owner ruling"
  },
  "entries": [
   {
@@ -800,6 +801,150 @@
    "content_bytes": 11887,
    "content_label": "nsfw",
    "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-animation-grammar-atlas",
+   "dir_name": "local-animation-grammar-atlas",
+   "home": "custom-skills",
+   "description": "Extract an animation-grammar atlas from screened reference clips and score an original recreation against it: the Danbooru metadata route (full JSON, surrogate-only, paced), byte- exact download verification against post metadata, the measure.py motion pipeline (frame-diff series, autocorrelation dominant cycle, FFT phase-correlation camera class, with its stated limits as law), three-beat face-state reads in the F-code language, the per-clip atlas artifact and exact counts, and the beat_eval.py E1-E8 CV battery a recreation is gated against, with its self-test and calibration discipline. Lane: NTRanch RE; all reference material is Tier A ANALYSIS ONLY. Use when building or extending a reference atlas, measuring a clip's motion/camera/ expression grammar, or scoring a recreation beat. Trigger keywords: grammar extraction, motion grammar, atlas, beat eval, autocorrelation cycle, phase correlation camera, recreation reference. Also carries the long-form limited-animation grammar harvested from the hentai video corpus (§14: episode-scale holds, reaction-cut cycle, internal cutaway insert, state-change face arc).",
+   "version": "ee67ec064a0a",
+   "content_sha256": "ee67ec064a0acc5ab18727e38857eb847839d8ed2c0a98d80a8792c28b6bf27f",
+   "content_bytes": 72215,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-doujin-corpus",
+   "dir_name": "local-doujin-corpus",
+   "home": "custom-skills",
+   "description": "Build and govern the estate's hypnosis/mind-control doujin corpus: census a source listing, screen every work fail-closed for adult coding, extract facial expressions, dialogue, and plot devices from cleared works into per-work corpus files, register genuinely new expressions as candidate face codes, and tier every work honestly for provenance (analysis corpus vs training-cleared). Reuses the legal NSFW scraper's canonical blocklist screen and manifest discipline rather than forking them. Use when censusing or extracting from doujin listings (doujins.com or a successor source), screening a work for the corpus, writing or checking corpus files, or deciding what corpus material may feed LoRA / fine-tuning work. Trigger keywords: doujin corpus, hypnosis doujin, mind control tag, expression inventory, dialogue corpus, plot devices, corpus screen, new faces, danbooru, animated works, animation atlas.",
+   "version": "a796e2222aee",
+   "content_sha256": "a796e2222aee419b6a808b5aacc7d41b352f4e9d8bf8a889565119369fee3df3",
+   "content_bytes": 23894,
+   "content_label": "nsfw-pure",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-hypno-technique",
+   "dir_name": "local-hypno-technique",
+   "home": "custom-skills",
+   "description": "Author estate-original hypnosis audio for Torogao under the NTRanch/adult lane: the studied Bambi-genre corpus and its confidence discipline, SSB-AM subliminal encoding (T1/T2), layered-track construction (T3-T5), induction/session script architecture (T6), Addition D production law, and the named Torogao build gaps. Use when authoring a hypnosis session, encoding or verifying a subliminal layer, structuring an induction script, or planning hypno-track bindings. Trigger keywords: hypnosis authoring, subliminal encode, SSB-AM, binaural session, induction script, Addition D, hypno track.",
+   "version": "c8e78186d18d",
+   "content_sha256": "c8e78186d18d1bb78611c16c5627c820f1a31f7414b509ba15233ba1b626591b",
+   "content_bytes": 14288,
+   "content_label": "nsfw-pure",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-lovense-api",
+   "dir_name": "local-lovense-api",
+   "home": "custom-skills",
+   "description": "The Lovense API contract for Strobe (the HYPNOSYNC mod / the original Strobe product): the published API families and which one Strobe uses, the Game Mode LAN transport behind the plugin's Lovense bridge, pattern design, toy discovery, ports-as-config, and the full contract tables in references/API-REFERENCE.md. Use when building, reviewing, or debugging any Lovense integration for Strobe, or for any question about what the Lovense APIs can and cannot do.",
+   "version": "dd93a8c4cda8",
+   "content_sha256": "dd93a8c4cda8d2ca011f579269b12dd65a0cfad61cbf3e3378f2644c70ffcc10",
+   "content_bytes": 15036,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-nsfw-face-states",
+   "dir_name": "local-nsfw-face-states",
+   "home": "custom-skills",
+   "description": "Specify NSFW character faces deterministically: the face-state taxonomy for the NTRanch/adult lane (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly, plus the 2026-11-29 corpus extensions: trance spiral/vacant, corpus peak, defiance, compelled shock, gagging) broken into eight measurable channels (lids, iris, pupils, brows, mouth, surface, fluid, gaze) with numeric target bands per state, the Owner's standing face laws (pupils stay visible when rolled, tears mean crying, the wink trap, the fear trap, set differentiation), and the proven Illustrious/WAI generation recipes per state. Use when generating, re-rolling, or reviewing adult-lane faces for Strobe, Torogao, Hands-On, or MoonDeep characters, when a face reads wrong (winking, crying, scared, samey), or when codifying a new expression for a cast member. Verification and candidate selection live in the companion skill local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions. Also carries the S0–S4 vocalization staging surface (references/ VOCALIZATION-STAGING.md): the vox.* / sfx.* sound catalogue staged on the same scale as the faces, the vocal-profile tuning curves, and the vox × sfx layering law. Trigger keywords: vocalization, vox, moan staging, stage-graded vocal, SFX stage curves, vocal profile, intensity curve.",
+   "version": "0230000dcb08",
+   "content_sha256": "0230000dcb08307bb63eb1b48419a238c1b04783266997fce12698eed7ea47cd",
+   "content_bytes": 76819,
+   "content_label": "nsfw-pure",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-opennsfw-library",
+   "dir_name": "local-opennsfw-library",
+   "home": "custom-skills",
+   "description": "Govern the OpenNSFW audio library (SFX pack + voice pack) for the NTRanch/adult lane: the pack terms operationalized (attribution, no-repackaging, no AI likeness replication, per-file CC checks on Freesound-sourced files), the staged primo voice-pack tree and how to pull a clip from it into a project manifest, the ingest procedure and catalog schema for new packs, and the trigger + seed spec for graduating the library into an NTRanch MCP. Use when pulling OpenNSFW primitives for comped audio assembly or reaction-engine assets, ingesting an OpenNSFW pack, checking whether an adult SFX/voice clip may ship, or when the MCP build is commissioned. Trigger keywords: OpenNSFW, OpenNSFWSP, NSFW sound pack, voice pack, adult SFX library, audio primitives, per-file CC check, NTRanch audio.",
+   "version": "ccb88e542244",
+   "content_sha256": "ccb88e542244b213de78a9c5dbc7d9b6756a2420e4f6eb0f514e8045e09b945c",
+   "content_bytes": 16113,
+   "content_label": "nsfw-pure",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-remake-a-game",
+   "dir_name": "local-remake-a-game",
+   "home": "custom-skills",
+   "description": "Run one D-1563 rebuild: take an NTRanch game — an original jam title or a Lane D study target — to native Linux + Android, Rust, English, with systems/play parity against its oracle. Covers population sort and rung verification, the R0 consolidation audit, spec assembly under the grade vocabulary, the D-1560 translation inventory, parity-checklist + obligations-ledger construction, the S4/S5 build anatomy and Android route, the G1–G10 gate set with the planted-error control protocol, and the lessons close-out that feeds skills and MCP tooling. Doctrine lives in the programme PIPELINE.md; this skill is the procedure. Use when starting, staging, or gating a D-1563 rebuild run; writing a wave brief; consolidating an S5-lineage title; or closing out a rebuilt title. Trigger keywords: remake a game, D-1563 run, wave brief, rebuild pipeline, parity checklist, obligations ledger.",
+   "version": "0f8be3405d76",
+   "content_sha256": "0f8be3405d762f308b2750612bc29efc6b841628948952fe7422da58ca65da0c",
+   "content_bytes": 18043,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-smutbase-census",
+   "dir_name": "local-smutbase-census",
+   "home": "custom-skills",
+   "description": "Census and dereference one SmutBase collection in two phases: a registry that is only a title/position index, then a per-project dereference that produces the verified record (files with sizes, licence string, downloads) keyed by a UUID copied character-for-character from the live listing href. Screening and tiering are computed locally afterwards, never taken from the source. Use when censusing or dereferencing the SmutBase \"NSFW Blender\" collection, correcting a registry UUID, or preparing a dereferenced record for local screening. Trigger keywords: smutbase, smutba.se, NSFW Blender collection, collection census, project dereference.",
+   "version": "4742c1f6446b",
+   "content_sha256": "4742c1f6446bad7a50d133aa02f5b5542abf630a6e5dd0509c987a4cd81f052c",
+   "content_bytes": 8491,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-strobe-asset-intake",
+   "dir_name": "local-strobe-asset-intake",
+   "home": "custom-skills",
+   "description": "Screen third-party models, rigs, and packs for the publishable Strobe game (Track B): inventory a drop in the Strobe trials inbox on primo, read its license in full before any technical inspection, run Blender headless dumps (armatures, meshes, shape keys, actions, textures), and verdict it on the PUBLISHABLE-CLEAN / REFERENCE-ONLY / REJECT / NOT PROCESSED scale into VERDICTS.md, staging only publishable-clean material with attribution. Use when the Owner drops files into the Strobe trials inbox, when screening any third-party asset for Strobe, or when asked what a dropped model/rig/pack actually is and whether it can ship. Trigger keywords: strobe asset intake, strobe trials inbox, third-party asset screening, publishable-clean, asset verdict.",
+   "version": "4c0d90193c68",
+   "content_sha256": "4c0d90193c683c288f79f2fc91c96f0bf241934898b899a3ab8ae3ee70afd5bf",
+   "content_bytes": 16038,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
    "verification": {
     "status": "well-formed",
     "issues": []

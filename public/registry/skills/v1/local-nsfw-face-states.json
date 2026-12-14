@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-face-states",
+ "dir_name": "local-nsfw-face-states",
+ "home": "custom-skills",
+ "description": "Specify NSFW character faces deterministically: the face-state taxonomy for the NTRanch/adult lane (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly, plus the 2026-11-29 corpus extensions: trance spiral/vacant, corpus peak, defiance, compelled shock, gagging) broken into eight measurable channels (lids, iris, pupils, brows, mouth, surface, fluid, gaze) with numeric target bands per state, the Owner's standing face laws (pupils stay visible when rolled, tears mean crying, the wink trap, the fear trap, set differentiation), and the proven Illustrious/WAI generation recipes per state. Use when generating, re-rolling, or reviewing adult-lane faces for Strobe, Torogao, Hands-On, or MoonDeep characters, when a face reads wrong (winking, crying, scared, samey), or when codifying a new expression for a cast member. Verification and candidate selection live in the companion skill local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions. Also carries the S0–S4 vocalization staging surface (references/ VOCALIZATION-STAGING.md): the vox.* / sfx.* sound catalogue staged on the same scale as the faces, the vocal-profile tuning curves, and the vox × sfx layering law. Trigger keywords: vocalization, vox, moan staging, stage-graded vocal, SFX stage curves, vocal profile, intensity curve.",
+ "version": "0230000dcb08",
+ "content_sha256": "0230000dcb08307bb63eb1b48419a238c1b04783266997fce12698eed7ea47cd",
+ "content_bytes": 76819,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-animation-grammar-atlas",
+ "dir_name": "local-animation-grammar-atlas",
+ "home": "custom-skills",
+ "description": "Extract an animation-grammar atlas from screened reference clips and score an original recreation against it: the Danbooru metadata route (full JSON, surrogate-only, paced), byte- exact download verification against post metadata, the measure.py motion pipeline (frame-diff series, autocorrelation dominant cycle, FFT phase-correlation camera class, with its stated limits as law), three-beat face-state reads in the F-code language, the per-clip atlas artifact and exact counts, and the beat_eval.py E1-E8 CV battery a recreation is gated against, with its self-test and calibration discipline. Lane: NTRanch RE; all reference material is Tier A ANALYSIS ONLY. Use when building or extending a reference atlas, measuring a clip's motion/camera/ expression grammar, or scoring a recreation beat. Trigger keywords: grammar extraction, motion grammar, atlas, beat eval, autocorrelation cycle, phase correlation camera, recreation reference. Also carries the long-form limited-animation grammar harvested from the hentai video corpus (§14: episode-scale holds, reaction-cut cycle, internal cutaway insert, state-change face arc).",
+ "version": "ee67ec064a0a",
+ "content_sha256": "ee67ec064a0acc5ab18727e38857eb847839d8ed2c0a98d80a8792c28b6bf27f",
+ "content_bytes": 72215,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

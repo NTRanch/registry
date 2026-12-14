@@ -1,0 +1,16 @@
+{
+ "name": "local-smutbase-census",
+ "dir_name": "local-smutbase-census",
+ "home": "custom-skills",
+ "description": "Census and dereference one SmutBase collection in two phases: a registry that is only a title/position index, then a per-project dereference that produces the verified record (files with sizes, licence string, downloads) keyed by a UUID copied character-for-character from the live listing href. Screening and tiering are computed locally afterwards, never taken from the source. Use when censusing or dereferencing the SmutBase \"NSFW Blender\" collection, correcting a registry UUID, or preparing a dereferenced record for local screening. Trigger keywords: smutbase, smutba.se, NSFW Blender collection, collection census, project dereference.",
+ "version": "4742c1f6446b",
+ "content_sha256": "4742c1f6446bad7a50d133aa02f5b5542abf630a6e5dd0509c987a4cd81f052c",
+ "content_bytes": 8491,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}
