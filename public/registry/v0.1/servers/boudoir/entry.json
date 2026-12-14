@@ -1,0 +1,45 @@
+{
+ "name": "io.github.NTRanch/boudoir",
+ "slug": "boudoir",
+ "title": "Boudoir",
+ "description": "Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/boudoir\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Development register 0.18.0 (two-register versioning: no 1.0 claim). 0.18.0 adds the catalogue_list index mode (S2 of the CCR benefit study, 2026-12-08): the default view is the compact routing index (id, family, format, Bloch content label, status); mode \\\"full\\\" returns the historical summary listing byte-identically. Derived from the live surface at 6583ee4c per the derivation clause.\"\n      },\n      \"io.github.NTRanch/boudoir/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"4105e51\"\n      },\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      }\n    }\n  },\n  \"description\": \"Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.\",\n  \"name\": \"io.github.NTRanch/boudoir\",\n  \"packages\": [\n    {\n      \"identifier\": \"boudoir\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.19.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/boudoir\"\n  },\n  \"title\": \"Boudoir\",\n  \"version\": \"0.19.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/boudoir\"\n}\n",
+ "server_json_sha256": "ce7fda2066e1c85965fbd42dbb42bf1873fb04b5ad3e73b47035af6315627cfd",
+ "verification": {
+  "tool_count": 10,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": true,
+  "card_state": "paired — card tool set == live tool set (10)",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/boudoir 0.19.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "10 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "pass",
+    "basis": "paired — card tool set == live tool set (10); card registryName io.github.NTRanch/boudoir"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/boudoir/bin/boudoir"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.19.0",
+  "latest_released": null,
+  "installed": "0.19.0",
+  "status": "server.json of record; live-probed version 0.19.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

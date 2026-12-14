@@ -1,0 +1,16 @@
+{
+ "name": "local-ardor",
+ "dir_name": "local-ardor",
+ "home": "custom-skills",
+ "description": "Operate or develop ardor, NTRanch's game/app maker MCP server (138 tools as of the 0.3.0 landing — mechanically re-derived from src/contracts.rs, the census of record, and verified against the /opt install's tools/list on 2026-12-08): start a new ardor project, Genesis defaults and name clearance, project creation with the age-gate invariant, cast and canon, canon census, scenes, dialogue and safety surfaces, register a portrait lock, keeper-chain registry ops, the media-instrument groups 11-16 (colour, sheet, clip verify, rig, verdict pack, paint, vector), release handoff to 47 channels, and channel credential references. Use for any ardor tool call, any new NTRanch title's scaffolding, or any refusal from its write gate (secret_value_refused, auth_kind_mismatch, canon_unverified, census_stale). Trigger keywords: ardor, create_project, record_default_ruling, record_clearance_sheet, run_canon_census, register_portrait, lock_portrait, register_chain, prepare_handoff, publish_preflight, colour_sample, sheet_build, verdict_pack_build.",
+ "version": "9a4f36010e96",
+ "content_sha256": "9a4f36010e969d5990a0d8b12c077ebb50c210730680ad05ea39933ace84d6f6",
+ "content_bytes": 26145,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

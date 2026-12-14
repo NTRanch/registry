@@ -1,0 +1,50 @@
+{
+ "name": "io.github.NTRanch/duenna",
+ "slug": "duenna",
+ "title": "Duenna",
+ "description": "Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/duenna/generated-from\": {\n        \"date\": \"2026-12-10\",\n        \"generator\": \"bespoke 0.2.0\",\n        \"sourceCommit\": \"cb9e9f8\"\n      }\n    }\n  },\n  \"description\": \"Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed\",\n  \"name\": \"io.github.NTRanch/duenna\",\n  \"packages\": [\n    {\n      \"identifier\": \"duenna\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/duenna\"\n  },\n  \"title\": \"Duenna\",\n  \"version\": \"0.2.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/duenna\"\n}\n",
+ "server_json_sha256": "d514ecd332c85ab8d580c03920197fae87a3e609886e989e2d2acba6aba36a50",
+ "verification": {
+  "tool_count": 4,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": false,
+  "card_state": "not paired — card tool set (3) is a proper subset of the live tool set (4); missing live-only: ['classify_batch_inference']",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/duenna 0.2.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "4 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "subset",
+    "basis": "not paired — card tool set (3) is a proper subset of the live tool set (4); missing live-only: ['classify_batch_inference']; card registryName io.github.NTRanch/duenna"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/duenna/bin/duenna"
+   },
+   {
+    "name": "version drift",
+    "result": "named",
+    "basis": "repo server.json + card at 0.2.0 (card generated 2026-12-10 by bespoke 0.2.0); live server reports 0.3.0 and adds classify_batch_inference"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.2.0",
+  "latest_released": null,
+  "installed": "0.3.0",
+  "status": "server.json of record; live-probed version 0.3.0 — DRIFT from the repo manifest, named in verification"
+ },
+ "install_state": "installed",
+ "history": []
+}

@@ -1,0 +1,20 @@
+[Unit]
+Description=NTRanch registry — static surface (loopback only, onion-fronted)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/python3 -m http.server 18923 --bind 127.0.0.1 --directory /var/www/ntranch-registry
+Restart=on-failure
+RestartSec=5
+# Minimal hardening: the service only reads its document root.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadOnlyPaths=/var/www/ntranch-registry
+
+[Install]
+WantedBy=multi-user.target

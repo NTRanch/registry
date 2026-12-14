@@ -1,0 +1,16 @@
+{
+ "name": "local-strobe-game",
+ "dir_name": "local-strobe-game",
+ "home": "custom-skills",
+ "description": "Develop Strobe, NTRanch's adult session game: the one-phone six-app hub (Status, Session, Store, Protocols, Feed, Aftercare), Response x Corruption played to each heroine's learnable frequency across Voice/Gaze/Touch/Rhythm tracks, six-stage arcs and seasons, the Rust+Bevy workspace (strobe-core/-game/-bridge/-tui), the Rust-vs-C# port parity proof, and stories/CHARACTERS.md cast-book authoring. Use when building, tuning, testing, or authoring content for Strobe the game. Distinct from local-strobe-asset-intake (screening third-party assets) and local-strobe-publish (shipping it). Trigger keywords: strobe game, strobe-core, phone hub, Response Corruption, frequency, heroine arc, strobe stories, golden hash, C# parity.",
+ "version": "4567e49b4a53",
+ "content_sha256": "4567e49b4a535dcae34dd0f1373c31d3d0b46f45e5050a50d36d16d995132aa7",
+ "content_bytes": 5111,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,515 @@
+{
+ "format": "ntranch-registry-snapshot/1",
+ "snapshot": {
+  "census_tool": "bespoke (roster of record) + era probes",
+  "generated_at": "2026-12-14T20:11:32Z",
+  "seed": "initial seed, 2026-12-14 — the porta-nsfw live census set plus mesmer (bespoke roster), adjudicated firsthand"
+ },
+ "entries": [
+  {
+   "name": "io.github.NTRanch/ache",
+   "slug": "ache",
+   "title": "Ache",
+   "description": "ache: a unified haptics MCP server: Lovense + Buttplug.io behind one surface, gated by decide()",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/ache/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"8a461a8\"\n      }\n    }\n  },\n  \"description\": \"ache: a unified haptics MCP server: Lovense + Buttplug.io behind one surface, gated by decide()\",\n  \"name\": \"io.github.NTRanch/ache\",\n  \"packages\": [\n    {\n      \"identifier\": \"ache\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"1.6.1\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/ache\"\n  },\n  \"title\": \"Ache\",\n  \"version\": \"1.6.1\",\n  \"websiteUrl\": \"https://github.com/NTRanch/ache\"\n}\n",
+   "server_json_sha256": "1b8db8921c3e66c28dc9cf15fceff668249f51fee31d342d0d6a4b5bb9826199",
+   "verification": {
+    "tool_count": 16,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (16)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/ache 1.6.1; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "16 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (16); card registryName io.github.NTRanch/ache"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/ache/bin/ache"
+     }
+    ]
+   },
+   "currency": {
+    "published": "1.6.1",
+    "latest_released": null,
+    "installed": "1.6.1",
+    "status": "server.json of record; live-probed version 1.6.1"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/ardor",
+   "slug": "ardor",
+   "title": "Ardor",
+   "description": "NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/ardor\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Server version of record is 0.3.0 (dev register; two-register versioning adopted 2026-12-01, version-legitimacy audit 2026-12-01): the ardor crate in this repo is 0.3.0. 0.3.0 is the docs-derivation correction: the advertised surface is 138 tools in 20 contract groups (groups 1-18 plus 7b, and group 20), counted from ardor/src/contracts.rs, the census of record (tools/check_tool_census.py re-derives it). crates.io carries the earlier line (0.1.0, 1.0.0-1.2.0) as published history; the next publish follows the dev register. The packages entry references the cargo registry release; the earlier v1.0.0 mcpb bundle is superseded.\"\n      },\n      \"io.github.NTRanch/ardor/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"02abd29\"\n      },\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      }\n    }\n  },\n  \"description\": \"NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.\",\n  \"name\": \"io.github.NTRanch/ardor\",\n  \"packages\": [\n    {\n      \"identifier\": \"ardor\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.3.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/ardor\"\n  },\n  \"title\": \"Ardor\",\n  \"version\": \"0.3.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/ardor\"\n}\n",
+   "server_json_sha256": "bd9d4b6980b4c3ed4a0cb640a4d4fde5d55cdebd3c0704dd9d1cb1cea163947a",
+   "verification": {
+    "tool_count": 156,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (156)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/ardor 0.3.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "156 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (156); card registryName io.github.NTRanch/ardor"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/ardor/bin/ardor"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.3.0",
+    "latest_released": null,
+    "installed": "0.3.0",
+    "status": "server.json of record; live-probed version 0.3.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/bespoke",
+   "slug": "bespoke",
+   "title": "Bespoke",
+   "description": "Bespoke — the NTRanch fleet skill/agent-card manager: censuses the NTRanch-side /opt members, verifies agent cards against live tools/list, regenerates cards from the live surface, censuses the NSFW-side skill corpus, and carries the nanolize trim surface (skill_trim / tree_trim).",
+   "server_json_raw": "{\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/bespoke/generated-from\": {\n        \"date\": \"2026-12-11\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"813eeee\"\n      }\n    }\n  },\n  \"name\": \"io.github.NTRanch/bespoke\",\n  \"version\": \"0.4.0\"\n}\n",
+   "server_json_sha256": "adb9ef9c74fa2d99c1c3ce1eb21d0e9eaf2809738de61b5165f279ee528517f7",
+   "verification": {
+    "tool_count": 11,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (11)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/bespoke 0.4.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "11 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (11); card registryName io.github.NTRanch/bespoke"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/bespoke/bin/bespoke"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.4.0",
+    "latest_released": null,
+    "installed": "0.4.0",
+    "status": "server.json of record; live-probed version 0.4.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/boudoir",
+   "slug": "boudoir",
+   "title": "Boudoir",
+   "description": "Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/boudoir\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Development register 0.18.0 (two-register versioning: no 1.0 claim). 0.18.0 adds the catalogue_list index mode (S2 of the CCR benefit study, 2026-12-08): the default view is the compact routing index (id, family, format, Bloch content label, status); mode \\\"full\\\" returns the historical summary listing byte-identically. Derived from the live surface at 6583ee4c per the derivation clause.\"\n      },\n      \"io.github.NTRanch/boudoir/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"4105e51\"\n      },\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      }\n    }\n  },\n  \"description\": \"Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.\",\n  \"name\": \"io.github.NTRanch/boudoir\",\n  \"packages\": [\n    {\n      \"identifier\": \"boudoir\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.19.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/boudoir\"\n  },\n  \"title\": \"Boudoir\",\n  \"version\": \"0.19.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/boudoir\"\n}\n",
+   "server_json_sha256": "ce7fda2066e1c85965fbd42dbb42bf1873fb04b5ad3e73b47035af6315627cfd",
+   "verification": {
+    "tool_count": 10,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (10)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/boudoir 0.19.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "10 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (10); card registryName io.github.NTRanch/boudoir"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/boudoir/bin/boudoir"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.19.0",
+    "latest_released": null,
+    "installed": "0.19.0",
+    "status": "server.json of record; live-probed version 0.19.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/duenna",
+   "slug": "duenna",
+   "title": "Duenna",
+   "description": "Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/duenna/generated-from\": {\n        \"date\": \"2026-12-10\",\n        \"generator\": \"bespoke 0.2.0\",\n        \"sourceCommit\": \"cb9e9f8\"\n      }\n    }\n  },\n  \"description\": \"Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed\",\n  \"name\": \"io.github.NTRanch/duenna\",\n  \"packages\": [\n    {\n      \"identifier\": \"duenna\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/duenna\"\n  },\n  \"title\": \"Duenna\",\n  \"version\": \"0.2.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/duenna\"\n}\n",
+   "server_json_sha256": "d514ecd332c85ab8d580c03920197fae87a3e609886e989e2d2acba6aba36a50",
+   "verification": {
+    "tool_count": 4,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": false,
+    "card_state": "not paired — card tool set (3) is a proper subset of the live tool set (4); missing live-only: ['classify_batch_inference']",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/duenna 0.2.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "4 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "subset",
+      "basis": "not paired — card tool set (3) is a proper subset of the live tool set (4); missing live-only: ['classify_batch_inference']; card registryName io.github.NTRanch/duenna"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/duenna/bin/duenna"
+     },
+     {
+      "name": "version drift",
+      "result": "named",
+      "basis": "repo server.json + card at 0.2.0 (card generated 2026-12-10 by bespoke 0.2.0); live server reports 0.3.0 and adds classify_batch_inference"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.2.0",
+    "latest_released": null,
+    "installed": "0.3.0",
+    "status": "server.json of record; live-probed version 0.3.0 — DRIFT from the repo manifest, named in verification"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/itchpack",
+   "slug": "itchpack",
+   "title": "itchpack",
+   "description": "Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only — never uploads.",
+   "server_json_raw": "{\"$schema\":\"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\"description\":\"Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only — never uploads.\",\"name\":\"io.github.NTRanch/itchpack\",\"repository\":{\"source\":\"github\",\"url\":\"https://github.com/NTRanch/itchpack\"},\"title\":\"itchpack\",\"tools\":[{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"base_dir\":{\"description\":\"Directory relative artefact paths resolve against. Defaults to the server's working directory.\",\"type\":\"string\"},\"spec_json\":{\"description\":\"The pack spec document (JSON). Relative artefact paths resolve against base_dir.\",\"type\":\"string\"}},\"required\":[\"spec_json\"],\"type\":\"object\"},\"name\":\"itchpack_plan\",\"readOnlyHint\":true},{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"base_dir\":{\"description\":\"Directory relative artefact paths resolve against. Defaults to the server's working directory.\",\"type\":\"string\"},\"out_dir\":{\"description\":\"Output directory for the staged pack. Must not already exist.\",\"type\":\"string\"},\"spec_json\":{\"description\":\"The pack spec document (JSON). Relative artefact paths resolve against base_dir.\",\"type\":\"string\"}},\"required\":[\"spec_json\",\"out_dir\"],\"type\":\"object\"},\"name\":\"itchpack_package\",\"readOnlyHint\":false},{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"pack_dir\":{\"description\":\"The staged pack directory to verify.\",\"type\":\"string\"}},\"required\":[\"pack_dir\"],\"type\":\"object\"},\"name\":\"itchpack_verify_pack\",\"readOnlyHint\":true}],\"version\":\"0.1.0\"}",
+   "server_json_sha256": "f49c1a4e1e1018223739717be647903c45faf83aac5c2fc6a5cc5d9a72a5012a",
+   "verification": {
+    "tool_count": 3,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": false,
+    "card_state": "not paired — no agent card in the member repo; the server.json itself embeds the tool list, name-equal to the live census",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/itchpack 0.1.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "3 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "no-card",
+      "basis": "not paired — no agent card in the member repo; the server.json itself embeds the tool list, name-equal to the live census"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.1.0",
+    "latest_released": null,
+    "installed": "0.1.0",
+    "status": "server.json of record; live-probed version 0.1.0"
+   },
+   "install_state": "live-probed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/mesmer",
+   "slug": "mesmer",
+   "title": "mesmer",
+   "description": "Mesmer: consent-gated hypnosis canon and delivery MCP — closed taxonomy, fail-closed sessions.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"deployment\": \"systemd user socket activation (mesmer.socket -> mesmer@.service), binary at /opt/mesmer/bin/mesmer, socket at $XDG_RUNTIME_DIR/mesmer.sock\",\n      \"io.github.NTRanch/mesmer/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"5f1af47\"\n      },\n      \"protocolEra\": \"2026-07-28\"\n    }\n  },\n  \"description\": \"Mesmer: consent-gated hypnosis canon and delivery MCP — closed taxonomy, fail-closed sessions.\",\n  \"name\": \"io.github.NTRanch/mesmer\",\n  \"packages\": [\n    {\n      \"environmentVariables\": [\n        {\n          \"description\": \"Directory holding consent profiles and playlists (data class).\",\n          \"isRequired\": false,\n          \"isSecret\": false,\n          \"name\": \"MESMER_DATA_DIR\"\n        },\n        {\n          \"description\": \"Directory holding the disclosure log (state class). Unset: the log stays in the data directory (legacy single-directory layout).\",\n          \"isRequired\": false,\n          \"isSecret\": false,\n          \"name\": \"MESMER_STATE_DIR\"\n        }\n      ],\n      \"identifier\": \"io.github.NTRanch/mesmer\",\n      \"registryType\": \"oci\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/mesmer\"\n  },\n  \"title\": \"mesmer\",\n  \"version\": \"0.2.0\"\n}\n",
+   "server_json_sha256": "eaf844a9ac99cf56ac5f81c6cc2569c552e78c24d02ddf7477756faf42c13667",
+   "verification": {
+    "tool_count": 15,
+    "tool_count_basis": "live era probe 2026-12-14 by the registry lane (socket probe over /run/user/1000/mesmer.sock, MCP 2026-07-28 dialect)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (15)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/mesmer 0.2.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "15 tools; live era probe 2026-12-14 by the registry lane (socket probe over /run/user/1000/mesmer.sock, MCP 2026-07-28 dialect)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (15); card registryName io.github.NTRanch/mesmer"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/mesmer/bin/mesmer"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.2.0",
+    "latest_released": null,
+    "installed": "0.2.0",
+    "status": "server.json of record; live-probed version 0.2.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/neemu",
+   "slug": "neemu",
+   "title": "Neemu",
+   "description": "NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/neemu/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"5675591\"\n      }\n    }\n  },\n  \"description\": \"NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.\",\n  \"name\": \"io.github.NTRanch/neemu\",\n  \"packages\": [\n    {\n      \"identifier\": \"neemu\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/neemu\"\n  },\n  \"title\": \"Neemu\",\n  \"version\": \"0.2.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/neemu\"\n}\n",
+   "server_json_sha256": "f94d0c8246303c0fa29371d028c68031dc4fc5615229036faf1c5e79ec61cff8",
+   "verification": {
+    "tool_count": 15,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": false,
+    "card_state": "not paired — card tool set (2) is a proper subset of the live tool set (15); missing live-only: ['neemu_analyze_voice', 'neemu_assess_voice_clonability', 'neemu_derive_voice', 'neemu_emit_torori_cue']...",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/neemu 0.2.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "15 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "subset",
+      "basis": "not paired — card tool set (2) is a proper subset of the live tool set (15); missing live-only: ['neemu_analyze_voice', 'neemu_assess_voice_clonability', 'neemu_derive_voice', 'neemu_emit_torori_cue']...; card registryName io.github.NTRanch/neemu"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/neemu/bin/neemu"
+     },
+     {
+      "name": "card staleness",
+      "result": "named",
+      "basis": "card of 2026-12-12 enumerates 2 of the 15 live tools"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.2.0",
+    "latest_released": null,
+    "installed": "0.2.0",
+    "status": "server.json of record; live-probed version 0.2.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/netorare",
+   "slug": "netorare",
+   "title": "Netorare",
+   "description": "Netorare: NTRanch NSFW fleet model-alignment MCP — abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      },\n      \"io.github.NTRanch/netorare\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Development register 0.4.0 (two-register versioning: no 1.0 claim). The gate-stack build: registration now sits behind the estate Adapter gate stack — every job output is artefact-scanned before registration (gguf-radar for GGUF; the estate model-gate for safetensors, weights-bin, and torch checkpoints; FAIL or SUSPICIOUS blocks, fail-closed), serving eligibility is computed rather than constant (a job declaring zero gates registers its outputs UNGATED, never eligible, with the reason on the entry), and the new artefact_verify tool re-checks a registered artefact's provenance chain — output hash, base pin, dataset freeze — link by link. The tracks remain live: finetune_run, lora_train, and abliteration_run execute the estate sequence (ingest gate with gguf-radar and the 2026-11 hard-excluded repos refused by name, frozen dataset manifests, GPU device discipline that waits and never preempts, trainer adapters for ai-toolkit and torch scripts, first-class gate hooks — g-ident identity, estate media-QA, gate commands). MCP Registry publication remains prepared and Owner-gated.\"\n      },\n      \"io.github.NTRanch/netorare/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"d2d510b\"\n      }\n    }\n  },\n  \"description\": \"Netorare: NTRanch NSFW fleet model-alignment MCP — abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.\",\n  \"name\": \"io.github.NTRanch/netorare\",\n  \"packages\": [\n    {\n      \"identifier\": \"netorare\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.7.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/netorare\"\n  },\n  \"title\": \"Netorare\",\n  \"version\": \"0.7.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/netorare\"\n}\n",
+   "server_json_sha256": "5eb135069ea7348d097b9a5b68ff310b70b2759b26cd3e496dfff1732ba78129",
+   "verification": {
+    "tool_count": 13,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (13)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/netorare 0.7.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "13 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (13); card registryName io.github.NTRanch/netorare"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/netorare/bin/netorare"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.7.0",
+    "latest_released": null,
+    "installed": "0.7.0",
+    "status": "server.json of record; live-probed version 0.7.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/torogao",
+   "slug": "torogao",
+   "title": "Torogao",
+   "description": "Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      },\n      \"io.github.NTRanch/torogao\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Server version of record is 0.6.0: the mobile release line — Torogao Mobile completed on the pax/torogao-mobile-20261126 branch (helper-strip wiring, gates re-run on the final tree, branch pushed and read-back verified; record: torogao-mobile-tonight-20261127), the Slint 1.19.1 landing (Decision 6), and the torogao-format D-JSON sorted-keys cure (record: torogao-format-jsonfmt-20261127) — cut over the 0.5.3 CLI release line. The torogao CLI crate in this repo (crates/torogao-cli/Cargo.toml) is 0.6.0. The packages entry is the cargo package only; no mcpb bundle is asserted.\"\n      },\n      \"io.github.NTRanch/torogao/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"ef816e3b\"\n      }\n    }\n  },\n  \"description\": \"Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.\",\n  \"name\": \"io.github.NTRanch/torogao\",\n  \"packages\": [\n    {\n      \"identifier\": \"torogao\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.6.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/torogao\"\n  },\n  \"title\": \"Torogao\",\n  \"version\": \"0.6.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/torogao\"\n}\n",
+   "server_json_sha256": "708d40197a79731365f6fe295af1a7519bd266643d68713fa826c66de74456e3",
+   "verification": {
+    "tool_count": 105,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": false,
+    "card_state": "not paired — card tool set (76) is a proper subset of the live tool set (105); missing live-only: ['meshy_analyze_printability', 'meshy_animate', 'meshy_auto_split', 'meshy_cancel_task']...",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/torogao 0.6.0; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "105 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "subset",
+      "basis": "not paired — card tool set (76) is a proper subset of the live tool set (105); missing live-only: ['meshy_analyze_printability', 'meshy_animate', 'meshy_auto_split', 'meshy_cancel_task']...; card registryName io.github.NTRanch/torogao"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/torogao/bin/torogao"
+     },
+     {
+      "name": "profile scope",
+      "result": "named",
+      "basis": "card enumerates the default profile (76 tools); the full profile probes 105 (porta-nsfw census)"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.6.0",
+    "latest_released": null,
+    "installed": "0.6.0",
+    "status": "server.json of record; live-probed version 0.6.0"
+   },
+   "install_state": "installed",
+   "history": []
+  },
+  {
+   "name": "io.github.NTRanch/torori",
+   "slug": "torori",
+   "title": "Torori",
+   "description": "NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.",
+   "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/torori/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"16ba974\"\n      }\n    }\n  },\n  \"description\": \"NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.\",\n  \"name\": \"io.github.NTRanch/torori\",\n  \"packages\": [\n    {\n      \"identifier\": \"torori\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"1.0.2\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/torori\"\n  },\n  \"title\": \"Torori\",\n  \"version\": \"1.0.2\",\n  \"websiteUrl\": \"https://github.com/NTRanch/torori\"\n}\n",
+   "server_json_sha256": "05769a2c567e692ed61e97ae8bec964480b0fc145b4c21b64a6b17014d7ce626",
+   "verification": {
+    "tool_count": 19,
+    "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+    "card_paired": true,
+    "card_state": "paired — card tool set == live tool set (19)",
+    "checked_at": "2026-12-14T20:11:32Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares io.github.NTRanch/torori 1.0.2; raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "19 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "paired — card tool set == live tool set (19); card registryName io.github.NTRanch/torori"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "card invocation command /opt/torori/bin/torori"
+     }
+    ]
+   },
+   "currency": {
+    "published": "1.0.2",
+    "latest_released": null,
+    "installed": "1.0.2",
+    "status": "server.json of record; live-probed version 1.0.2"
+   },
+   "install_state": "installed",
+   "history": []
+  }
+ ]
+}

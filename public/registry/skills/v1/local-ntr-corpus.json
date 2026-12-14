@@ -1,0 +1,16 @@
+{
+ "name": "local-ntr-corpus",
+ "dir_name": "local-ntr-corpus",
+ "home": "custom-skills",
+ "description": "Admit an item to the ntr corpus, or version its catalogue: Tier-P / Tier-I / Tier-X admission under _standards/ADMISSION.md, manifest + SHA-256 verification, Danbooru-vocabulary tags/ratings and structured captions, Hugging Face push preflight, struck-material quarantine, and catalogue versioning (current: catalogue v8, 601 rows in _catalog/, derived-from-recorded-evidence only, prior version never written). Use when admitting, screening, cataloguing, or pushing NTRanch/ntr-corpus material. Not the doujin corpus (local-doujin-corpus) or video study corpus. Trigger keywords: ntr corpus, admit an item to the ntr corpus, Tier-P, catalogue v8, catq, corpus admission.",
+ "version": "6964a7012eb0",
+ "content_sha256": "6964a7012eb0e4fd18b1bb9858701a232290d0ca831f47bd5f75372152e0cc91",
+ "content_bytes": 4609,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

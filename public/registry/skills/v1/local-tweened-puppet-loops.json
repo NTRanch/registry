@@ -1,0 +1,16 @@
+{
+ "name": "local-tweened-puppet-loops",
+ "dir_name": "local-tweened-puppet-loops",
+ "home": "custom-skills",
+ "description": "Author original animation in the tweened puppet-loop grammar admitted at the stage-3 walk (2026-11-23) as family N-3: silent short loops (0.9–8.0 s) of rigged 2D puppet pieces — full-body sway, blink/breath rig cycles — all tweened, every frame unique, no holds, no measured period (the rig cycles, the record shows no autocorrelation period). Use for Live2D-style rig loops and the 2D puppet route. Trigger keywords: puppet loop, Live2D loop, rig cycle, tweened loop, N-3.",
+ "version": "8d543f125c71",
+ "content_sha256": "8d543f125c71dc75ea16f3b65544fc1b2adcd74f434a8d1d91ebbc38bee6149c",
+ "content_bytes": 7056,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

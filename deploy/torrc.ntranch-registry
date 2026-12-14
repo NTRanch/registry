@@ -1,0 +1,8 @@
+# NTRanch registry — Tor hidden service fragment (testing deploy)
+# Install: copy to /etc/tor/torrc.d/ if the host torrc includes that
+# directory; otherwise deploy.sh appends this block to /etc/tor/torrc
+# between its markers. The hidden service is this surface's ONLY
+# address for the testing deploy; it shares nothing with the
+# co-resident site (no domain, certificate, or vhost).
+HiddenServiceDir /var/lib/tor/ntranch-registry
+HiddenServicePort 80 127.0.0.1:18923

@@ -1,0 +1,16 @@
+{
+ "name": "local-phorge-pipeline",
+ "dir_name": "local-phorge-pipeline",
+ "home": "custom-skills",
+ "description": "Plan a new game with phorge: walk a title through the eleven phorge axes (language stack, engine, animation type, genre, scope, reuse, load, dual-target cost, determinism class, time-to-playable, slate synergy) with evidence-or-assumed stamped per axis, name the Torogao layer or record a TOROGAO-MODEL-GAP, score a slate, and apply the T0-T9 studio template to produce a repo PHORGE-PLAN. Use when planning a new game, phorge-planning a title, scoring a slate, or writing a PHORGE-PLAN.md. Trigger keywords: phorge, plan a new game with phorge, phorge-path, TOROGAO-MODEL-GAP, studio template, T0-T9, slate scoring.",
+ "version": "c621ce0a5b0f",
+ "content_sha256": "c621ce0a5b0fc1c0928368da964c470d8e5fff198088e9f7db12e6b008a9bcbf",
+ "content_bytes": 5564,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-image-text-translation",
+ "dir_name": "local-image-text-translation",
+ "home": "custom-skills",
+ "description": "Translate text baked into images and game textures: the staged pipeline detect → OCR → translate → inpaint → re-typeset → reinject-or-override, engine choices with their licences, the OCR hallucination gate, the vertical-text reading-order trap, re-typesetting rules, and the runtime-overlay residue route for text that cannot be baked. Drives ardor's loc_ocr_image and loc_image_pipeline_job. Use when a localization census finds image-carried text, when translating manga/comic pages or UI textures, or when deciding whether a texture gets the baked pipeline or an overlay. Trigger keywords: image text translation, translate text in images, OCR Japanese texture, manga-ocr, inpaint lettering, re-typeset, baked text, runtime overlay, LunaTranslator.",
+ "version": "ffe081f86426",
+ "content_sha256": "ffe081f864264bbd4b8717d0fd5d11cfe4fa5aa203b46315bc5785bc89e93507",
+ "content_bytes": 14550,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-kotama-style",
+ "dir_name": "local-kotama-style",
+ "home": "custom-skills",
+ "description": "Produce artwork of the estate's own cast in the Kotama-style register — a codified stage of the character-art pipeline that re-renders an identity-locked character in a measured style grammar (palette, line, cel/shading structure, lighting, composition, proportions) without ever touching identity. Clean-room: style grammar only, never the source artist's characters, assets, or compositions. Driven by a per-character job file (prompts-as-data) that a driver executes mechanically or a human runs by hand. Trigger when the Owner asks for cast artwork \"in the Kotama style\", a Kotama-register portrait / full-body / expression piece, or to enrol / extend the Kotama-style pipeline.",
+ "version": "eb9315bb8d2d",
+ "content_sha256": "eb9315bb8d2dffef4032df8b5a01b65c3e5f7ffa650a2b8b20dfd004dafb9db9",
+ "content_bytes": 27753,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

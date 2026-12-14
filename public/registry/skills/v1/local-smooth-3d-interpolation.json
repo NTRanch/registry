@@ -1,0 +1,16 @@
+{
+ "name": "local-smooth-3d-interpolation",
+ "dir_name": "local-smooth-3d-interpolation",
+ "home": "custom-skills",
+ "description": "Author original animation in the smooth 3D interpolation grammar measured by WS1 walk family W-1: real-time 3D scenes at 30 fps with continuous interpolation and no drawn holds — phrases separated by repositioning beats (accent beats are large state changes, luma 40–74), secondary motion running on an independent offset cycle, coverage alternating wide/close on one set. Spans 8–121 s; one member is a single-pose full-span loop. Use for long smooth 3D scenes. Trigger keywords: smooth 3D, continuous interpolation, repositioning beats, offset secondary cycle, W-1.",
+ "version": "d3425c9ceac4",
+ "content_sha256": "d3425c9ceac4dc21c68c590bf688b3a8bc1619ab480c56233d6a908be7f21025",
+ "content_bytes": 11025,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

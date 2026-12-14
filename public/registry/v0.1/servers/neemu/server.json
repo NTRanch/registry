@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.NTRanch/neemu/generated-from": {
+        "date": "2026-12-12",
+        "generator": "bespoke 0.4.0",
+        "sourceCommit": "5675591"
+      }
+    }
+  },
+  "description": "NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.",
+  "name": "io.github.NTRanch/neemu",
+  "packages": [
+    {
+      "identifier": "neemu",
+      "registryType": "cargo",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.2.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/NTRanch/neemu"
+  },
+  "title": "Neemu",
+  "version": "0.2.0",
+  "websiteUrl": "https://github.com/NTRanch/neemu"
+}

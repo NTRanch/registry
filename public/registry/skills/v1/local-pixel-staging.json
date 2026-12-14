@@ -1,0 +1,16 @@
+{
+ "name": "local-pixel-staging",
+ "dir_name": "local-pixel-staging",
+ "home": "custom-skills",
+ "description": "Author original animation in the pixel staging grammar measured by WS1 family B1-3: a fixed pixel composition with a retained grid, dark graphic boundaries and discrete value ramps, where long exposure beats and staged state changes (panels, reticles, overlays, door states, interface frames) carry the narrative while short local idle cycles (5 f, 16 f) run underneath. The interface is part of the composition. Use when authoring or reviewing pixel-art scenes staged as a fixed frame with independently timed layers. Trigger keywords: pixel staging, pixel art scene, staged panels, interface composition, retained pixel grid, B1-3.",
+ "version": "26836b7b638c",
+ "content_sha256": "26836b7b638cf9272b96a8ebaa3a557c65e559dd529d72240886f3b8bd8315a6",
+ "content_bytes": 10978,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

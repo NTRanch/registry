@@ -1,0 +1,45 @@
+{
+ "name": "io.github.NTRanch/mesmer",
+ "slug": "mesmer",
+ "title": "mesmer",
+ "description": "Mesmer: consent-gated hypnosis canon and delivery MCP — closed taxonomy, fail-closed sessions.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"deployment\": \"systemd user socket activation (mesmer.socket -> mesmer@.service), binary at /opt/mesmer/bin/mesmer, socket at $XDG_RUNTIME_DIR/mesmer.sock\",\n      \"io.github.NTRanch/mesmer/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"5f1af47\"\n      },\n      \"protocolEra\": \"2026-07-28\"\n    }\n  },\n  \"description\": \"Mesmer: consent-gated hypnosis canon and delivery MCP — closed taxonomy, fail-closed sessions.\",\n  \"name\": \"io.github.NTRanch/mesmer\",\n  \"packages\": [\n    {\n      \"environmentVariables\": [\n        {\n          \"description\": \"Directory holding consent profiles and playlists (data class).\",\n          \"isRequired\": false,\n          \"isSecret\": false,\n          \"name\": \"MESMER_DATA_DIR\"\n        },\n        {\n          \"description\": \"Directory holding the disclosure log (state class). Unset: the log stays in the data directory (legacy single-directory layout).\",\n          \"isRequired\": false,\n          \"isSecret\": false,\n          \"name\": \"MESMER_STATE_DIR\"\n        }\n      ],\n      \"identifier\": \"io.github.NTRanch/mesmer\",\n      \"registryType\": \"oci\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/mesmer\"\n  },\n  \"title\": \"mesmer\",\n  \"version\": \"0.2.0\"\n}\n",
+ "server_json_sha256": "eaf844a9ac99cf56ac5f81c6cc2569c552e78c24d02ddf7477756faf42c13667",
+ "verification": {
+  "tool_count": 15,
+  "tool_count_basis": "live era probe 2026-12-14 by the registry lane (socket probe over /run/user/1000/mesmer.sock, MCP 2026-07-28 dialect)",
+  "card_paired": true,
+  "card_state": "paired — card tool set == live tool set (15)",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/mesmer 0.2.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "15 tools; live era probe 2026-12-14 by the registry lane (socket probe over /run/user/1000/mesmer.sock, MCP 2026-07-28 dialect)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "pass",
+    "basis": "paired — card tool set == live tool set (15); card registryName io.github.NTRanch/mesmer"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/mesmer/bin/mesmer"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.2.0",
+  "latest_released": null,
+  "installed": "0.2.0",
+  "status": "server.json of record; live-probed version 0.2.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

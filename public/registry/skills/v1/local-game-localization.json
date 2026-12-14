@@ -1,0 +1,16 @@
+{
+ "name": "local-game-localization",
+ "dir_name": "local-game-localization",
+ "home": "custom-skills",
+ "description": "Localize a shipped game (Japanese → English is the proven case) end to end: carrier census of where the text lives, volume and font verdicts, route choice between runtime (A), static (B) and hybrid (C), glossary lock before drafting, draft translation via local engines with a human review gate, XUnity pack assembly, texture override instead of asset reinjection, and census-driven QA. Drives ardor's group-21 loc_* tools and MCP Tasks jobs. Use when a fathom extraction-close cue lands as a loc_intake_cue work item, when a title is named for translation, or when assessing what \"fully English\" would cost for a build. Trigger keywords: game localization, translate this game, full English, carrier census, loc_census, loc_pack_xunity, XUnity pack, glossary lock, route A B C localization.",
+ "version": "4d92e33e40d8",
+ "content_sha256": "4d92e33e40d87567dcd3b2f2b9fde000e7828fec5fc29f86ccdb1c6847823c8b",
+ "content_bytes": 15230,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

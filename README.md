@@ -1,0 +1,42 @@
+# NTRanch Registry
+
+The registry surface for the NTRanch lane: `io.github.NTRanch/*`
+MCP servers and the estate's nsfw / nsfw-pure labelled skills.
+This is the counterpart surface named in the qompass.ai registry
+design (§5.4 of that design study): a **separate** surface, on
+NTRanch properties only. No index, shard, or page is shared with
+any other registry; membership here is by content label, under
+Bloch lane law — only nsfw / nsfw-pure labelled artefacts are
+members, and membership is proven from each artefact's own
+manifests and a live census, never asserted.
+
+## Layout
+
+- `registry/snapshot.json` — MCP server snapshot
+  (`ntranch-registry-snapshot/1`): each member's own
+  `server.json`, verbatim, with its sha256 and the verification
+  evidence (live tool census, agent-card pairing state).
+- `registry/skills-snapshot.json` — skill index
+  (`ntranch-skill-index/1`): every skill whose frontmatter of
+  record carries `content_label: nsfw` or `nsfw-pure`.
+- `public/` — the published surface, generated from the
+  snapshots by `scripts/generate.py`:
+  - `public/registry/v0.1/index.json` + `servers/<slug>/`
+    (`server.json`, `entry.json`, `versions`)
+  - `public/registry/skills/v1/index.json` + one JSON per skill
+  - `public/registry/changes.atom`
+- `scripts/verify.py` — read-back verification: the published
+  surface byte-compared against the snapshots of record.
+- `deploy/` — the serving bundle for the testing deploy
+  (a Tor onion service; see `DESIGN.md` §Serving).
+
+## Working on it
+
+```
+python3 scripts/generate.py   # regenerate public/ from registry/
+python3 scripts/verify.py     # prove public/ matches the snapshots
+```
+
+Regeneration is deterministic; a snapshot change is the only
+input. Verify must pass before any push, and again against a
+fresh clone after it.

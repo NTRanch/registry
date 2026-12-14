@@ -1,0 +1,16 @@
+{
+ "name": "local-frame-exact-long-loop",
+ "dir_name": "local-frame-exact-long-loop",
+ "home": "custom-skills",
+ "description": "Author original animation in the frame-exact long-loop construction measured by WS1 walk family W-5: a multi-beat 3D scene of 56.7 s whose terminal state returns to its opening state at seam MAE 0.003 — frame-exact at measurement precision — with six full-size accent beats inside the loop. Codified from a single closing exemplar; its same-hand sibling does not close and is the control. Use when a long scene must loop invisibly. Trigger keywords: frame-exact loop, long loop, seam MAE, loop construction, W-5.",
+ "version": "9ba643265e18",
+ "content_sha256": "9ba643265e1822a0da5944d9b01d1823c20fd9554f2b10126c42a5f650c93d97",
+ "content_bytes": 8875,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-two-body-verdict",
+ "dir_name": "local-two-body-verdict",
+ "home": "custom-skills",
+ "description": "Judge a two-body (two-character) scene the estate way: contact is a declared relation between named anchors on two rigs — authored, frozen, and evaluated like a clip — never emergent collision physics. A bounded corrector solves toward the declared relations (root offsets → G-4 IK limbs → G-4 look-at head/neck), contact events couple into G-2 state parameters as reaction, and the verdict pack is judged by 17 criteria in three classes (instrument gates / performance measurements / finished-form eye gates) with planted controls in the same run. Use when building, checking, or preparing a verdict pack for any scene where two rigs touch, lean, grip, or nearly touch. Trigger keywords: two-body, contact set, anchors, interpenetration, verdict pack, G-9, grip, ear-lean, reaction coupling, TS-1, planted controls.",
+ "version": "2993d2b8ddc6",
+ "content_sha256": "2993d2b8ddc68a36a53c21606811e6772ef58cf38a40e404efa86b62945824bf",
+ "content_bytes": 21638,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

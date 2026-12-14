@@ -1,0 +1,50 @@
+{
+ "name": "io.github.NTRanch/neemu",
+ "slug": "neemu",
+ "title": "Neemu",
+ "description": "NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/neemu/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"5675591\"\n      }\n    }\n  },\n  \"description\": \"NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.\",\n  \"name\": \"io.github.NTRanch/neemu\",\n  \"packages\": [\n    {\n      \"identifier\": \"neemu\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.2.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/neemu\"\n  },\n  \"title\": \"Neemu\",\n  \"version\": \"0.2.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/neemu\"\n}\n",
+ "server_json_sha256": "f94d0c8246303c0fa29371d028c68031dc4fc5615229036faf1c5e79ec61cff8",
+ "verification": {
+  "tool_count": 15,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": false,
+  "card_state": "not paired — card tool set (2) is a proper subset of the live tool set (15); missing live-only: ['neemu_analyze_voice', 'neemu_assess_voice_clonability', 'neemu_derive_voice', 'neemu_emit_torori_cue']...",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/neemu 0.2.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "15 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "subset",
+    "basis": "not paired — card tool set (2) is a proper subset of the live tool set (15); missing live-only: ['neemu_analyze_voice', 'neemu_assess_voice_clonability', 'neemu_derive_voice', 'neemu_emit_torori_cue']...; card registryName io.github.NTRanch/neemu"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/neemu/bin/neemu"
+   },
+   {
+    "name": "card staleness",
+    "result": "named",
+    "basis": "card of 2026-12-12 enumerates 2 of the 15 live tools"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.2.0",
+  "latest_released": null,
+  "installed": "0.2.0",
+  "status": "server.json of record; live-probed version 0.2.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

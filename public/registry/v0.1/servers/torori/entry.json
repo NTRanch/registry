@@ -1,0 +1,45 @@
+{
+ "name": "io.github.NTRanch/torori",
+ "slug": "torori",
+ "title": "Torori",
+ "description": "NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/torori/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"16ba974\"\n      }\n    }\n  },\n  \"description\": \"NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.\",\n  \"name\": \"io.github.NTRanch/torori\",\n  \"packages\": [\n    {\n      \"identifier\": \"torori\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"1.0.2\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/torori\"\n  },\n  \"title\": \"Torori\",\n  \"version\": \"1.0.2\",\n  \"websiteUrl\": \"https://github.com/NTRanch/torori\"\n}\n",
+ "server_json_sha256": "05769a2c567e692ed61e97ae8bec964480b0fc145b4c21b64a6b17014d7ce626",
+ "verification": {
+  "tool_count": 19,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": true,
+  "card_state": "paired — card tool set == live tool set (19)",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/torori 1.0.2; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "19 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "pass",
+    "basis": "paired — card tool set == live tool set (19); card registryName io.github.NTRanch/torori"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/torori/bin/torori"
+   }
+  ]
+ },
+ "currency": {
+  "published": "1.0.2",
+  "latest_released": null,
+  "installed": "1.0.2",
+  "status": "server.json of record; live-probed version 1.0.2"
+ },
+ "install_state": "installed",
+ "history": []
+}

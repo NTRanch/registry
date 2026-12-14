@@ -1,0 +1,16 @@
+{
+ "name": "local-finish-tranches",
+ "dir_name": "local-finish-tranches",
+ "home": "custom-skills",
+ "description": "Run a per-girl finish tranche on the Prima pilot template: author an append-only lightmap UV (TEXCOORD_2 — the pin's TEXCOORD_1 is a live toon data channel and is never overwritten), bake AO in Cycles behind a planted control and cross-check it against the estate estimator, audit the hair per girl against her own keeper (the D-H1 pattern), prove toon integration by pixel-diff, and preserve the rig by accessor byte-identity — with frame-class captioning (rule 9) throughout. Use when finishing a character artefact, running a finish tranche for a cast member, authoring a lightmap UV set, or baking AO for a pin GLB. Trigger keywords: finish tranche, TEXCOORD_2, lightmap UV, AO bake, occlusionTexture, D-H1 hair audit, toon integration, finished-class.",
+ "version": "fec6e4198e99",
+ "content_sha256": "fec6e4198e99d4045875d98b1b9640e7e264ed593991e8884afc701727f3a71b",
+ "content_bytes": 13291,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

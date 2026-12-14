@@ -1,0 +1,16 @@
+{
+ "name": "local-voice-pipeline",
+ "dir_name": "local-voice-pipeline",
+ "home": "custom-skills",
+ "description": "Build and admit a cast member's voice end to end: author the direction from canon (VOICE-SPECS entry, or a pack-carried brief where no entry exists), generate the lock pack (Qwen3-TTS VoiceDesign primary + ZONOS3-Mini clone set), assemble the hash-verified ear-pass pack, take the Owner's ear admission, and ingest a field-strict voice-record/1 record into the torori registry under the admission law Designed < Anchored < EarAdmitted — with provisional flags carried everywhere and any swap treated as a fresh admission (Aria discipline). Use when building a voice pack, running an ear pass, admitting or swapping a voice, or ingesting voice records into torori. Trigger keywords: voice pack, ear pass, voice-record/1, voice ingest, EarAdmitted, Anchored, Designed, provisional voice, voice lock, torori voice registry.",
+ "version": "94ede4e8221f",
+ "content_sha256": "94ede4e8221f839398ca75c648cd51511bc88e56b0b9143075ac0a9a19d8a95b",
+ "content_bytes": 11875,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

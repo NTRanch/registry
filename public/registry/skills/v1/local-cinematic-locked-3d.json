@@ -1,0 +1,16 @@
+{
+ "name": "local-cinematic-locked-3d",
+ "dir_name": "local-cinematic-locked-3d",
+ "home": "custom-skills",
+ "description": "Author original animation in the cinematic locked-camera 3D grammar measured by WS1 walk family W-2 — the walk batch's most internally consistent family: all members 1920×1080 at 60 fps, one set, one locked low frontal framing (camera 0.0–0.6% nonzero), one-shot spans of 64–99 s, and beats carried by tempo changes inside sustained phrases (accent-beat luma only 1.6–11.7) over a phrase cadence of 0.150–0.550 s. Use for long locked-off 3D performance scenes. Trigger keywords: locked camera, tempo beats, phrase cadence, 1080p60, W-2, Laplace3D bar.",
+ "version": "ce71c88a9443",
+ "content_sha256": "ce71c88a9443067207ba9da8fe92f2e5a08aca87f2a1f5ef288b3bd3d24de867",
+ "content_bytes": 10429,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

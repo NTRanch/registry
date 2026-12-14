@@ -1,0 +1,16 @@
+{
+ "name": "local-night-school-study",
+ "dir_name": "local-night-school-study",
+ "home": "custom-skills",
+ "description": "Run a Night School study plan: the five-pass protocol (Pass 0 intake, Pass 1 timed observation, Pass 2 distillation into Adopt/Adapt/Reject, Pass 3 clean-room rebuild, Pass 4 application and expected-vs-seen gate) over the 57 plans in NTRanch/night-school, with barred-at-intake screening, SHOULD-BE-SEEN before viewing, results-directory anatomy, and Bloch-labelled lesson filing. Use when running, planning, or gating a night school study plan or studying a tutorial video into estate capability. Trigger keywords: night school study plan, five-pass protocol, STUDY-PROTOCOL, technique sheet, clean-room rebuild.",
+ "version": "4d5992d53986",
+ "content_sha256": "4d5992d53986d5415f66789cf9eb75c9f1b8279a00072eca841daada457c793c",
+ "content_bytes": 4369,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

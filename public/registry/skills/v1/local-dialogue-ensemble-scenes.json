@@ -1,0 +1,16 @@
+{
+ "name": "local-dialogue-ensemble-scenes",
+ "dir_name": "local-dialogue-ensemble-scenes",
+ "home": "custom-skills",
+ "description": "Author original animation in the dialogue-ensemble grammar measured by WS1 walk family W-6: 3D ensemble scenes where a shared framing is held and speech beats are carried by head turns, expression swaps, and reaction timing across the lineup — body motion stays small, in-scene text cards appear as physical props, and both measured scenes close near-seamlessly (seam MAE 0.193 and 1.575). Use for dialogue-led ensemble scenes that must loop. Trigger keywords: dialogue ensemble, reaction timing, expression swap, text cards, ensemble loop, W-6.",
+ "version": "624774286c71",
+ "content_sha256": "624774286c7100a0f2780a474451993a9cffb39e17fc214485f1e5b25d091e58",
+ "content_bytes": 8430,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

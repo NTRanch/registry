@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.NTRanch/duenna/generated-from": {
+        "date": "2026-12-10",
+        "generator": "bespoke 0.2.0",
+        "sourceCommit": "cb9e9f8"
+      }
+    }
+  },
+  "description": "Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed",
+  "name": "io.github.NTRanch/duenna",
+  "packages": [
+    {
+      "identifier": "duenna",
+      "registryType": "cargo",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.2.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/NTRanch/duenna"
+  },
+  "title": "Duenna",
+  "version": "0.2.0",
+  "websiteUrl": "https://github.com/NTRanch/duenna"
+}

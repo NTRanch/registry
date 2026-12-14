@@ -1,0 +1,16 @@
+{
+ "name": "local-netorare",
+ "dir_name": "local-netorare",
+ "home": "custom-skills",
+ "description": "Route model-alignment work on the NTRanch NSFW fleet through netorare, its model-alignment MCP front desk: netorare_info, fleet_census, model_census, and alignment_plan are live; since the tracks build (0.3.0), abliteration_run, finetune_run, and lora_train are live as gated jobs, and NR-GATED is the typed refusal a named gate returns when it fails. Use when you need to check a model for alignment, census the fleet's models, plan an abliteration / fine-tune / LoRA operation, or state the law a run would run under — above all the GGUF intake gate (gguf-radar before first load; the poisoned 2026-11 repos hard-excluded). This skill routes and states law; it does not authorize runs. Trigger keywords: netorare, check a model for alignment, fleet_census, model_census, alignment_plan, NR-GATED, GGUF intake gate, abliteration, LoRA training.",
+ "version": "e36a1d5d762d",
+ "content_sha256": "e36a1d5d762d9859297403be1b9b16aa4bed13683a5ee4027835f69a759a78c4",
+ "content_bytes": 9340,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

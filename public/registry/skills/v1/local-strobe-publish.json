@@ -1,0 +1,16 @@
+{
+ "name": "local-strobe-publish",
+ "dir_name": "local-strobe-publish",
+ "home": "custom-skills",
+ "description": "Prepare Strobe for publication per its PUBLICATION.md: the D4 route Steam first, then EroLabs (Android), then Nutaku phase two, plus the staged itch.io upload as the studio's existing channel. Use when preparing a Strobe store page, build, disclosure, or upload checklist for any of these platforms, or when checking what a platform requires. Preparation and checklists only: actual submissions, uploads, fee payments, and account/tax acts are Owner acts and this skill must never present them as agent-executable. Distinct from local-strobe-game (building the game) and other titles' publish skills, which do not transfer. Trigger keywords: strobe publish, strobe steam, PUBLICATION.md, strobe itch upload, butler strobe, erolabs, nutaku, D4 route.",
+ "version": "ce9723be365c",
+ "content_sha256": "ce9723be365cfa17689e002c7c630ac790c98cfe9da6e220fd085f31a69acac2",
+ "content_bytes": 5918,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

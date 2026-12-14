@@ -1,0 +1,16 @@
+{
+ "name": "local-hands-on",
+ "dir_name": "local-hands-on",
+ "home": "custom-skills",
+ "description": "Build or author Hands-On, the NTRanch teaching game: add a level or host, author a Playroom (P1-P9) or Study (S1-S8) level from a real system, work milking-core reaction profiles and the expression ladder, run the Owner-play Evaluation-block verdict workflow, or twin a MoonDeep slice as a Moonlight Track level (M1-M8). Engineering discipline is the sibling local-daddy-style. Use when adding a Hands-On level/host, tuning a reaction profile, or twinning a system into an exercise. Trigger keywords: Hands-On level, teaching game level, milking-core, reaction profile, Evaluation block, Moonlight Track, P1-P9, S1-S8.",
+ "version": "a0463ee93f0c",
+ "content_sha256": "a0463ee93f0c1b149bce4fe96278d5cc3ae2125851b6472519c0b64770565ea7",
+ "content_bytes": 10900,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

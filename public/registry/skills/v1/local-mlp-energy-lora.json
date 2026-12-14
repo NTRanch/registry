@@ -1,0 +1,16 @@
+{
+ "name": "local-mlp-energy-lora",
+ "dir_name": "local-mlp-energy-lora",
+ "home": "custom-skills",
+ "description": "Extract a small LoRA from a full trained LoRA stack member: for each MLP module, keep the smallest rank (floor 4, cap 8) whose cumulative squared-singular-value energy reaches the threshold (0.995 of record), and drop every attention module entirely — the TenStrip MLP-energy method, implemented estate-side and measured on the estate's own MiniMax-H3 LoRAs (1,956 MB → 44.8 MB; 2,386 MB → 86.0 MB). Use when a pipeline wants a LoRA's MLP-borne character / motion seasoning without its attention behaviour, at a fraction of the size, and accepts the measured fidelity cost — or when asked to shrink, downrank, or make a LoRA stackable. Verification is a three-arm render (base / original stack / extracted stack) with frame metrics as diagnostics and the Owner's eye as the gate: the effect-retention correlation (Pearson 0.528 of record) never carries the usability verdict. Trigger keywords: MLP energy LoRA, extract a small LoRA from a full stack, energy downrank, resize_lora energy mode, attention-free LoRA patch, LoRA stackability.",
+ "version": "8afef25b06da",
+ "content_sha256": "8afef25b06daf8d75efe07c7b9ac097cc12bd6d879b2bd6f9001a1d6a92413dc",
+ "content_bytes": 117132,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

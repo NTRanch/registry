@@ -1,0 +1,16 @@
+{
+ "name": "local-seamless-micro-loops",
+ "dir_name": "local-seamless-micro-loops",
+ "home": "custom-skills",
+ "description": "Author original animation in the seamless micro-loop grammar measured by WS1 family B2-2: a short locked-camera loop (2.9–10.0 s) built from one continuous micro-cycle — a 3-frame local period at every measured frame rate — with every frame unique, no holds, and construction-level closure (seam MAE 0.212–1.938 on the 96 px measure). Silent. Use when a piece must loop invisibly at small scale. Trigger keywords: seamless loop, micro-loop, loop closure, 3-frame period, B2-2.",
+ "version": "4b2975db7862",
+ "content_sha256": "4b2975db7862b4d12b5d7dcd5e80da03d4a00c42921f4f915f5ec5109cec9671",
+ "content_bytes": 7083,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

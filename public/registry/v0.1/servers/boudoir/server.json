@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.NTRanch/boudoir": {
+        "agentCard": ".well-known/agent-card.json",
+        "versionNote": "Development register 0.18.0 (two-register versioning: no 1.0 claim). 0.18.0 adds the catalogue_list index mode (S2 of the CCR benefit study, 2026-12-08): the default view is the compact routing index (id, family, format, Bloch content label, status); mode \"full\" returns the historical summary listing byte-identically. Derived from the live surface at 6583ee4c per the derivation clause."
+      },
+      "io.github.NTRanch/boudoir/generated-from": {
+        "date": "2026-12-12",
+        "generator": "bespoke 0.4.0",
+        "sourceCommit": "4105e51"
+      },
+      "io.github.NTRanch/identity": {
+        "cratesIo": "https://crates.io/users/NTRanch",
+        "github": "https://github.com/NTRanch",
+        "publisher": "NTRanch"
+      }
+    }
+  },
+  "description": "Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.",
+  "name": "io.github.NTRanch/boudoir",
+  "packages": [
+    {
+      "identifier": "boudoir",
+      "registryType": "cargo",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.19.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/NTRanch/boudoir"
+  },
+  "title": "Boudoir",
+  "version": "0.19.0",
+  "websiteUrl": "https://github.com/NTRanch/boudoir"
+}

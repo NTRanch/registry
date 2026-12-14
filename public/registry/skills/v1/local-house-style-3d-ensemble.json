@@ -1,0 +1,16 @@
+{
+ "name": "local-house-style-3d-ensemble",
+ "dir_name": "local-house-style-3d-ensemble",
+ "home": "custom-skills",
+ "description": "Author original animation in the house-style 3D ensemble grammar measured by WS1 walk family W-4: seven independent productions sharing one model-family look and one scene architecture — long one-shot multi-beat ensemble scenes (50–128 s) in dressed interiors, with beats carried by reframes, coverage alternation, or full-frame lighting-state changes instead of cuts. Cadence varies by hand (local candidates 0.150–0.500 s, two members none) — the house style is look plus architecture, not a timing law, and this skill says so. Trigger keywords: house style, ensemble scene, lighting beats, reframe beats, W-4.",
+ "version": "ad95677cf64f",
+ "content_sha256": "ad95677cf64f00b398eedd42eb050697e7c9794c2ebc56e45bc863fac1b383c7",
+ "content_bytes": 10425,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

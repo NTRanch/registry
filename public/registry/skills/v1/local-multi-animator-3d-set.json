@@ -1,0 +1,16 @@
+{
+ "name": "local-multi-animator-3d-set",
+ "dir_name": "local-multi-animator-3d-set",
+ "home": "custom-skills",
+ "description": "Author original animation as a multi-animator character set, the construction measured by WS1 walk family W-3: one figure carried across four independent 3D productions by different hands. The shared grammar is deliberately thin — continuous interpolation and a constant figure/render register — and this skill says so plainly: what transfers across a set is a construction menu (long close-framing pair, void-set short, closing 4:3 short), not a cadence. Use when commissioning or reviewing a set of pieces on one figure from multiple animators. Trigger keywords: character set, multi-animator, set discipline, W-3.",
+ "version": "09fe2d76b48e",
+ "content_sha256": "09fe2d76b48ef0115510984360bffa51cc60a8e49e654eba9548c2dbb906b4be",
+ "content_bytes": 8034,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

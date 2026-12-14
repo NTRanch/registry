@@ -1,0 +1,16 @@
+{
+ "name": "local-held-cel-animation",
+ "dir_name": "local-held-cel-animation",
+ "home": "custom-skills",
+ "description": "Author original animation in the held-cel grammar measured by WS1 family B2-4: at scene scale (17.8–48.0 s) the hold is the default state and motion is the interruption — 127–243 measured hold runs per piece at the ≤0.20/255 stillness threshold, exact-repeat shares up to ~11%, long holds of 36–65 frames at act boundaries. Mostly silent; the one sounded member's onsets are not cycle-locked. Use when authoring economical long-form drawn animation. Trigger keywords: held cel, hold economy, hold runs, limited animation, B2-4.",
+ "version": "c46a8801cc75",
+ "content_sha256": "c46a8801cc7540b9a2806429a43f9bc8c4271b6192bb4b42805968642127da6c",
+ "content_bytes": 8807,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

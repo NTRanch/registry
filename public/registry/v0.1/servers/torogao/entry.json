@@ -1,0 +1,50 @@
+{
+ "name": "io.github.NTRanch/torogao",
+ "slug": "torogao",
+ "title": "Torogao",
+ "description": "Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      },\n      \"io.github.NTRanch/torogao\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Server version of record is 0.6.0: the mobile release line — Torogao Mobile completed on the pax/torogao-mobile-20261126 branch (helper-strip wiring, gates re-run on the final tree, branch pushed and read-back verified; record: torogao-mobile-tonight-20261127), the Slint 1.19.1 landing (Decision 6), and the torogao-format D-JSON sorted-keys cure (record: torogao-format-jsonfmt-20261127) — cut over the 0.5.3 CLI release line. The torogao CLI crate in this repo (crates/torogao-cli/Cargo.toml) is 0.6.0. The packages entry is the cargo package only; no mcpb bundle is asserted.\"\n      },\n      \"io.github.NTRanch/torogao/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"ef816e3b\"\n      }\n    }\n  },\n  \"description\": \"Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.\",\n  \"name\": \"io.github.NTRanch/torogao\",\n  \"packages\": [\n    {\n      \"identifier\": \"torogao\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.6.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/torogao\"\n  },\n  \"title\": \"Torogao\",\n  \"version\": \"0.6.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/torogao\"\n}\n",
+ "server_json_sha256": "708d40197a79731365f6fe295af1a7519bd266643d68713fa826c66de74456e3",
+ "verification": {
+  "tool_count": 105,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": false,
+  "card_state": "not paired — card tool set (76) is a proper subset of the live tool set (105); missing live-only: ['meshy_analyze_printability', 'meshy_animate', 'meshy_auto_split', 'meshy_cancel_task']...",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/torogao 0.6.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "105 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "subset",
+    "basis": "not paired — card tool set (76) is a proper subset of the live tool set (105); missing live-only: ['meshy_analyze_printability', 'meshy_animate', 'meshy_auto_split', 'meshy_cancel_task']...; card registryName io.github.NTRanch/torogao"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/torogao/bin/torogao"
+   },
+   {
+    "name": "profile scope",
+    "result": "named",
+    "basis": "card enumerates the default profile (76 tools); the full profile probes 105 (porta-nsfw census)"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.6.0",
+  "latest_released": null,
+  "installed": "0.6.0",
+  "status": "server.json of record; live-probed version 0.6.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

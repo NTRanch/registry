@@ -1,0 +1,45 @@
+{
+ "name": "io.github.NTRanch/ardor",
+ "slug": "ardor",
+ "title": "Ardor",
+ "description": "NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/ardor\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Server version of record is 0.3.0 (dev register; two-register versioning adopted 2026-12-01, version-legitimacy audit 2026-12-01): the ardor crate in this repo is 0.3.0. 0.3.0 is the docs-derivation correction: the advertised surface is 138 tools in 20 contract groups (groups 1-18 plus 7b, and group 20), counted from ardor/src/contracts.rs, the census of record (tools/check_tool_census.py re-derives it). crates.io carries the earlier line (0.1.0, 1.0.0-1.2.0) as published history; the next publish follows the dev register. The packages entry references the cargo registry release; the earlier v1.0.0 mcpb bundle is superseded.\"\n      },\n      \"io.github.NTRanch/ardor/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"02abd29\"\n      },\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      }\n    }\n  },\n  \"description\": \"NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.\",\n  \"name\": \"io.github.NTRanch/ardor\",\n  \"packages\": [\n    {\n      \"identifier\": \"ardor\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.3.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/ardor\"\n  },\n  \"title\": \"Ardor\",\n  \"version\": \"0.3.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/ardor\"\n}\n",
+ "server_json_sha256": "bd9d4b6980b4c3ed4a0cb640a4d4fde5d55cdebd3c0704dd9d1cb1cea163947a",
+ "verification": {
+  "tool_count": 156,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": true,
+  "card_state": "paired — card tool set == live tool set (156)",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/ardor 0.3.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "156 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "pass",
+    "basis": "paired — card tool set == live tool set (156); card registryName io.github.NTRanch/ardor"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/ardor/bin/ardor"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.3.0",
+  "latest_released": null,
+  "installed": "0.3.0",
+  "status": "server.json of record; live-probed version 0.3.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

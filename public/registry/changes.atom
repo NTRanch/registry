@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>NTRanch Registry — changes</title>
+  <id>urn:ntranch-registry:changes:2026-12-14T20:11:32Z</id>
+  <updated>2026-12-14T20:11:32Z</updated>
+  <entry>
+    <title>io.github.NTRanch/ache — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:ache:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/ache added at version 1.6.1</summary>
+    <link href="https://github.com/NTRanch/ache" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/ardor — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:ardor:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/ardor added at version 0.3.0</summary>
+    <link href="https://github.com/NTRanch/ardor" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/bespoke — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:bespoke:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/bespoke added at version 0.4.0</summary>
+    <link href="https://github.com/NTRanch/bespoke" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/boudoir — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:boudoir:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/boudoir added at version 0.19.0</summary>
+    <link href="https://github.com/NTRanch/boudoir" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/duenna — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:duenna:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/duenna added at version 0.2.0</summary>
+    <link href="https://github.com/NTRanch/duenna" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/itchpack — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:itchpack:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/itchpack added at version 0.1.0</summary>
+    <link href="https://github.com/NTRanch/itchpack" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/mesmer — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:mesmer:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/mesmer added at version 0.2.0</summary>
+    <link href="https://github.com/NTRanch/mesmer" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/neemu — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:neemu:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/neemu added at version 0.2.0</summary>
+    <link href="https://github.com/NTRanch/neemu" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/netorare — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:netorare:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/netorare added at version 0.7.0</summary>
+    <link href="https://github.com/NTRanch/netorare" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/torogao — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:torogao:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/torogao added at version 0.6.0</summary>
+    <link href="https://github.com/NTRanch/torogao" />
+  </entry>
+  <entry>
+    <title>io.github.NTRanch/torori — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:torori:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>io.github.NTRanch/torori added at version 1.0.2</summary>
+    <link href="https://github.com/NTRanch/torori" />
+  </entry>
+  <entry>
+    <title>ntranch-skill-index — seeded</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:skills:seeded</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>50 nsfw / nsfw-pure labelled skills seeded into ntranch-skill-index/1</summary>
+    <link href="https://github.com/NTRanch/registry" />
+  </entry>
+</feed>

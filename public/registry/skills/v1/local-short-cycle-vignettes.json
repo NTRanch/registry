@@ -1,0 +1,16 @@
+{
+ "name": "local-short-cycle-vignettes",
+ "dir_name": "local-short-cycle-vignettes",
+ "home": "custom-skills",
+ "description": "Author original animation in the short-cycle full-cadence vignette grammar admitted at the stage-3 walk (2026-11-23) as family N-4: short sounded pieces of 4.3–10.0 s at ~30 fps built around ONE slow cycle of 0.5–4.6 s (median 2.13 s) — only ~2–5 cycles per piece — full cadence, no holds, no repeats. A vignette: a single cyclic idea stated once, briefly. Use for short-form beats and interstitials. Trigger keywords: vignette, short cycle, brief loop piece, N-4.",
+ "version": "8345162421a9",
+ "content_sha256": "8345162421a9149c8ddc5a4636a7454f09bc18ab3b4591816b4b0fdf72e1672e",
+ "content_bytes": 6365,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

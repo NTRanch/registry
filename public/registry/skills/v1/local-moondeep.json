@@ -1,0 +1,16 @@
+{
+ "name": "local-moondeep",
+ "dir_name": "local-moondeep",
+ "home": "custom-skills",
+ "description": "Build a MoonDeep slice, gate it, author conditioning-track data, work the Slint/Android shell, or ship a festival/demo build: core-first architecture (moondeep-core decides, shells only draw), G0-G6 gates with slice test floors, S0-S9 slices, track-data authoring, Slint 1.19.1 Android shell, and festival shipping. This is the game/slice skill - NOT MoonDeep animation authoring (that is local-moondeep-animation: Kotama grammar, freeze-hash clip admission). Use when building a MoonDeep slice, adding a track, working moondeep-slint/APK packaging, or cutting a demo. Trigger keywords: MoonDeep slice, build a MoonDeep slice, moondeep-core, G0-G6, conditioning track, Slint shell, MoonDeep festival.",
+ "version": "eb90a47edfb4",
+ "content_sha256": "eb90a47edfb4185b13cb306711ee65368bdbdde2d0a61bf912302eae8a171e95",
+ "content_bytes": 9199,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

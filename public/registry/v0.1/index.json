@@ -1,0 +1,110 @@
+{
+ "format": "ntranch-mcp-registry-index/0.1",
+ "divergence": "Full index in one document; no cursor/limit pagination.",
+ "snapshot": {
+  "census_tool": "bespoke (roster of record) + era probes",
+  "generated_at": "2026-12-14T20:11:32Z",
+  "seed": "initial seed, 2026-12-14 — the porta-nsfw live census set plus mesmer (bespoke roster), adjudicated firsthand"
+ },
+ "servers": [
+  {
+   "name": "io.github.NTRanch/ache",
+   "title": "Ache",
+   "description": "ache: a unified haptics MCP server: Lovense + Buttplug.io behind one surface, gated by decide()",
+   "version": "1.6.1",
+   "server_json": "/registry/v0.1/servers/ache/server.json",
+   "entry": "/registry/v0.1/servers/ache/entry.json",
+   "versions": "/registry/v0.1/servers/ache/versions"
+  },
+  {
+   "name": "io.github.NTRanch/ardor",
+   "title": "Ardor",
+   "description": "NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.",
+   "version": "0.3.0",
+   "server_json": "/registry/v0.1/servers/ardor/server.json",
+   "entry": "/registry/v0.1/servers/ardor/entry.json",
+   "versions": "/registry/v0.1/servers/ardor/versions"
+  },
+  {
+   "name": "io.github.NTRanch/bespoke",
+   "title": "Bespoke",
+   "description": "Bespoke — the NTRanch fleet skill/agent-card manager: censuses the NTRanch-side /opt members, verifies agent cards against live tools/list, regenerates cards from the live surface, censuses the NSFW-side skill corpus, and carries the nanolize trim surface (skill_trim / tree_trim).",
+   "version": "0.4.0",
+   "server_json": "/registry/v0.1/servers/bespoke/server.json",
+   "entry": "/registry/v0.1/servers/bespoke/entry.json",
+   "versions": "/registry/v0.1/servers/bespoke/versions"
+  },
+  {
+   "name": "io.github.NTRanch/boudoir",
+   "title": "Boudoir",
+   "description": "Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.",
+   "version": "0.19.0",
+   "server_json": "/registry/v0.1/servers/boudoir/server.json",
+   "entry": "/registry/v0.1/servers/boudoir/entry.json",
+   "versions": "/registry/v0.1/servers/boudoir/versions"
+  },
+  {
+   "name": "io.github.NTRanch/duenna",
+   "title": "Duenna",
+   "description": "Duenna: media classification MCP — fathom-video classifier, rating + explicit-tag rule, fail closed",
+   "version": "0.2.0",
+   "server_json": "/registry/v0.1/servers/duenna/server.json",
+   "entry": "/registry/v0.1/servers/duenna/entry.json",
+   "versions": "/registry/v0.1/servers/duenna/versions"
+  },
+  {
+   "name": "io.github.NTRanch/itchpack",
+   "title": "itchpack",
+   "description": "Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only — never uploads.",
+   "version": "0.1.0",
+   "server_json": "/registry/v0.1/servers/itchpack/server.json",
+   "entry": "/registry/v0.1/servers/itchpack/entry.json",
+   "versions": "/registry/v0.1/servers/itchpack/versions"
+  },
+  {
+   "name": "io.github.NTRanch/mesmer",
+   "title": "mesmer",
+   "description": "Mesmer: consent-gated hypnosis canon and delivery MCP — closed taxonomy, fail-closed sessions.",
+   "version": "0.2.0",
+   "server_json": "/registry/v0.1/servers/mesmer/server.json",
+   "entry": "/registry/v0.1/servers/mesmer/entry.json",
+   "versions": "/registry/v0.1/servers/mesmer/versions"
+  },
+  {
+   "name": "io.github.NTRanch/neemu",
+   "title": "Neemu",
+   "description": "NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.",
+   "version": "0.2.0",
+   "server_json": "/registry/v0.1/servers/neemu/server.json",
+   "entry": "/registry/v0.1/servers/neemu/entry.json",
+   "versions": "/registry/v0.1/servers/neemu/versions"
+  },
+  {
+   "name": "io.github.NTRanch/netorare",
+   "title": "Netorare",
+   "description": "Netorare: NTRanch NSFW fleet model-alignment MCP — abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.",
+   "version": "0.7.0",
+   "server_json": "/registry/v0.1/servers/netorare/server.json",
+   "entry": "/registry/v0.1/servers/netorare/entry.json",
+   "versions": "/registry/v0.1/servers/netorare/versions"
+  },
+  {
+   "name": "io.github.NTRanch/torogao",
+   "title": "Torogao",
+   "description": "Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.",
+   "version": "0.6.0",
+   "server_json": "/registry/v0.1/servers/torogao/server.json",
+   "entry": "/registry/v0.1/servers/torogao/entry.json",
+   "versions": "/registry/v0.1/servers/torogao/versions"
+  },
+  {
+   "name": "io.github.NTRanch/torori",
+   "title": "Torori",
+   "description": "NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.",
+   "version": "1.0.2",
+   "server_json": "/registry/v0.1/servers/torori/server.json",
+   "entry": "/registry/v0.1/servers/torori/entry.json",
+   "versions": "/registry/v0.1/servers/torori/versions"
+  }
+ ]
+}

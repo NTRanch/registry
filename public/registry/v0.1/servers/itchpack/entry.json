@@ -1,0 +1,40 @@
+{
+ "name": "io.github.NTRanch/itchpack",
+ "slug": "itchpack",
+ "title": "itchpack",
+ "description": "Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only — never uploads.",
+ "server_json_raw": "{\"$schema\":\"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\"description\":\"Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only — never uploads.\",\"name\":\"io.github.NTRanch/itchpack\",\"repository\":{\"source\":\"github\",\"url\":\"https://github.com/NTRanch/itchpack\"},\"title\":\"itchpack\",\"tools\":[{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"base_dir\":{\"description\":\"Directory relative artefact paths resolve against. Defaults to the server's working directory.\",\"type\":\"string\"},\"spec_json\":{\"description\":\"The pack spec document (JSON). Relative artefact paths resolve against base_dir.\",\"type\":\"string\"}},\"required\":[\"spec_json\"],\"type\":\"object\"},\"name\":\"itchpack_plan\",\"readOnlyHint\":true},{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"base_dir\":{\"description\":\"Directory relative artefact paths resolve against. Defaults to the server's working directory.\",\"type\":\"string\"},\"out_dir\":{\"description\":\"Output directory for the staged pack. Must not already exist.\",\"type\":\"string\"},\"spec_json\":{\"description\":\"The pack spec document (JSON). Relative artefact paths resolve against base_dir.\",\"type\":\"string\"}},\"required\":[\"spec_json\",\"out_dir\"],\"type\":\"object\"},\"name\":\"itchpack_package\",\"readOnlyHint\":false},{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"pack_dir\":{\"description\":\"The staged pack directory to verify.\",\"type\":\"string\"}},\"required\":[\"pack_dir\"],\"type\":\"object\"},\"name\":\"itchpack_verify_pack\",\"readOnlyHint\":true}],\"version\":\"0.1.0\"}",
+ "server_json_sha256": "f49c1a4e1e1018223739717be647903c45faf83aac5c2fc6a5cc5d9a72a5012a",
+ "verification": {
+  "tool_count": 3,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": false,
+  "card_state": "not paired — no agent card in the member repo; the server.json itself embeds the tool list, name-equal to the live census",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/itchpack 0.1.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "3 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "no-card",
+    "basis": "not paired — no agent card in the member repo; the server.json itself embeds the tool list, name-equal to the live census"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.1.0",
+  "latest_released": null,
+  "installed": "0.1.0",
+  "status": "server.json of record; live-probed version 0.1.0"
+ },
+ "install_state": "live-probed",
+ "history": []
+}

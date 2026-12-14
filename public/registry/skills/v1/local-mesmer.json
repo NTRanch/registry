@@ -1,0 +1,16 @@
+{
+ "name": "local-mesmer",
+ "dir_name": "local-mesmer",
+ "home": "custom-skills",
+ "description": "Operate or extend mesmer, NTRanch's consent-gated hypnosis content composer MCP server: 15 tools for consent profiles, envelope checks, canon, theme packs, engagement/replay triggers, server-owned sessions, playlists with typed compounding, and composite delivery. Use when you need to compose a mesmer session package, deliver a theme pack, create or amend a consent profile, build a playlist, deliver a composite, or operate the socket-activated service on primo. Consent is the spine: nothing is generated outside a profile the user created for herself, disclose-before-deliver is fail-closed, and revocation is total. Trigger keywords: mesmer, compose a mesmer session package, consent profile, envelope_check, theme pack, playlist compounding, composite delivery, disclose-before-deliver, MESMER-ENVELOPE-CLASS.",
+ "version": "6e4089e73ba7",
+ "content_sha256": "6e4089e73ba74b8187981f174caebddaa2ae6ad39e52a9ec2bd31fbd6b81dd97",
+ "content_bytes": 19939,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

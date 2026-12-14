@@ -1,0 +1,45 @@
+{
+ "name": "io.github.NTRanch/netorare",
+ "slug": "netorare",
+ "title": "Netorare",
+ "description": "Netorare: NTRanch NSFW fleet model-alignment MCP — abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.",
+ "server_json_raw": "{\n  \"$schema\": \"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json\",\n  \"_meta\": {\n    \"io.modelcontextprotocol.registry/publisher-provided\": {\n      \"io.github.NTRanch/identity\": {\n        \"cratesIo\": \"https://crates.io/users/NTRanch\",\n        \"github\": \"https://github.com/NTRanch\",\n        \"publisher\": \"NTRanch\"\n      },\n      \"io.github.NTRanch/netorare\": {\n        \"agentCard\": \".well-known/agent-card.json\",\n        \"versionNote\": \"Development register 0.4.0 (two-register versioning: no 1.0 claim). The gate-stack build: registration now sits behind the estate Adapter gate stack — every job output is artefact-scanned before registration (gguf-radar for GGUF; the estate model-gate for safetensors, weights-bin, and torch checkpoints; FAIL or SUSPICIOUS blocks, fail-closed), serving eligibility is computed rather than constant (a job declaring zero gates registers its outputs UNGATED, never eligible, with the reason on the entry), and the new artefact_verify tool re-checks a registered artefact's provenance chain — output hash, base pin, dataset freeze — link by link. The tracks remain live: finetune_run, lora_train, and abliteration_run execute the estate sequence (ingest gate with gguf-radar and the 2026-11 hard-excluded repos refused by name, frozen dataset manifests, GPU device discipline that waits and never preempts, trainer adapters for ai-toolkit and torch scripts, first-class gate hooks — g-ident identity, estate media-QA, gate commands). MCP Registry publication remains prepared and Owner-gated.\"\n      },\n      \"io.github.NTRanch/netorare/generated-from\": {\n        \"date\": \"2026-12-12\",\n        \"generator\": \"bespoke 0.4.0\",\n        \"sourceCommit\": \"d2d510b\"\n      }\n    }\n  },\n  \"description\": \"Netorare: NTRanch NSFW fleet model-alignment MCP — abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.\",\n  \"name\": \"io.github.NTRanch/netorare\",\n  \"packages\": [\n    {\n      \"identifier\": \"netorare\",\n      \"registryType\": \"cargo\",\n      \"transport\": {\n        \"type\": \"stdio\"\n      },\n      \"version\": \"0.7.0\"\n    }\n  ],\n  \"repository\": {\n    \"source\": \"github\",\n    \"url\": \"https://github.com/NTRanch/netorare\"\n  },\n  \"title\": \"Netorare\",\n  \"version\": \"0.7.0\",\n  \"websiteUrl\": \"https://github.com/NTRanch/netorare\"\n}\n",
+ "server_json_sha256": "5eb135069ea7348d097b9a5b68ff310b70b2759b26cd3e496dfff1732ba78129",
+ "verification": {
+  "tool_count": 13,
+  "tool_count_basis": "live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)",
+  "card_paired": true,
+  "card_state": "paired — card tool set == live tool set (13)",
+  "checked_at": "2026-12-14T20:11:32Z",
+  "checks": [
+   {
+    "name": "identity (member repo server.json)",
+    "result": "pass",
+    "basis": "server.json declares io.github.NTRanch/netorare 0.7.0; raw sha256 recorded"
+   },
+   {
+    "name": "live tool census",
+    "result": "pass",
+    "basis": "13 tools; live era probe 2026-12-14 (porta-nsfw Phase 1 census, artefacts primo ~/.local/share/pax/porta-sister-census-20261214/)"
+   },
+   {
+    "name": "agent card pairing",
+    "result": "pass",
+    "basis": "paired — card tool set == live tool set (13); card registryName io.github.NTRanch/netorare"
+   },
+   {
+    "name": "install evidence",
+    "result": "pass",
+    "basis": "card invocation command /opt/netorare/bin/netorare"
+   }
+  ]
+ },
+ "currency": {
+  "published": "0.7.0",
+  "latest_released": null,
+  "installed": "0.7.0",
+  "status": "server.json of record; live-probed version 0.7.0"
+ },
+ "install_state": "installed",
+ "history": []
+}

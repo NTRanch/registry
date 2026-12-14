@@ -1,0 +1,16 @@
+{
+ "name": "local-tweened-panel-motion",
+ "dir_name": "local-tweened-panel-motion",
+ "home": "custom-skills",
+ "description": "Author original animation in the tweened panel motion grammar measured by WS1 family B1-4: continuously interpolated (tweened) foreground motion in a fixed composition, running under an independently timed graphic layer — panel state changes, recurring state icons, full-frame exposure/dim layers, blackouts — that carries the beats. Warm figure ramps mix soft modeling with dark boundaries. Use when authoring or reviewing a piece whose foreground tweens while its graphic layer changes state on its own clock. Trigger keywords: tweened panel motion, panel layer, exposure layer, graphic beats over motion, shared clock triptych, B1-4.",
+ "version": "d926edc2d2df",
+ "content_sha256": "d926edc2d2dfb22c69bef5493698fb3c3400fa0759d1a8d13a988dcabc4788b9",
+ "content_bytes": 9439,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

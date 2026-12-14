@@ -1,0 +1,16 @@
+{
+ "name": "local-daddy-style",
+ "dir_name": "local-daddy-style",
+ "home": "custom-skills",
+ "description": "Apply Daddy Style, the Hands-On lane's engineering discipline (SPEC 7.4): explicit contracts, assertions stay in, bounded work with named bounds, typed errors, determinism, no hidden behaviour, safety > performance > developer experience. Use when writing, regenerating, refactoring, or reviewing code in NTRanch/Hands-On (Rust crates, Lua launchers, trial tooling), or when a Hands-On gate requires cargo test / clippy -D warnings / fmt plus a named seed and twin-run hash. Trigger keywords: Daddy Style, Hands-On engineering discipline, SPEC 7.4, milking-core determinism gates.",
+ "version": "8d124cef646f",
+ "content_sha256": "8d124cef646fb9d2c0b484fd1211199943fe4c315a8dc142352a064e5d721dd5",
+ "content_bytes": 5209,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

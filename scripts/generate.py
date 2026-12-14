@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Generate the published surface (public/) from the registry snapshots.
+
+Deterministic: sorted entries, fixed JSON encoding (indent 1,
+ensure_ascii=False, trailing newline) — the encoding discipline of
+record for this surface. Published server.json files are the
+snapshot's server_json_raw bytes, verbatim.
+
+Usage: python3 scripts/generate.py [repo-root]
+"""
+import json, os, sys
+import xml.etree.ElementTree as ET
+
+ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else
+                       os.path.join(os.path.dirname(__file__), ".."))
+
+def dump(obj):
+    return (json.dumps(obj, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
+
+def write(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "wb") as f:
+        f.write(data)
+
+def main():
+    snap = json.load(open(os.path.join(ROOT, "registry", "snapshot.json")))
+    skills = json.load(open(os.path.join(ROOT, "registry", "skills-snapshot.json")))
+    gen_at = snap["snapshot"]["generated_at"]
+    pub = os.path.join(ROOT, "public", "registry")
+
+    servers_index = []
+    for e in sorted(snap["entries"], key=lambda x: x["name"]):
+        slug = e["slug"]
+        base = os.path.join(pub, "v0.1", "servers", slug)
+        write(os.path.join(base, "server.json"), e["server_json_raw"].encode("utf-8"))
+        write(os.path.join(base, "entry.json"), dump(e))
+        write(os.path.join(base, "versions"), dump({
+            "name": e["name"],
+            "versions": [{"version": e["currency"]["published"],
+                          "snapshot_date": gen_at}],
+        }))
+        servers_index.append({
+            "name": e["name"], "title": e["title"],
+            "description": e["description"],
+            "version": e["currency"]["published"],
+            "server_json": f"/registry/v0.1/servers/{slug}/server.json",
+            "entry": f"/registry/v0.1/servers/{slug}/entry.json",
+            "versions": f"/registry/v0.1/servers/{slug}/versions",
+        })
+    write(os.path.join(pub, "v0.1", "index.json"), dump({
+        "format": "ntranch-mcp-registry-index/0.1",
+        "divergence": "Full index in one document; no cursor/limit pagination.",
+        "snapshot": snap["snapshot"],
+        "servers": servers_index,
+    }))
+
+    skills_index = []
+    for e in sorted(skills["entries"], key=lambda x: x["dir_name"]):
+        write(os.path.join(pub, "skills", "v1", e["dir_name"] + ".json"), dump(e))
+        skills_index.append({
+            "name": e["name"], "dir_name": e["dir_name"],
+            "content_label": e["content_label"],
+            "description": e["description"],
+            "entry": f"/registry/skills/v1/{e['dir_name']}.json",
+        })
+    write(os.path.join(pub, "skills", "v1", "index.json"), dump({
+        "format": "ntranch-skill-index/1",
+        "snapshot": skills["snapshot"],
+        "skills": skills_index,
+    }))
+
+    # changes.atom — one "added" entry per server, one for the skills seed.
+    sid = "urn:ntranch-registry:changes:" + gen_at
+    lines = ['<?xml version="1.0" encoding="utf-8"?>',
+             '<feed xmlns="http://www.w3.org/2005/Atom">',
+             "  <title>NTRanch Registry — changes</title>",
+             f"  <id>{sid}</id>",
+             f"  <updated>{gen_at}</updated>"]
+    for e in sorted(snap["entries"], key=lambda x: x["name"]):
+        repo = e["slug"]
+        lines += ["  <entry>",
+                  f"    <title>{e['name']} — added</title>",
+                  f"    <id>urn:ntranch-registry:{gen_at}:{e['slug']}:added</id>",
+                  f"    <updated>{gen_at}</updated>",
+                  f"    <summary>{e['name']} added at version {e['currency']['published']}</summary>",
+                  f'    <link href="https://github.com/NTRanch/{repo}" />',
+                  "  </entry>"]
+    n_sk = len(skills["entries"])
+    lines += ["  <entry>",
+              "    <title>ntranch-skill-index — seeded</title>",
+              f"    <id>urn:ntranch-registry:{gen_at}:skills:seeded</id>",
+              f"    <updated>{gen_at}</updated>",
+              f"    <summary>{n_sk} nsfw / nsfw-pure labelled skills seeded into ntranch-skill-index/1</summary>",
+              '    <link href="https://github.com/NTRanch/registry" />',
+              "  </entry>", "</feed>", ""]
+    atom = "\n".join(lines).encode("utf-8")
+    ET.fromstring(atom)  # well-formedness gate
+    write(os.path.join(pub, "changes.atom"), atom)
+    print(f"generated: {len(servers_index)} servers, {n_sk} skills, at {gen_at}")
+
+if __name__ == "__main__":
+    main()

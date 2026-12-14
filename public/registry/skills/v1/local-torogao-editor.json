@@ -1,0 +1,16 @@
+{
+ "name": "local-torogao-editor",
+ "dir_name": "local-torogao-editor",
+ "home": "custom-skills",
+ "description": "Operate the Torogao editor app itself as a user: the 12 Persona areas (Playroom, Creator, Scenes, Effects, Audio, Writer, Video, Tracking, Toolbox, Convert, Tutorials, Settings), Persona stage vs Nerd mode, rig/scene/playroom workflows, and the editor command skeleton. Use when opening, driving, touring, or teaching Torogao the application, when a lane must use the editor UI rather than author animation through code, or when checking what an area does. Distinct from local-animate-a-character (which owns animation construction routes and gates) and local-torogao-cli (the CLI/MCP surface). Trigger keywords: torogao editor, Persona stage, Nerd mode, Playroom, Creator area, torogao-app, area previews, --persona-audit.",
+ "version": "d9766bc02fab",
+ "content_sha256": "d9766bc02fab0d2a7a5ca9a06ec0b1da3320d9bac74911c63f6aafba651252eb",
+ "content_bytes": 5163,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

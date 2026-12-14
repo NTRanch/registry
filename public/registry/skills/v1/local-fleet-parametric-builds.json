@@ -1,0 +1,16 @@
+{
+ "name": "local-fleet-parametric-builds",
+ "dir_name": "local-fleet-parametric-builds",
+ "home": "custom-skills",
+ "description": "Build a fleet character's rig parametrically: foundry spec of record → the D-654 parametric builder (build_character.py) → panel completion (36 → 57 Fac_ targets by panel algebra) → springs payload derived by key and probed in the estate harness → A10.2 census + A10.1 bend battery gates → pin artefacts (blend + GLB). Keeper portraits govern specs; pins are evidence. Use when building a rig for a cast member who has a spec but no 3D artefact, running a fleet rig batch, completing a face panel, or deriving a springs payload. Trigger keywords: parametric build, fleet rig, build_character.py, D-654 builder, panel completion, foundry spec build, pin admission, springs derive and probe.",
+ "version": "3e80b303b8e0",
+ "content_sha256": "3e80b303b8e06bbc3d540957fcda2235293f4c9214dff66d33d515fbc5e186f6",
+ "content_bytes": 14841,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}
