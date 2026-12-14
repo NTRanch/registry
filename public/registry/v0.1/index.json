@@ -8,6 +8,16 @@
  },
  "servers": [
   {
+   "name": "ai.ntranch/porta-nsfw",
+   "title": "porta-nsfw",
+   "description": "Remote MCP gateway in front of the NTRanch NSFW-lane fleet: the sister instance of porta (same codebase, fully separate deployment), fronting a configured read-only subset of NSFW-lane stdio servers behind one authenticated Streamable HTTP endpoint (legacy initialize-era north face, MCP 2026-07-28 era south face), with a per-tool allowlist gate and an append-only invocation journal. Separate config, auth store, journal, port, service unit, and tunnel profile from the SFW porta instance; never advertised through it.",
+   "version": "0.1.0",
+   "member_class": "gateway",
+   "server_json": "/registry/v0.1/servers/porta-nsfw/server.json",
+   "entry": "/registry/v0.1/servers/porta-nsfw/entry.json",
+   "versions": "/registry/v0.1/servers/porta-nsfw/versions"
+  },
+  {
    "name": "io.github.NTRanch/ache",
    "title": "Ache",
    "description": "ache: a unified haptics MCP server: Lovense + Buttplug.io behind one surface, gated by decide()",

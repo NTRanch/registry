@@ -22,7 +22,7 @@ DOCROOT=/var/www/ntranch-registry
 [ -d "$REPO/public/registry" ] || { echo "published surface missing at $REPO/public — run scripts/generate.py first"; exit 1; }
 
 echo "== sync published surface -> $VPS:$DOCROOT"
-$SSH "sudo mkdir -p $DOCROOT && sudo chown ubuntu:ubuntu $DOCROOT"
+$SSH "sudo mkdir -p $DOCROOT && sudo chown -R ubuntu:ubuntu $DOCROOT"
 rsync -az --delete -e "ssh -i $KEY -o BatchMode=yes" "$REPO/public/" "$VPS:$DOCROOT/"
 $SSH "sudo chown -R www-data:www-data $DOCROOT && sudo find $DOCROOT -type d -exec chmod 755 {} + && sudo find $DOCROOT -type f -exec chmod 644 {} +"
 

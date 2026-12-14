@@ -43,6 +43,10 @@ def main():
             "name": e["name"], "title": e["title"],
             "description": e["description"],
             "version": e["currency"]["published"],
+            # member_class passes through when the snapshot carries
+            # it (gateway members, Owner ruling 2026-12-14): the
+            # index marks the class; entry.json carries the route.
+            **({"member_class": e["member_class"]} if e.get("member_class") else {}),
             "server_json": f"/registry/v0.1/servers/{slug}/server.json",
             "entry": f"/registry/v0.1/servers/{slug}/entry.json",
             "versions": f"/registry/v0.1/servers/{slug}/versions",

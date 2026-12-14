@@ -4,6 +4,13 @@
   <id>urn:ntranch-registry:changes:2026-12-14T20:11:32Z</id>
   <updated>2026-12-14T20:11:32Z</updated>
   <entry>
+    <title>ai.ntranch/porta-nsfw — added</title>
+    <id>urn:ntranch-registry:2026-12-14T20:11:32Z:porta-nsfw:added</id>
+    <updated>2026-12-14T20:11:32Z</updated>
+    <summary>ai.ntranch/porta-nsfw added at version 0.1.0</summary>
+    <link href="https://github.com/NTRanch/porta-nsfw" />
+  </entry>
+  <entry>
     <title>io.github.NTRanch/ache — added</title>
     <id>urn:ntranch-registry:2026-12-14T20:11:32Z:ache:added</id>
     <updated>2026-12-14T20:11:32Z</updated>

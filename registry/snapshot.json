@@ -417,6 +417,113 @@
    "history": []
   },
   {
+   "name": "ai.ntranch/porta-nsfw",
+   "slug": "porta-nsfw",
+   "title": "porta-nsfw",
+   "description": "Remote MCP gateway in front of the NTRanch NSFW-lane fleet: the sister instance of porta (same codebase, fully separate deployment), fronting a configured read-only subset of NSFW-lane stdio servers behind one authenticated Streamable HTTP endpoint (legacy initialize-era north face, MCP 2026-07-28 era south face), with a per-tool allowlist gate and an append-only invocation journal. Separate config, auth store, journal, port, service unit, and tunnel profile from the SFW porta instance; never advertised through it.",
+   "server_json_raw": "{\"description\":\"Remote MCP gateway in front of the NTRanch NSFW-lane fleet: the sister instance of porta (same codebase, fully separate deployment), fronting a configured read-only subset of NSFW-lane stdio servers behind one authenticated Streamable HTTP endpoint (legacy initialize-era north face, MCP 2026-07-28 era south face), with a per-tool allowlist gate and an append-only invocation journal. Separate config, auth store, journal, port, service unit, and tunnel profile from the SFW porta instance; never advertised through it.\",\"endpoint\":{\"auth\":\"OAuth 2.1 authorization-code + PKCE (S256), embedded single-user authorization server; DCR and client-id metadata documents supported\",\"defaultBind\":\"127.0.0.1:8980\",\"path\":\"/mcp\"},\"invocation\":{\"args\":[\"serve\",\"--config\",\"/home/phaedrus/.local/share/porta-nsfw/porta-nsfw.toml\"],\"command\":\"/home/phaedrus/.local/share/porta-nsfw/bin/porta\",\"note\":\"porta-nsfw is an HTTP service, not a stdio MCP server; the fleet side it fronts is stdio. Installed user-local on primo. NSFW-lane member: this server.json lives only in the NTRanch tree; it does not join the SFW-facing qompass.ai registry.\"},\"name\":\"ai.ntranch/porta-nsfw\",\"transport\":\"streamable-http\",\"version\":\"0.1.0\"}",
+   "server_json_sha256": "dfc725a3c7b0d9a0cda8bc4b42ed38826f3b6cec8c65dba09494ea2d04b912e4",
+   "verification": {
+    "tool_count": 170,
+    "tool_count_basis": "gateway surface, not porta-nsfw's own tools: the 170 read tools are the ten backend members' tools fronted through the gateway under backend-namespaced names (ache 4, ardor 68, bespoke 6, boudoir 9, duenna 4, itchpack 2, neemu 2, netorare 9, torogao 54, torori 12), counted firsthand from the deployed gateway config (live config byte-identical to the repo porta-nsfw.toml of record) and the deployment record's live probe (~/workspace/porta-sister-nsfw-20261214/RECORD.md); porta-nsfw implements no MCP tools of its own — see the entry's gateway block",
+    "card_paired": false,
+    "card_state": "not a tool-pairing card — the gateway's card (specs/agent-card.json in NTRanch/porta-nsfw) declares the gateway skill, not a tool list, so there is no card tool set to pair against a census; the pairing legs that apply hold (see checks). The backend members' own cards pair in their own entries",
+    "checked_at": "2026-12-14T20:39:46Z",
+    "checks": [
+     {
+      "name": "identity (member repo server.json)",
+      "result": "pass",
+      "basis": "server.json declares ai.ntranch/porta-nsfw 0.1.0 (repo NTRanch/porta-nsfw, branch pax/porta-nsfw-deploy-20261214 @ 0ba2b5f); raw sha256 recorded"
+     },
+     {
+      "name": "live tool census",
+      "result": "pass",
+      "basis": "170 read tools across 10 backends; counted firsthand 2026-12-14 from the deployed config (live ~/.local/share/porta-nsfw/porta-nsfw.toml byte-identical to the repo config of record) and the deployment record's live probe; porta-nsfw.service active, healthz ok with down_backends []"
+     },
+     {
+      "name": "agent card pairing",
+      "result": "pass",
+      "basis": "in-lane verification (gateway registry-join lane, 2026-12-14): card (specs/agent-card.json) carries all required A2A fields; card version 0.1.0 == server.json version; card url http://127.0.0.1:8980/mcp == server.json endpoint (defaultBind 127.0.0.1:8980 + path /mcp); card name == slug 'porta-nsfw'; the card's single skill names exactly the ten backends the live gateway fronts; gunsmith card_verify unavailable — GUN-NO-SUCH-MEMBER (not a gunsmith census member)"
+     },
+     {
+      "name": "install evidence",
+      "result": "pass",
+      "basis": "systemd user unit porta-nsfw.service active on primo; binary /home/phaedrus/.local/share/porta-nsfw/bin/porta; healthz ok at check time"
+     }
+    ]
+   },
+   "currency": {
+    "published": "0.1.0",
+    "latest_released": null,
+    "installed": "0.1.0",
+    "status": "server.json of record; live service at 0.1.0"
+   },
+   "install_state": "installed",
+   "history": [],
+   "member_class": "gateway",
+   "gateway": {
+    "transport": "streamable-http",
+    "endpoint": "http://127.0.0.1:8980/mcp",
+    "bind": "127.0.0.1:8980 (loopback only; the port is never exposed directly)",
+    "remote_route": "the sister's own OpenAI Secure MCP Tunnel profile is prepared in its repo (tunnel-profile.toml) but its tunnel + runtime key are a pending Owner act (deployment record, 2026-12-14) — until then the gateway is reachable on primo's loopback only, and never through the SFW porta instance",
+    "auth": "OAuth 2.1 authorization-code + PKCE (S256); embedded single-user authorization server; dynamic client registration and client-id metadata documents supported; separate auth store from the SFW porta",
+    "backends": [
+     {
+      "member": "io.github.NTRanch/ache",
+      "slug": "ache",
+      "exposed_read_tools": 4
+     },
+     {
+      "member": "io.github.NTRanch/ardor",
+      "slug": "ardor",
+      "exposed_read_tools": 68
+     },
+     {
+      "member": "io.github.NTRanch/bespoke",
+      "slug": "bespoke",
+      "exposed_read_tools": 6
+     },
+     {
+      "member": "io.github.NTRanch/boudoir",
+      "slug": "boudoir",
+      "exposed_read_tools": 9
+     },
+     {
+      "member": "io.github.NTRanch/duenna",
+      "slug": "duenna",
+      "exposed_read_tools": 4
+     },
+     {
+      "member": "io.github.NTRanch/itchpack",
+      "slug": "itchpack",
+      "exposed_read_tools": 2
+     },
+     {
+      "member": "io.github.NTRanch/neemu",
+      "slug": "neemu",
+      "exposed_read_tools": 2
+     },
+     {
+      "member": "io.github.NTRanch/netorare",
+      "slug": "netorare",
+      "exposed_read_tools": 9
+     },
+     {
+      "member": "io.github.NTRanch/torogao",
+      "slug": "torogao",
+      "exposed_read_tools": 54
+     },
+     {
+      "member": "io.github.NTRanch/torori",
+      "slug": "torori",
+      "exposed_read_tools": 12
+     }
+    ],
+    "exposed_read_tools_total": 170,
+    "note": "Gateway member (Owner ruling 2026-12-14): porta-nsfw fronts its backends' read tools under backend-namespaced names behind one authenticated endpoint. The backends are registry members in their own right; their tools are not porta-nsfw's own, and this entry does not re-publish them as such. Write and destructive tools are excluded by name in the deployment config. lupin is NOT a backend of this gateway: it was held out at deployment (dual-lane, not nsfw-of-record) and any exposure widening is a separate Owner ruling."
+   }
+  },
+  {
    "name": "io.github.NTRanch/torogao",
    "slug": "torogao",
    "title": "Torogao",
