@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-personality-extraction",
+ "dir_name": "local-nsfw-personality-extraction",
+ "home": "custom-skills",
+ "description": "Extract a character's personality from a studied work into an estate-usable, identity-locked character: the per-field provenance ledger discipline (EVIDENCED / INFERRED / PROPOSED / NO-DATA), evidence-class honesty for every inference route, the persona-conditioning pipeline from script text to a served persona, canon construction under keeper-portrait governance, signature-kink canon, and the face/body anchor routes; gates are the Step-0 identity lock, the ledger's source/quote rule, and the Owner's eye. Trigger when extracting or reconstructing a character from a game, building a persona from scripts, or when the request is vague — \"who is she, really\", \"pull her personality from the game\", \"make her playable\".",
+ "version": "a148e3dca55d",
+ "content_sha256": "a148e3dca55db6d2c2b4a5986bcd32000c451f9057110d3f2b4bfdd7ac2d080d",
+ "content_bytes": 7493,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

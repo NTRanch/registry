@@ -19,11 +19,17 @@ manifests and a live census, never asserted.
 - `registry/skills-snapshot.json` — skill index
   (`ntranch-skill-index/1`): every skill whose frontmatter of
   record carries `content_label: nsfw` or `nsfw-pure`.
+- `registry/tooling-snapshot.json` — tooling index
+  (`ntranch-tooling-index/1`): the lane's MCP servers, gateway,
+  and cueing surface (Tasks, skills-over-MCP, extensions), each
+  member's paths verified firsthand on primo.
 - `public/` — the published surface, generated from the
   snapshots by `scripts/generate.py`:
   - `public/registry/v0.1/index.json` + `servers/<slug>/`
     (`server.json`, `entry.json`, `versions`)
   - `public/registry/skills/v1/index.json` + one JSON per skill
+  - `public/registry/tooling/v1/index.json` + one JSON per
+    tooling member, and `public/registry/tooling/changes.atom`
   - `public/registry/changes.atom`
 - `scripts/verify.py` — read-back verification: the published
   surface byte-compared against the snapshots of record.

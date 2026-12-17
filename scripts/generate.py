@@ -73,6 +73,40 @@ def main():
         "skills": skills_index,
     }))
 
+    # Tooling index (ntranch-tooling-index/1) — the lane's tooling
+    # layer beside the skills layer, generated from its own snapshot
+    # under the same discipline (landing 2026-12-16: generate.py was
+    # taught the tooling surface rather than carrying its files as
+    # static artefacts, so regeneration reproduces the whole surface).
+    tooling = json.load(open(os.path.join(ROOT, "registry", "tooling-snapshot.json")))
+    t_gen = tooling["snapshot"]["generated_at"]
+    t_entries = sorted(tooling["entries"], key=lambda x: x["slug"])
+    for e in t_entries:
+        write(os.path.join(pub, "tooling", "v1", e["slug"] + ".json"),
+              dump({"format": "ntranch-tooling-index/1", "entry": e}))
+    write(os.path.join(pub, "tooling", "v1", "index.json"), dump({
+        "format": "ntranch-tooling-index/1",
+        "generated_at": t_gen,
+        "members": [{"slug": e["slug"], "kind": e["kind"], "name": e["name"],
+                     "href": e["slug"] + ".json"} for e in t_entries],
+    }))
+    t_lines = ['<?xml version="1.0" encoding="utf-8"?>',
+               '<feed xmlns="http://www.w3.org/2005/Atom">',
+               "  <id>urn:ntranch-registry:tooling:changes</id>",
+               "  <title>NTRanch registry — tooling changes</title>",
+               f"  <updated>{t_gen}</updated>"]
+    for e in t_entries:
+        t_lines += ["  <entry>",
+                    f"    <id>urn:ntranch-registry:tooling:{e['slug']}</id>",
+                    f"    <title>{e['slug']} ({e['kind']})</title>",
+                    f"    <updated>{t_gen}</updated>",
+                    f"    <summary>Tooling census entry: {e['name']} — binary {e['binary']}.</summary>",
+                    "  </entry>"]
+    t_lines += ["</feed>", ""]
+    t_atom = "\n".join(t_lines).encode("utf-8")
+    ET.fromstring(t_atom)  # well-formedness gate
+    write(os.path.join(pub, "tooling", "changes.atom"), t_atom)
+
     # changes.atom — one "added" entry per server, one for the skills seed.
     sid = "urn:ntranch-registry:changes:" + gen_at
     lines = ['<?xml version="1.0" encoding="utf-8"?>',
@@ -100,7 +134,7 @@ def main():
     atom = "\n".join(lines).encode("utf-8")
     ET.fromstring(atom)  # well-formedness gate
     write(os.path.join(pub, "changes.atom"), atom)
-    print(f"generated: {len(servers_index)} servers, {n_sk} skills, at {gen_at}")
+    print(f"generated: {len(servers_index)} servers, {n_sk} skills, {len(t_entries)} tooling, at {gen_at}")
 
 if __name__ == "__main__":
     main()

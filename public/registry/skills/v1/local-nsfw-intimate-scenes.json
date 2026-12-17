@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-intimate-scenes",
+ "dir_name": "local-nsfw-intimate-scenes",
+ "home": "custom-skills",
+ "description": "Author an intimate two-body scene from declared contact to a gated, verdict-passed result: contact as authored anchor relations, the compile-time contact solve, per-problem two-body method selection, sustained-scene composition laws, reaction coupling into performance, loop construction, stage-locked face/body/voice/SFX, and the 17-criterion verdict discipline; gates are the contact census, determinism twins, and judged-size eye gates. Trigger when building, animating, or judging a two-character intimate scene, a sex scene, a paired loop, or when the request is vague — \"animate them together\", \"make the scene work\", \"their hands don't meet\".",
+ "version": "4624c58605ca",
+ "content_sha256": "4624c58605cad843f3ca5788606d1494328515bf360b0afff5401e295874c359",
+ "content_bytes": 8979,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

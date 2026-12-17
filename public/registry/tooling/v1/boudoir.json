@@ -1,0 +1,22 @@
+{
+ "format": "ntranch-tooling-index/1",
+ "entry": {
+  "slug": "boudoir",
+  "kind": "mcp-server",
+  "name": "ai.ntranch/boudoir",
+  "binary": "/opt/boudoir/bin/boudoir",
+  "companion_binaries": [],
+  "config_dir": "~/.config/boudoir",
+  "data_home": "~/.local/share/boudoir",
+  "env_vars": [],
+  "transport": "stdio",
+  "live": {
+   "bespoke_verify": "match (name, version 0.19.0)",
+   "tools_census_of_record": 10
+  },
+  "tasks": {
+   "task_augmented": false,
+   "evidence": "no tasks wiring of record"
+  }
+ }
+}

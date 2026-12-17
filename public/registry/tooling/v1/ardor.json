@@ -1,0 +1,22 @@
+{
+ "format": "ntranch-tooling-index/1",
+ "entry": {
+  "slug": "ardor",
+  "kind": "mcp-server",
+  "name": "ai.ntranch/ardor",
+  "binary": "/opt/ardor/bin/ardor",
+  "companion_binaries": [],
+  "config_dir": "~/.config/ardor",
+  "data_home": "~/.local/share/ardor",
+  "env_vars": [],
+  "transport": "stdio",
+  "live": {
+   "bespoke_verify": "match (name, version 0.3.0)",
+   "tools_census_of_record": 156
+  },
+  "tasks": {
+   "task_augmented": true,
+   "evidence": "MCP Tasks landing 2026-12-15; prior binary on disk as /opt/ardor/bin/ardor.bak-20261215-mcp-tasks-landing"
+  }
+ }
+}

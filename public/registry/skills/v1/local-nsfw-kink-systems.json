@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-kink-systems",
+ "dir_name": "local-nsfw-kink-systems",
+ "home": "custom-skills",
+ "description": "Design and build kink mechanics as game systems from the estate's RE lessons: the 36-entry mechanism catalogue's four-axis classification, the wakener as a first-class consent primitive, triggers as data, session block architecture, corruption/kink progression ladders, consent-and-content gating patterns, signature-kink character law, and the gated ache haptics channel; gates are catalogue-ID citation, consent-architecture binding, and adversarial sim tests. Trigger when designing a kink system, classifying a mechanism from a studied work, adding a fetish mechanic to a title, or when the request is vague — \"give her a kink system\", \"how does this game's hypnosis/corruption work as a mechanic\", \"make the fetish playable\".",
+ "version": "db06a4ec3af8",
+ "content_sha256": "db06a4ec3af85e9dc73b82beaccd603c2a066c8490d16c707aca9538b4be040f",
+ "content_bytes": 9166,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,0 +1,31 @@
+{
+ "format": "ntranch-tooling-index/1",
+ "entry": {
+  "slug": "torogao",
+  "kind": "mcp-server",
+  "name": "ai.ntranch/torogao",
+  "binary": "/opt/torogao/bin/torogao",
+  "companion_binaries": [
+   "/opt/torogao/bin/torogao-app",
+   "/opt/torogao/bin/torogao-model",
+   "/opt/torogao/bin/torogao-model-mcp",
+   "/opt/torogao/bin/actor-mcp",
+   "/opt/torogao/bin/l2d_intake",
+   "/opt/torogao/bin/puppet_contract",
+   "/opt/torogao/bin/geofunc_probe"
+  ],
+  "config_dir": "~/.config/torogao",
+  "data_home": null,
+  "data_home_note": "verified absent 2026-12-16 — no plain ~/.local/share/torogao; related homes exist: torogao-workbench, torogao-geofunc, torogao-mobile-facade, torogao-mobile-seat",
+  "env_vars": [],
+  "transport": "stdio",
+  "live": {
+   "bespoke_verify": "match (name, version 0.6.0)",
+   "tools_census_of_record": "105 (full profile)"
+  },
+  "tasks": {
+   "task_augmented": true,
+   "evidence": "MCP Tasks wiring landed 2026-12-15; prior binary on disk as /opt/torogao/bin/torogao.bak-20261215-taskswiring"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-hypnosis-scenes",
+ "dir_name": "local-nsfw-hypnosis-scenes",
+ "home": "custom-skills",
+ "description": "Build a hypnosis scene, session, or title mechanic from the estate's RE lessons on the §3-CLEARED titles: compositional suggestion grammar, flat drama state, function-specific app induction, trigger/wakener primitives, trance displayed through eye/face state, the stable session block architecture, SSB-AM layered audio under Addition D, and mesmer's consent architecture as a mechanism; gates are the §3 determination, null-calibrated verification, and the consent spine. Trigger when authoring a hypnosis scene or session, porting a hypnosis app's mechanics, designing trance/suggestion systems, or when the request is vague — \"make a hypnosis scene\", \"how does the app put her under\", \"add a trigger\".",
+ "version": "fd5e1a783048",
+ "content_sha256": "fd5e1a783048c5c0c19160d159ee29c6630bf7b2cc0d6d1f9087b2569f308ecc",
+ "content_bytes": 10277,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

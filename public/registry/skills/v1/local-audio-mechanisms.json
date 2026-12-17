@@ -1,0 +1,16 @@
+{
+ "name": "local-audio-mechanisms",
+ "dir_name": "local-audio-mechanisms",
+ "home": "custom-skills",
+ "description": "Design guidance for the estate's two studied audio mechanisms: RVQ audio tokenization (EnCodec mechanism — prefix-nested codebook grids as an estate-internal analysis/census representation, spec shape audio-token/1) and localized audio watermarking (AudioSeal mechanism — a tiled 16-bit in-band provenance payload with per-sample detection, spec shape audio-mark/1). Use when designing torori storage/transmission for audio, planning a corpus audio census representation, deciding whether a token grid or a watermark belongs in a flow, or scoping a clean-room build of either mechanism. Companion to local-torori-catalogue (torori operations) and local-voice-pipeline (Aria voice admission); this skill is the mechanism/design layer, not an operating skill. Trigger keywords: EnCodec, RVQ, audio tokenizer, codebook grid, audio-token/1, AudioSeal, watermark, provenance marking, audio-mark/1, stem census representation.",
+ "version": "79d7a2e65632",
+ "content_sha256": "79d7a2e656321b1d65e6b1a0f1418091ce273b4c6c4f405bac7da811ce9485d5",
+ "content_bytes": 7606,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

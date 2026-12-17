@@ -1,0 +1,23 @@
+{
+ "format": "ntranch-tooling-index/1",
+ "entry": {
+  "slug": "itchpack",
+  "kind": "mcp-server",
+  "name": "ai.ntranch/itchpack",
+  "binary": "/opt/itchpack/bin/itchpack-mcp",
+  "companion_binaries": [],
+  "config_dir": "~/.config/itchpack",
+  "data_home": null,
+  "data_home_note": "verified absent 2026-12-16",
+  "env_vars": [],
+  "transport": "stdio",
+  "live": {
+   "bespoke_verify": "version match 0.1.0; server.name DISAGREE — card 'itchpack' vs live 'itchpack-mcp' (finding F-T2)",
+   "tools_census_of_record": 3
+  },
+  "tasks": {
+   "task_augmented": false,
+   "evidence": "no tasks wiring of record"
+  }
+ }
+}

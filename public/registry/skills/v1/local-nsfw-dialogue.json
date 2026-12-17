@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-dialogue",
+ "dir_name": "local-nsfw-dialogue",
+ "home": "custom-skills",
+ "description": "Write and build NSFW dialogue from the estate's dialogue-mechanism lessons: speaker attribution as a solved mechanism, the reaction-is-the-edit ensemble discipline, dialogue as state-writes (choice + conditional read-back), voice-per-character under Aria discipline, English production with idiomatic UI strings, and the translation QA route through the launcher; gates are attribution accuracy on planted controls, register traced to corpus evidence, and the Owner's ear for voice. Trigger when writing scene dialogue, building dialogue systems, attributing speakers in extracted scripts, or when the request is vague — \"write her lines\", \"the dialogue feels flat\", \"who says this line\".",
+ "version": "9e5e17826d74",
+ "content_sha256": "9e5e17826d7430083e28e24a483f995ee0fcc33c3316fa96f391b60c3ab0fe61",
+ "content_bytes": 6961,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

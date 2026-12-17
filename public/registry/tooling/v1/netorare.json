@@ -1,0 +1,23 @@
+{
+ "format": "ntranch-tooling-index/1",
+ "entry": {
+  "slug": "netorare",
+  "kind": "mcp-server",
+  "name": "ai.ntranch/netorare",
+  "binary": "/opt/netorare/bin/netorare",
+  "companion_binaries": [],
+  "config_dir": "~/.config/netorare",
+  "data_home": "~/.local/share/netorare",
+  "env_vars": [],
+  "transport": "stdio",
+  "live": {
+   "bespoke_verify": "match (name, version 0.7.0)",
+   "tools_census_of_record": 13
+  },
+  "tasks": {
+   "task_augmented": false,
+   "evidence": "no tasks wiring of record",
+   "recommendation": "job-class tools (abliteration_run, finetune_run, lora_train) are the lane's natural SEP-2663 candidates — recommendation of this census, not a wiring claim"
+  }
+ }
+}

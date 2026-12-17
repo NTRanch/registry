@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:ntranch-registry:tooling:changes</id>
+  <title>NTRanch registry — tooling changes</title>
+  <updated>2026-12-17T03:20:45Z</updated>
+  <entry>
+    <id>urn:ntranch-registry:tooling:ache</id>
+    <title>ache (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/ache — binary /opt/ache/bin/ache.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:ardor</id>
+    <title>ardor (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/ardor — binary /opt/ardor/bin/ardor.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:bespoke</id>
+    <title>bespoke (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/bespoke — binary /opt/bespoke/bin/bespoke.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:boudoir</id>
+    <title>boudoir (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/boudoir — binary /opt/boudoir/bin/boudoir.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:duenna</id>
+    <title>duenna (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/duenna — binary /opt/duenna/bin/duenna.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:itchpack</id>
+    <title>itchpack (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/itchpack — binary /opt/itchpack/bin/itchpack-mcp.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:mesmer</id>
+    <title>mesmer (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/mesmer — binary /opt/mesmer/bin/mesmer.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:neemu</id>
+    <title>neemu (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/neemu — binary /opt/neemu/bin/neemu.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:netorare</id>
+    <title>netorare (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/netorare — binary /opt/netorare/bin/netorare.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:porta-nsfw</id>
+    <title>porta-nsfw (gateway)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/porta-nsfw — binary ~/.local/share/porta-nsfw/bin/porta.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:torogao</id>
+    <title>torogao (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/torogao — binary /opt/torogao/bin/torogao.</summary>
+  </entry>
+  <entry>
+    <id>urn:ntranch-registry:tooling:torori</id>
+    <title>torori (mcp-server)</title>
+    <updated>2026-12-17T03:20:45Z</updated>
+    <summary>Tooling census entry: ai.ntranch/torori — binary /opt/torori/bin/torori.</summary>
+  </entry>
+</feed>

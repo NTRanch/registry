@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-ahegao-scenes",
+ "dir_name": "local-nsfw-ahegao-scenes",
+ "home": "custom-skills",
+ "description": "Author and judge ahegao and climax face work from the estate's measured face-state system: the eight-channel S0–S4 taxonomy, the 32-code ahegao family (torogao-ahegao/1) with its calibration gates, the stage parameter driving face/body/voice/SFX together, ahegao as the top of the arc (never a default), whole-body expression law, and the judged-size stills + mechanism-probe verdict discipline; gates are the anchor-exactness battery, Rule-10 expression proof, and the corpus-anchored fluidity tiers. Trigger when building an ahegao or orgasm face/scene, calibrating climax expressions, or when the request is vague — \"give her the face\", \"the climax expression is wrong\", \"make it more ahegao\".",
+ "version": "4658d34b3df4",
+ "content_sha256": "4658d34b3df408b698465308484fec5ebd68467ad8e62c096f36b7e80fc66007",
+ "content_bytes": 7112,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -4,8 +4,8 @@
 Checks the published surface against the snapshots of record:
 every published server.json byte-matches the snapshot's stored
 sha256 (and its server_json_raw), index membership equals
-snapshot membership on both the server and skill surfaces, and
-the change feed parses. Works against any root: a local clone,
+snapshot membership on the server, skill, and tooling surfaces,
+and the change feeds parse. Works against any root: a local clone,
 a fresh clone of the remote, or a tree fetched over the onion
 (see deploy/verify-onion.sh).
 
@@ -62,11 +62,30 @@ for e in skills["entries"]:
     except Exception as ex:
         check(False, "skill " + e["dir_name"], str(ex))
 
+tooling = json.load(open(os.path.join(ROOT, "registry", "tooling-snapshot.json")))
+tidx = json.load(open(os.path.join(pub, "tooling", "v1", "index.json")))
+check(sorted(m["slug"] for m in tidx["members"]) == sorted(e["slug"] for e in tooling["entries"]),
+      "tooling index membership", f"{len(tidx['members'])} members")
+for e in tooling["entries"]:
+    p = os.path.join(pub, "tooling", "v1", e["slug"] + ".json")
+    try:
+        ent = json.load(open(p))
+        check(ent.get("format") == "ntranch-tooling-index/1" and ent["entry"] == e,
+              "tooling " + e["slug"], "published entry == snapshot entry")
+    except Exception as ex:
+        check(False, "tooling " + e["slug"], str(ex))
+
 try:
     ET.parse(os.path.join(pub, "changes.atom"))
     check(True, "changes.atom", "well-formed XML")
 except Exception as ex:
     check(False, "changes.atom", str(ex))
+
+try:
+    ET.parse(os.path.join(pub, "tooling", "changes.atom"))
+    check(True, "tooling changes.atom", "well-formed XML")
+except Exception as ex:
+    check(False, "tooling changes.atom", str(ex))
 
 print("RESULT:", "FAIL" if fails else "PASS", f"({len(fails)} failures)")
 sys.exit(1 if fails else 0)

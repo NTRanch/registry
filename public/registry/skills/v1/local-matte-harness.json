@@ -1,0 +1,16 @@
+{
+ "name": "local-matte-harness",
+ "dir_name": "local-matte-harness",
+ "home": "custom-skills",
+ "description": "Operate the estate matting harness (matte, D-747) on primo: neural background removal for character stills and cel sources under pinned, licence-cleared weights — and the traps around it. Carries the refusal discipline (banned weights refused by name at the request layer; hosted/cloud sessions refused through the same gate on the no-egress rule), the edge-mode ladder with colour decontamination as the default rung, and the output-contract cures proven 2026-12-16: never take the library's default cutout (it premultiplies RGB against black), estimate background colour from the SOURCE image's border ring — never from a cutout — and guarantee a probability alpha (sigmoid on out-of-range arrays) before any normalisation. Also the A/B fixture protocol for judging a matting change: hash-verified fixtures of record, coverage compared against the recorded numbers, semi-band definitions stated before any share is compared. Use when matting a still, changing the harness, judging a matting model or rung, or reviewing matte outputs for edge defects. Trigger keywords: matte, matting, rembg, birefnet, background removal, cutout, premultiplied alpha, edge mode, decontaminate, cloud session refusal, A/B fixtures.",
+ "version": "4727a842d3db",
+ "content_sha256": "4727a842d3db0189d58ad3008f64cd33de75ad9de3b0fd6ede7f39a96130c4b5",
+ "content_bytes": 8894,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}
