@@ -60,6 +60,18 @@
   }
  },
  "skills": {
+  "ache-haptics": {
+   "primary": "mcp-fleet",
+   "secondary": [],
+   "source": "registry"
+  },
+  "ardor-name-clearance": {
+   "primary": "corpus-research",
+   "secondary": [
+    "game-engines-makers"
+   ],
+   "source": "registry"
+  },
   "local-3d-scene-authoring": {
    "primary": "mesh-3d-pipeline",
    "secondary": [
@@ -166,8 +178,10 @@
    "source": "registry"
   },
   "local-gametoml-cure": {
-   "primary": "game-titles",
-   "secondary": [],
+   "primary": "game-engines-makers",
+   "secondary": [
+    "process-craft"
+   ],
    "source": "registry"
   },
   "local-hands-on": {

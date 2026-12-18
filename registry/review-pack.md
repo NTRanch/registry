@@ -1,0 +1,64 @@
+# Review pack: skill pages, labels, categories and llms.txt
+
+Branch `claude/skills-llms-20261217`, off `claude/skills-subpages-20261217` (d00b993), against main 502bb3e.
+Nothing is merged or deployed.
+
+## What changed
+
+- 78 skills listed (76 before): `ache-haptics` and `ardor-name-clearance` gained their label. None is left out.
+- 1 category corrected; `registry/category-review.md` opens with the ones that want a ruling.
+- `/llms.txt`: selection rules, one entry per skill, neighbours, and needs no skill covers.
+
+## Diffstat against main
+
+Both instruction sets together, without this file. Binary recordings count as files only.
+
+| Path | Files | Added | Removed |
+|---|---|---|---|
+| `DESIGN.md` | 1 | 2 | 1 |
+| `README.md` | 1 | 11 | 0 |
+| `public/registry/` | 1 | 1 | 1 |
+| `public/registry/skills/demos/` | 20 | 0 | 0 |
+| `public/registry/skills/profiles/` | 78 | 5199 | 0 |
+| `public/registry/skills/v1/` | 51 | 997 | 251 |
+| `public/skills/` | 95 | 6007 | 0 |
+| `registry/category-review.md` | 1 | 46 | 0 |
+| `registry/skill-categories.json` | 1 | 512 | 0 |
+| `registry/skill-demos.json` | 1 | 177 | 0 |
+| `registry/skill-profiles.json` | 1 | 5264 | 0 |
+| `registry/skills-snapshot.json` | 1 | 478 | 171 |
+| `scripts/build-skill-profiles.py` | 1 | 298 | 0 |
+| `scripts/generate.py` | 1 | 48 | 3 |
+| `scripts/skill_pages.py` | 1 | 299 | 0 |
+| `scripts/test_skill_pages.py` | 1 | 95 | 0 |
+| `scripts/verify.py` | 1 | 52 | 1 |
+| **All** | 257 | 19486 | 428 |
+
+## Failures that were there before
+
+None. `scripts/verify.py` passes on main 502bb3e, run on 2026-12-17, and on this branch.
+
+## How this registry is deployed
+
+DESIGN.md, "Serving", describes it and `deploy/deploy.sh` does it: it copies `public/` to the server, removing what is
+no longer there, and restarts two services. `public/llms.txt` goes with it. Run it from the one machine that holds the
+server key, as its header says. It was not run for this work.
+
+## Checks after a merge
+
+```
+git fetch origin && git log -1 --format=%H origin/main
+python3 scripts/verify.py
+python3 scripts/test_skill_pages.py
+python3 scripts/test_skill_llms.py
+```
+
+After a deploy, `deploy/verify-onion.sh` compares the served files over Tor. It does not cover the pages or llms.txt, so
+also run these, with ADDRESS as this site's onion address:
+
+```
+torsocks curl -fsSI http://ADDRESS/llms.txt | grep -i '^content-type: text/plain'
+torsocks curl -fsS http://ADDRESS/llms.txt | cmp - public/llms.txt
+torsocks curl -fsS http://ADDRESS/llms.txt | grep -c '^- \[.*/skills/[a-z0-9-]*/): When to use'    # 78
+torsocks curl -fsS http://ADDRESS/skills/ | cmp - public/skills/index.html
+```

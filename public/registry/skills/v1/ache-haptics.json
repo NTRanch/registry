@@ -1,0 +1,16 @@
+{
+ "name": "ache-haptics",
+ "dir_name": "ache-haptics",
+ "home": "repo:ache",
+ "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind one gated tool surface of 16 tools. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), when configuring the server (ACHE_MCP_CONFIG, the 42 TOML options), when building or testing it, or whenever its safety contract is in question: master-off by default, the pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and the heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1.",
+ "version": "642c4c682039",
+ "content_sha256": "642c4c682039fe74c3645dbb11213124b26165d6c0100f09771a1c851b19a713",
+ "content_bytes": 17253,
+ "content_label": "nsfw",
+ "provenance": "ache repo skills/ tree; joined 2026-12-17 (instruction set 6, A2) — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

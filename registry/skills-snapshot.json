@@ -1,12 +1,44 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-18T01:22:05Z",
+  "generated_at": "2026-12-18T02:12:56Z",
   "census_tool": "firsthand frontmatter census by the nsfw-skills-registry lane (hatch custom-skills tree of record)",
   "seed": "membership of record from NTRanch/registry main 7b6877d (60 members), refreshed firsthand 2026-12-16; frontmatter-labelled joins added; prior-act content-classified members retained by name",
-  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry"
+  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6)"
  },
  "entries": [
+  {
+   "name": "ache-haptics",
+   "dir_name": "ache-haptics",
+   "home": "repo:ache",
+   "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind one gated tool surface of 16 tools. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), when configuring the server (ACHE_MCP_CONFIG, the 42 TOML options), when building or testing it, or whenever its safety contract is in question: master-off by default, the pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and the heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1.",
+   "version": "642c4c682039",
+   "content_sha256": "642c4c682039fe74c3645dbb11213124b26165d6c0100f09771a1c851b19a713",
+   "content_bytes": 17253,
+   "content_label": "nsfw",
+   "provenance": "ache repo skills/ tree; joined 2026-12-17 (instruction set 6, A2) — frontmatter content_label of record",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "ardor-name-clearance",
+   "dir_name": "ardor-name-clearance",
+   "home": "custom-skills",
+   "description": "Research an Ardor title candidate across namespaces, target storefronts, trademark registers, and domains; grade evidence and record the clearance sheet through Ardor. Use before adopting or publicly using a title name.",
+   "version": "317b6f3ca6bf",
+   "content_sha256": "317b6f3ca6bf70f1fad5ed7081ee30c4942c94c3b77172ebc137291010ce1981",
+   "content_bytes": 4247,
+   "content_label": "nsfw",
+   "provenance": "custom-skills tree; joined 2026-12-17 (instruction set 6, A2) — frontmatter content_label of record",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
   {
    "name": "local-3d-scene-authoring",
    "dir_name": "local-3d-scene-authoring",

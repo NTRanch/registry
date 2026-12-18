@@ -61,6 +61,153 @@
   }
  },
  "profiles": {
+  "ache-haptics": {
+   "category": {
+    "primary": "mcp-fleet",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Master off by default. A fresh server is disarmed.",
+     "One pure decide() gate. Every output on every provider passes through decide() in mcp/src/decide.rs exactly once.",
+     "Over-ceiling is REFUSED, never clamped. Any requested strength above the configured intensity_ceiling (default 20, unified 0..=20 scale) is refused outright with over_ceiling and…",
+     "Synchronous stop. lovense_stop (and ache_program_stop for a running program) zeroes every device on every provider before the call answers, via send_stop_strict, and latches the…",
+     "Heartbeat watchdog. While output is active, every tool call is a heartbeat.",
+     "No resume. A watchdog trip, a session drop, and shutdown each zero output and latch off. A reconnect resumes nothing.",
+     "Bounded durations only. Tool-surface durations run 1..=3600 s; the gate's own unit is milliseconds (1..=3_600_000 ms), and a game pulse may shape its duration in milliseconds…",
+     "Capabilities bind. Devices report capabilities as data (each with its maximum on the unified scale, or null when reported but unmapped)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "642c4c682039fe74c3645dbb11213124b26165d6c0100f09771a1c851b19a713",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 4,
+      "at": "SKILL.md:260",
+      "text": "nix develop # cargo, clippy, rustfmt, python3, pkg-config, dbus"
+     },
+     "credentials": {
+      "found": true,
+      "count": 5,
+      "at": "SKILL.md:118",
+      "text": "9. **No credentials in config, ever.** Config names"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 6,
+     "skip": 1,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "attribution-present",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "ache-haptics.gif",
+    "poster": "ache-haptics.webp",
+    "bytes": 15228,
+    "sha256": "aafed86fc5f62dc915a6d97c607260be0f764f3d71c81f83f6821c27ec9046e0",
+    "seconds": 6.1,
+    "recorded": "2026-12-17",
+    "caption": "On the mock transport, an output call is refused while disarmed; arming then reports its limits. No device is contacted.",
+    "network": false
+   }
+  },
+  "ardor-name-clearance": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [
+     "game-engines-makers"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Package/namespaces: crates.io (package:crates.io), GitHub owner/repo namespace (namespace:github), MCP Registry (namespace:mcp).",
+     "Storefronts: itch.io (storefront:itch_io) plus one storefront:channel_id for each intended group-9 target; deduplicate itch_io.",
+     "National trademark registers (trademark): identify relevant jurisdictions and search exact/confusable names and relevant classes.",
+     "Domains (domain): examine the proposed domain and relevant confusables, recording the registry/registrar evidence and exact scope."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "317b6f3ca6bf70f1fad5ed7081ee30c4942c94c3b77172ebc137291010ce1981",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:12",
+      "text": "lane. Transfer no teaching-game content or credential material."
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "It needs live searches of trademark registers, storefronts and domains, and the recording sandbox has no network."
+   }
+  },
   "local-3d-scene-authoring": {
    "category": {
     "primary": "mesh-3d-pipeline",
@@ -1353,8 +1500,10 @@
   },
   "local-gametoml-cure": {
    "category": {
-    "primary": "game-titles",
-    "secondary": [],
+    "primary": "game-engines-makers",
+    "secondary": [
+     "process-craft"
+    ],
     "source": "registry"
    },
    "steps": {
@@ -1418,7 +1567,7 @@
     "status": "unaudited"
    },
    "demo": {
-    "none": "Works inside one game's private project, which isn't shown here."
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
    }
   },
   "local-hands-on": {

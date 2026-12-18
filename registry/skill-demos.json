@@ -3,6 +3,16 @@
  "note": "Recorded with vhs in a throwaway sandbox with no account signed in. The smallest of GIF, WebM and MP4 is kept. A skill without a recording has a reason under none.",
  "cap_bytes": 307200,
  "demos": {
+  "ache-haptics": {
+   "file": "ache-haptics.gif",
+   "poster": "ache-haptics.webp",
+   "bytes": 15228,
+   "sha256": "aafed86fc5f62dc915a6d97c607260be0f764f3d71c81f83f6821c27ec9046e0",
+   "seconds": 6.1,
+   "recorded": "2026-12-17",
+   "caption": "On the mock transport, an output call is refused while disarmed; arming then reports its limits. No device is contacted.",
+   "network": false
+  },
   "local-ache": {
    "file": "local-ache.gif",
    "poster": "local-ache.webp",
@@ -95,6 +105,7 @@
   }
  },
  "none": {
+  "ardor-name-clearance": "It needs live searches of trademark registers, storefronts and domains, and the recording sandbox has no network.",
   "local-3d-scene-authoring": "Its result is a finished 3D scene or mesh. Nothing was made with the skill for this page.",
   "local-animation-grammar-atlas": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made.",
   "local-audio-mechanisms": "Its result is generated media. Nothing was generated for this page.",
@@ -110,7 +121,7 @@
   "local-fleet-parametric-builds": "Its result is finished art or a rig. Nothing was made with the skill for this page.",
   "local-frame-exact-long-loop": "Its result is a finished animation. No piece was made with the skill for this page.",
   "local-full-cadence-scenes": "Its result is a finished animation. No piece was made with the skill for this page.",
-  "local-gametoml-cure": "Works inside one game's private project, which isn't shown here.",
+  "local-gametoml-cure": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made.",
   "local-hands-on": "Works inside one game's private project, which isn't shown here.",
   "local-held-cel-animation": "Its result is a finished animation. No piece was made with the skill for this page.",
   "local-held-composition-2d": "Its result is a finished animation. No piece was made with the skill for this page.",

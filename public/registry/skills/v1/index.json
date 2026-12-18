@@ -1,12 +1,36 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-18T01:22:05Z",
+  "generated_at": "2026-12-18T02:12:56Z",
   "census_tool": "firsthand frontmatter census by the nsfw-skills-registry lane (hatch custom-skills tree of record)",
   "seed": "membership of record from NTRanch/registry main 7b6877d (60 members), refreshed firsthand 2026-12-16; frontmatter-labelled joins added; prior-act content-classified members retained by name",
-  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry"
+  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6)"
  },
  "skills": [
+  {
+   "name": "ache-haptics",
+   "dir_name": "ache-haptics",
+   "content_label": "nsfw",
+   "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind one gated tool surface of 16 tools. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), when configuring the server (ACHE_MCP_CONFIG, the 42 TOML options), when building or testing it, or whenever its safety contract is in question: master-off by default, the pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and the heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1.",
+   "entry": "/registry/skills/v1/ache-haptics.json",
+   "page": "/skills/ache-haptics/",
+   "profile": "/registry/skills/profiles/ache-haptics.json",
+   "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
+  },
+  {
+   "name": "ardor-name-clearance",
+   "dir_name": "ardor-name-clearance",
+   "content_label": "nsfw",
+   "description": "Research an Ardor title candidate across namespaces, target storefronts, trademark registers, and domains; grade evidence and record the clearance sheet through Ardor. Use before adopting or publicly using a title name.",
+   "entry": "/registry/skills/v1/ardor-name-clearance.json",
+   "page": "/skills/ardor-name-clearance/",
+   "profile": "/registry/skills/profiles/ardor-name-clearance.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": false
+  },
   {
    "name": "local-3d-scene-authoring",
    "dir_name": "local-3d-scene-authoring",
@@ -243,7 +267,7 @@
    "entry": "/registry/skills/v1/local-gametoml-cure.json",
    "page": "/skills/local-gametoml-cure/",
    "profile": "/registry/skills/profiles/local-gametoml-cure.json",
-   "category": "game-titles",
+   "category": "game-engines-makers",
    "audit": "unaudited",
    "demo": false
   },

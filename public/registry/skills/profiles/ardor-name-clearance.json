@@ -1,0 +1,67 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [
+   "game-engines-makers"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Package/namespaces: crates.io (package:crates.io), GitHub owner/repo namespace (namespace:github), MCP Registry (namespace:mcp).",
+   "Storefronts: itch.io (storefront:itch_io) plus one storefront:channel_id for each intended group-9 target; deduplicate itch_io.",
+   "National trademark registers (trademark): identify relevant jurisdictions and search exact/confusable names and relevant classes.",
+   "Domains (domain): examine the proposed domain and relevant confusables, recording the registry/registrar evidence and exact scope."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "317b6f3ca6bf70f1fad5ed7081ee30c4942c94c3b77172ebc137291010ce1981",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:12",
+    "text": "lane. Transfer no teaching-game content or credential material."
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "It needs live searches of trademark registers, storefronts and domains, and the recording sandbox has no network."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "ardor-name-clearance",
+ "dir_name": "ardor-name-clearance",
+ "home": "custom-skills",
+ "description": "Research an Ardor title candidate across namespaces, target storefronts, trademark registers, and domains; grade evidence and record the clearance sheet through Ardor. Use before adopting or publicly using a title name.",
+ "version": "317b6f3ca6bf",
+ "content_sha256": "317b6f3ca6bf70f1fad5ed7081ee30c4942c94c3b77172ebc137291010ce1981",
+ "content_bytes": 4247,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree; joined 2026-12-17 (instruction set 6, A2) — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

@@ -1,7 +1,9 @@
 {
  "category": {
-  "primary": "game-titles",
-  "secondary": [],
+  "primary": "game-engines-makers",
+  "secondary": [
+   "process-craft"
+  ],
   "source": "registry"
  },
  "steps": {
@@ -65,6 +67,6 @@
   "status": "unaudited"
  },
  "demo": {
-  "none": "Works inside one game's private project, which isn't shown here."
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
  }
 }
