@@ -63,6 +63,61 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "f57075750f5d42a1f010a31dcd13f815b55b099f4263d491732dc19e50458059",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "cargo",
+   "gcc",
+   "python3",
+   "rustc"
+  ],
+  "outside": {
+   "/opt/ardor/bin/ardor": "installed on this estate only",
+   "/opt/ardor/tools/ardor-cine": "installed on this estate only",
+   "/opt/ardor/tools/ardor-tui": "installed on this estate only",
+   "Rust nightly-2026-09-25": "the pin has stable 1.98.1"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/ardor/bin/ardor, /opt/ardor/tools/ardor-cine, /opt/ardor/tools/ardor-tui, Rust nightly-2026-09-25, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; cargo, gcc, python3, rustc; also needs /opt/ardor/bin/ardor, /opt/ardor/tools/ardor-cine, /opt/ardor/tools/ardor-tui, Rust nightly-2026-09-25; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "cargo, gcc, python3, rustc"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/ardor/bin/ardor (installed on this estate only); /opt/ardor/tools/ardor-cine (installed on this estate only); /opt/ardor/tools/ardor-tui (installed on this estate only); Rust nightly-2026-09-25 (the pin has stable 1.98.1)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/ardor/bin/ardor, /opt/ardor/tools/ardor-cine, /opt/ardor/tools/ardor-tui, Rust nightly-2026-09-25, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "file": "local-ardor.gif",
   "poster": "local-ardor.webp",

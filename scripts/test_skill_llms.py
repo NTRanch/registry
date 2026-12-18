@@ -29,7 +29,8 @@ TEXT = {
 }
 ENTRIES = [{"name": n, "description": d} for n, d in TEXT.items()]
 PROFILES = {n: {"category": {"primary": "play" if "kite" in n else "home", "secondary": []},
-                "audit": {"skill_md_sha256": None if n == "soup" else "a" * 64}} for n in TEXT}
+                "audit": {"skill_md_sha256": None if n == "soup" else "a" * 64},
+                "environment": {"line": f"env of {n}"}} for n in TEXT}
 CATS = {"play": {"name": "Play"}, "home": {"name": "Home"}, "sea": {"name": "Sea"}}
 NOTES = {"format": s.NOTES_FORMAT, "added_pairs": [], "rejected_pairs": [],
          "scopes": {"red-kite": "steady wind", "blue-kite": "strong wind"},
@@ -46,6 +47,7 @@ check(s.neighbours(ENTRIES, PROFILES) == {("blue-kite", "red-kite")}, "only the 
 check("  - Not for: strong wind (`blue-kite`)." in out, "a neighbour is named with its difference")
 check(sum(x.startswith("  - Not for") for x in out) == 2, "a skill with no neighbour has no Not for line")
 check([x for x in out if x.startswith("## ")] == ["## Skills: Home", "## Skills: Play"], "grouped by category, empty ones left out")
+check(sum(x == f"  - Environment: env of {n}" for n in TEXT for x in out) == 4, "every skill has its environment line")
 check("  - SKILL.md SHA-256: not on record" in out, "a missing hash is said, not invented")
 check(s.when_to_use(TEXT["tax-form"]).startswith("Fill") and s.when_to_use(TEXT["blue-kite"]).startswith("Use when"),
       "the trigger sentence is used, or the whole text when it is too short")

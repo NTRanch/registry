@@ -62,6 +62,55 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "72802efb7bfc2b575cf8ad4c25001e39422684f3dbbe24a2816c2734734274e7",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "coreutils"
+  ],
+  "outside": {
+   "the fathom server": "an estate server, installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs the fathom server, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; coreutils; also needs the fathom server; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "coreutils"
+   ],
+   [
+    "Needs from the machine",
+    "the fathom server (an estate server, installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs the fathom server, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
  }

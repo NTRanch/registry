@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-bespoke-registry - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-bespoke-registry</h1>
+<ul class="tags"><li><a href="/skills/category/mcp-fleet/">MCP servers</a></li><li><a href="/skills/category/measurement-gates/">Measurement and gates</a></li></ul>
+<p>Operate bespoke, the NSFW artefact-registry twin (gunsmith is the SFW twin): register artefact cards, file task contracts, submit gate receipts, and read task-run verdicts — with the cured run…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 9d7d7bb17319, 9034 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Operate bespoke, the NSFW artefact-registry twin (gunsmith is the SFW twin): register artefact cards, file task contracts, submit gate receipts, and read task-run verdicts — with the cured run semantics of 2026-12-17: the 262,144-file manifest bound, self-excluded receipt binding for records inside an output root (and the binding_manifest_digest that teaches it), the contract- time parent baseline for the emitted-child scan, per- output registry assignment with peer-store joins, the producer-resolution order, and the receipt envelope the twin now states in its own errors. Use when a lane registers outputs with bespoke, when task-run blocks on an unregistered emitted child, a partial manifest, a wrong producer, or a receipt that will not bind, or when a receipt submission is refused. Trigger keywords: bespoke, artifact-register, artifact-gates, task-contract, task-run, binding_manifest_digest, parent baseline, emitted child, peer_store_dir, receipt envelope, lane-close-check.</p>
+<h2>When to use it</h2>
+<p>Use when a lane registers outputs with bespoke, when task-run blocks on an unregistered emitted child, a partial manifest, a wrong producer, or a receipt that will not bind, or when a receipt submission is refused. Trigger keywords: bespoke, artifact-register, artifact-gates, task-contract, task-run, binding_manifest_digest, parent baseline, emitted child, peer_store_dir, receipt envelope, lane-close-check.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ul>
+<li>Manifest bound (cured 2026-12-17). A content manifest covers at most 262,144 files (2^18); one file is hashed at most 32,000,000 bytes.</li>
+<li>Receipt binding — two forms (cured 2026-12-17).</li>
+<li>The receipt envelope (cured 2026-12-17). A receipt is ONE JSON object.</li>
+<li>Producer resolution (cured 2026-12-17). artifact-register resolves the stored card&#x27;s producer in this order: (1) the flat producer_identity / producer_revision args, when either…</li>
+<li>Task runs — baselines and peer joins (cured 2026-12-17).</li>
+<li>The close contract — two shapes, both sound.</li>
+<li>Named observations (not cured here)</li>
+</ul>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made. The instructions above are the written walkthrough.</p>
+<h2 id="environment">Environment</h2>
+<table>
+<tr><th scope="row">Nix flake</th><td>Yes</td></tr>
+<tr><th scope="row">nixpkgs revision</th><td>7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f</td></tr>
+<tr><th scope="row">Lock file</th><td>Committed, on the registry&#x27;s shared revision</td></tr>
+<tr><th scope="row">Provides</th><td>No programs</td></tr>
+<tr><th scope="row">Needs from the machine</th><td>the bespoke server (an estate server, installed on this estate only)</td></tr>
+<tr><th scope="row">Enter it</th><td>nix develop, in the skill&#x27;s folder</td></tr>
+<tr><th scope="row">Checked</th><td>Unverified. It also needs the bespoke server, which the flake does not supply.</td></tr>
+</table>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Audit of outside sources</th><td>None on record</td></tr>
+<tr><th scope="row">Source and licence check</th><td>Not run</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>9d7d7bb17319502b25b99034c6369de5bf77d503fc432b25cf815952d1471d7a</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-bespoke-registry.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

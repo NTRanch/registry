@@ -127,8 +127,10 @@
  "none": {
   "ardor-name-clearance": "It needs live searches of trademark registers, storefronts and domains, and the recording sandbox has no network.",
   "local-3d-scene-authoring": "Its result is a finished 3D scene or mesh. Nothing was made with the skill for this page.",
+  "local-adult-game-mechanics": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made.",
   "local-animation-grammar-atlas": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made.",
   "local-audio-mechanisms": "Its result is generated media. Nothing was generated for this page.",
+  "local-bespoke-registry": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made.",
   "local-cinematic-locked-3d": "Its result is a finished animation. No piece was made with the skill for this page.",
   "local-cups-measurement": "Its result is finished art or a rig. Nothing was made with the skill for this page.",
   "local-daddy-style": "Works inside one game's private project, which isn't shown here.",

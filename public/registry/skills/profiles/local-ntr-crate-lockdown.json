@@ -101,6 +101,60 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "1b75c428fce969bb27e8287fd6d49a234f0177c6fa9717075f2383b1156c0153",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "cargo",
+   "cargo-audit",
+   "cargo-deny",
+   "gcc",
+   "python3",
+   "rustc"
+  ],
+  "outside": {
+   "Rust 1.100.1": "the pin has stable 1.98.1"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs Rust 1.100.1, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; cargo, cargo-audit, cargo-deny, gcc, python3, rustc; also needs Rust 1.100.1; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "cargo, cargo-audit, cargo-deny, gcc, python3, rustc"
+   ],
+   [
+    "Needs from the machine",
+    "Rust 1.100.1 (the pin has stable 1.98.1)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs Rust 1.100.1, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "file": "local-ntr-crate-lockdown.gif",
   "poster": "local-ntr-crate-lockdown.webp",

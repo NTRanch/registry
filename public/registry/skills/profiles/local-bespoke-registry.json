@@ -1,0 +1,102 @@
+{
+ "category": {
+  "primary": "mcp-fleet",
+  "secondary": [
+   "measurement-gates"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "Manifest bound (cured 2026-12-17). A content manifest covers at most 262,144 files (2^18); one file is hashed at most 32,000,000 bytes.",
+   "Receipt binding — two forms (cured 2026-12-17).",
+   "The receipt envelope (cured 2026-12-17). A receipt is ONE JSON object.",
+   "Producer resolution (cured 2026-12-17). artifact-register resolves the stored card's producer in this order: (1) the flat producer_identity / producer_revision args, when either…",
+   "Task runs — baselines and peer joins (cured 2026-12-17).",
+   "The close contract — two shapes, both sound.",
+   "Named observations (not cured here)"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "9d7d7bb17319502b25b99034c6369de5bf77d503fc432b25cf815952d1471d7a",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": null,
+  "review": null,
+  "status": "unaudited"
+ },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "9552f5444cb5cffd4c6cedf439a1ee452eaa8afa65a588279b056d9ed756e617",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {
+   "the bespoke server": "an estate server, installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs the bespoke server, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; no programs; also needs the bespoke server; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No programs"
+   ],
+   [
+    "Needs from the machine",
+    "the bespoke server (an estate server, installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs the bespoke server, which the flake does not supply."
+   ]
+  ]
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

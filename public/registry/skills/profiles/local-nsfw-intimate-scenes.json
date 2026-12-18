@@ -59,6 +59,55 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "878c5fc38d87bc8d64dac3652be66a0b06f9183ff5a2423a3986deeb2af1ee64",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {
+   "/opt/ardor/bin/ardor": "installed on this estate only",
+   "/opt/torogao/bin/torogao": "installed on this estate only",
+   "/opt/torori/bin/torori": "installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/ardor/bin/ardor, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; no programs; also needs /opt/ardor/bin/ardor, /opt/torogao/bin/torogao, /opt/torori/bin/torori; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No programs"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/ardor/bin/ardor (installed on this estate only); /opt/torogao/bin/torogao (installed on this estate only); /opt/torori/bin/torori (installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/ardor/bin/ardor, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "none": "Its output is explicit, so it was not recorded."
  }

@@ -1,0 +1,16 @@
+{
+ "name": "local-adult-game-mechanics",
+ "dir_name": "local-adult-game-mechanics",
+ "home": "custom-skills",
+ "description": "Pattern-level mechanics of adult games, distilled from extraction censuses (of record: Modification App 0.12.3 — 286 scripts, 112 game / 174 addons, ten minigame controllers, cafe and stream-hijack ambient systems): the stat/modification loop, the one-controller-per-minigame family pattern over a shared state bus, ambient-system design (shops, schedules, interruption events), dialogue + state as the first reimplementation slice, and scene-unlock graphs. Patterns only — no title's data, text, or assets. Use when reimplementing an adult title's logic clean-room, designing an original adult game's systems, or censusing an extracted title's mechanics for the adaptation record. Trigger keywords: adult game mechanics, modification loop, stat training, minigame controller, unlock graph, ambient system, scene unlock.",
+ "version": "eed49cd4d17e",
+ "content_sha256": "eed49cd4d17e1b5d95e71707a9f30d1924da50e9de6da968709342ca81599489",
+ "content_bytes": 4413,
+ "content_label": "nsfw",
+ "provenance": "installed on primo by another estate lane, 2026-12-17",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

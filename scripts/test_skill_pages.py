@@ -34,6 +34,7 @@ DOC = {"demo_cap_bytes": 100, "categories": {"c": {"name": "Cat", "description":
                      "skill_md_sha256": SHA, "adapt": None, "review": None, "status": "unaudited",
                      "provenance": {"author": "", "upstream": [], "basis": "", "licence": ""},
                      "flags": {"network": OFF, "shell": OFF, "credentials": OFF, "installs": OFF}},
+           "environment": {"line": "`nix develop` in the skill's folder; jq; verified", "rows": [["Nix flake", "Yes"], ["Provides", "<b>jq</b>"]]},
            "demo": {"file": "a.gif", "poster": "a.webp", "bytes": len(GIF), "seconds": 1.0,
                     "sha256": hashlib.sha256(GIF).hexdigest(), "recorded": "2026-01-01", "caption": "A run."}}}}
 SKILLS = {"snapshot": {"generated_at": "t"}, "entries": [ENTRY]}
@@ -48,6 +49,13 @@ with tempfile.TemporaryDirectory() as tmp:
                          "category/c/index.html", "category/d/index.html"}, "one page per skill and category")
     text = files["alpha/index.html"]
     check("<script>x" not in text and "<b>one</b>" not in text, "skill text is escaped")
+    env = text.split('id="environment"')[1].split("</table>")[0]
+    check("Nix flake" in env and "&lt;b&gt;jq" in env, "the environment is shown, escaped")
+    check("<th scope=\"row\">Audit of outside sources</th><td>None on record</td>" in text, "no source audit is said")
+    doc = copy.deepcopy(DOC)
+    doc["profiles"]["alpha"]["audit"]["source_audit"] = {"summary": "CLEAN <i>x</i>"}
+    check("<td>CLEAN &lt;i&gt;x&lt;/i&gt;</td>" in skill_pages.render(SKILLS, doc)["alpha/index.html"].decode(),
+          "a source audit is shown, escaped")
     check("Unaudited" in text and "Reviewed" not in text, "an unreviewed skill says unaudited")
     check("Use when asked." in text.split("When to use it")[1], "when to use it comes from the skill")
     check(skill_pages.render(SKILLS, DOC) == skill_pages.render(SKILLS, DOC), "rendering is deterministic")

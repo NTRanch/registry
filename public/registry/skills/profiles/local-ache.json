@@ -66,6 +66,60 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "93c77f5cbd14271402591d47f6fcefb5730cd1fa7920bfb529c3f657324b75df",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "cargo",
+   "gcc",
+   "nix",
+   "pkg-config",
+   "rustc"
+  ],
+  "outside": {
+   "/opt/ache/bin/ache": "installed on this estate only",
+   "/opt/ache/bin/ache-gui": "installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/ache/bin/ache, /opt/ache/bin/ache-gui, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; cargo, gcc, nix, pkg-config, rustc; also needs /opt/ache/bin/ache, /opt/ache/bin/ache-gui; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "cargo, gcc, nix, pkg-config, rustc"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/ache/bin/ache (installed on this estate only); /opt/ache/bin/ache-gui (installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/ache/bin/ache, /opt/ache/bin/ache-gui, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "file": "local-ache.gif",
   "poster": "local-ache.webp",

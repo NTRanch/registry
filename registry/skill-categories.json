@@ -90,6 +90,13 @@
    ],
    "source": "taxonomy"
   },
+  "local-adult-game-mechanics": {
+   "primary": "game-engines-makers",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
   "local-adult-release-compliance": {
    "primary": "security-crypto",
    "secondary": [
@@ -113,6 +120,13 @@
   "local-audio-mechanisms": {
    "primary": "media-generation",
    "secondary": [],
+   "source": "registry"
+  },
+  "local-bespoke-registry": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "measurement-gates"
+   ],
    "source": "registry"
   },
   "local-boudoir-templates": {

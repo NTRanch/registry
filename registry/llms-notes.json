@@ -126,7 +126,8 @@
   "local-tweened-puppet-loops": "short loops of rigged 2D puppets",
   "local-two-body-verdict": "judging whether a two-body scene passes",
   "local-voice-pipeline": "creating a cast member's voice",
-  "local-voiced-long-form-scenes": "voiced narrative scenes that do not loop"
+  "local-voiced-long-form-scenes": "voiced narrative scenes that do not loop",
+  "local-adult-game-mechanics": "the recurring patterns behind adult game systems, with no single title as source"
  },
  "gaps": [
   {

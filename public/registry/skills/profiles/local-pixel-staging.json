@@ -60,6 +60,46 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "fc2ef872eefa21495f7f59a4f63ef2b1557fc6bf3e065ed65aa040a46973cbbd",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {},
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "none named",
+  "state": "verified",
+  "checked": "2026-12-17",
+  "line": "`nix develop` in the skill's folder; no runtime dependencies; verified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No runtime dependencies"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Verified 2026-12-17"
+   ]
+  ]
+ },
  "demo": {
   "none": "Its result is a finished animation. No piece was made with the skill for this page."
  }

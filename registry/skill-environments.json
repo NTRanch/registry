@@ -1,0 +1,1278 @@
+{
+ "format": "skill-environments/1",
+ "pin": {
+  "nixpkgs": "github:NixOS/nixpkgs",
+  "rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "chosen": "2026-12-17",
+  "why": "The revision most estate flakes already lock."
+ },
+ "system": "x86_64-linux",
+ "environments": {
+  "ache-haptics": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "5959d371623b23c201848ff4f019198f1e98f15622b9a656881c8ba7822698e1",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "nix",
+    "pkg-config",
+    "rustc"
+   ],
+   "outside": {
+    "the ache server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the ache server, which the flake does not supply."
+  },
+  "ardor-name-clearance": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "ad70248f57cef6edcc08b73cc159838d14e5591ce50c4d4f4d4b7c3d16b4fbf8",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-3d-scene-authoring": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "c95f349bcb42afbe10c905347938f856b021e7b5d8a37ccb8d79f802a3659103",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-ache": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "93c77f5cbd14271402591d47f6fcefb5730cd1fa7920bfb529c3f657324b75df",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "nix",
+    "pkg-config",
+    "rustc"
+   ],
+   "outside": {
+    "/opt/ache/bin/ache": "installed on this estate only",
+    "/opt/ache/bin/ache-gui": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ache/bin/ache, /opt/ache/bin/ache-gui, which the flake does not supply."
+  },
+  "local-adult-game-mechanics": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "381b5a65f99d28e8b6fd08231c763f333f5d0bc0ad6589b9da939c625ea15105",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-adult-release-compliance": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "bf9bf6bf4dad775c5c1a9b24057d7d85e17152adaaa24706f8a98b96ef29ef25",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "python3"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "ran as recorded",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-animation-grammar-atlas": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "429a68ec986915e127815eb8d65565c1d1aac5578007d82ad740723223044f70",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "ffmpeg"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-ardor": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "f57075750f5d42a1f010a31dcd13f815b55b099f4263d491732dc19e50458059",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "python3",
+    "rustc"
+   ],
+   "outside": {
+    "/opt/ardor/bin/ardor": "installed on this estate only",
+    "/opt/ardor/tools/ardor-cine": "installed on this estate only",
+    "/opt/ardor/tools/ardor-tui": "installed on this estate only",
+    "Rust nightly-2026-09-25": "the pin has stable 1.98.1"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ardor/bin/ardor, /opt/ardor/tools/ardor-cine, /opt/ardor/tools/ardor-tui, Rust nightly-2026-09-25, which the flake does not supply."
+  },
+  "local-audio-mechanisms": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "0c5b19142bcc2cf716385063ea016a0f5daceef7e11d04ac29d79dc217d50e0e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-bespoke-registry": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9552f5444cb5cffd4c6cedf439a1ee452eaa8afa65a588279b056d9ed756e617",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the bespoke server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the bespoke server, which the flake does not supply."
+  },
+  "local-boudoir-templates": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "2dd3fc8241b6a83490cc21e2fee202c14f23414c5c65f3256110533e02003668",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "rustc",
+    "rustfmt"
+   ],
+   "outside": {
+    "/opt/boudoir/bin/boudoir": "installed on this estate only",
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/boudoir/bin/boudoir, ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-cinematic-locked-3d": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "ab0d0dea1ed1b64f614b1138e32de05992872d01adb0b3384b29ed045ce6bf2c",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-cups-measurement": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "34e1c8f343b6fd18e853b904e67880b7db636e21aac5342c4a87645bb7b67bf4",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-daddy-style": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "36501dca1af815208aa16f0b907960ebd88aaebe78abc702f9e7a13efa6e6262",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "clippy",
+    "gcc",
+    "rustc",
+    "rustfmt"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-demucs-oracle": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "0b5f0449f143eac1b679a529915f4987608d24328064d0f2605e7e77a4509d3f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/model-gate/bin/model_gate.py": "installed on this estate only",
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/model-gate/bin/model_gate.py, ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-dialogue-ensemble-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "4f9fa178d7d7d4351d2f3023d87ad55c16d4c4a8716c91d0a995fbd766674f0b",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-doujin-corpus": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "e9372f90a519d486cc9f4430bf6cd9b00880e6031151dfa8f6120c3739fefefd",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the neemu server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the neemu server, which the flake does not supply."
+  },
+  "local-drawn-pose-cadence": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "35efd9b7d37e53f5fa181172992f4e80d9668a42299c9520493804d53230a15e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-emissive-3d": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "d7d397a06a7914ce25a39d30e2a3646e3dd226c28ad7f7c28dfdb6a4a0c7884e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-finish-tranches": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "75f9908f426c1cd63b57209d6c1d79bee926c608683f662991d9e1cb9d24a48f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-fleet-parametric-builds": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "41cb8f17a5c08f748ac38e968681be670504288fe1fb4b5c67a56108ea37a778",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "blender"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-frame-exact-long-loop": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "c789b390ce4fad75b615fc3033380083ae4c22683edd348907c81958dd779d6a",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-full-cadence-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "5c3107df56e96720362f8cfbc5f1c4cec309ef436b3abd11563cfdfb81203a70",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-game-localization": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "3a7cebc88025da5c4f8057cc7d0e63891b8390116443b127c859bc3d2c15b5ec",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the ardor server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the ardor server, which the flake does not supply."
+  },
+  "local-gametoml-cure": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "4be96ff5c11618a864da571bce60d211f5725f59215759f23d8302419b4d2ec1",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-hands-on": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "1f09675aebd210a6ac67742a8e9295a40a8ec0da79f57617bd67c95275b2b7f1",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "rustc"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-held-cel-animation": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "8514b4aff7f57d855dfca74c77a9873a941b580ea4d9a3b1af890a776b87d718",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-held-composition-2d": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "087f765e9df215d489d6aab0f58469a5cc81d1d67bcb75f6cde8fc62a6371144",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-house-style-3d-ensemble": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "3d0c6fb62563134ff7de362deb39f2f87f4e89a5d2c86d62086a8f0e1b2e7f4c",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-hypno-technique": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "a0ade308e422f44c42df3b596888594c111728c9c0444c9e41a548df6a6d39ce",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-image-chain-sequences": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "1dacdc2b5ad5ea732f735760eb85b06c7612c415c87468702eace2b8fe202280",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-image-text-translation": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9bc744f493ecef00eebd0289e4ea987de9d1e6d8f6fe87e2ceaa7cbac9eb388e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-kotama-style": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "dd57ad88d282fd3dee68d474e2ef8cef1164e32dbaf0643213734998f27c0f83",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/hatch/bin/remote-storage": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/hatch/bin/remote-storage, which the flake does not supply."
+  },
+  "local-long-cycle-full-cadence": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "593773874dc95e89a2ecd8211d3deed50220b80dde556fb23e0e428b27cc0cb5",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-lovense-api": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "7df4bd0dc9d7c68fa0bf2584443c2a04354e139c9a94fb7171878ce7f4428b90",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the ache server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the ache server, which the flake does not supply."
+  },
+  "local-matte-harness": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "bf66911265f7c520603a1b2d319ac2a2702b7435d243f45aba4627da13c9792b",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-mature-avatar-pipeline": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "dbba9de08569cc739b0334dfc55a89d65690f04c28ead5b5733d9c6d5b40d7a9",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "lua5_3"
+   ],
+   "outside": {
+    "aseprite": "unfree licence, refused by nixpkgs defaults"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs aseprite, which the flake does not supply."
+  },
+  "local-mesmer": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "80d850344bf6571a1c28d37f1f13cd9066bd3d8f7191d3973f1b288112374156",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "rustc"
+   ],
+   "outside": {
+    "/opt/mesmer/bin/mesmer": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/mesmer/bin/mesmer, which the flake does not supply."
+  },
+  "local-mlp-energy-lora": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "342902a162b2f84e5c078c401f656c780bd357d2703ec7b3a5aa65ab90f19ddf",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "bash",
+    "coreutils",
+    "python3",
+    "numpy",
+    "pillow",
+    "safetensors",
+    "torch"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-moondeep": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "867c780040294a386e7443ba8b1abd6765371ac5f68e1a29f67d0998791328a8",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "cargo-ndk",
+    "gcc",
+    "rustc"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-moondeep-animation": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "ecec196589260c85055ead6093808256574e5ad9d40c4d826a0d40bc2de1577e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-multi-animator-3d-set": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "0ffbe969e82cb1431cb9dbf01b3d5d9dc1c6679dfe2e0eb9f6c14552e2032a0f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-netorare": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9d39578ccb2d9a182813bcff06c7ed05733d899705673080f08ec491cbd6d76c",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/netorare/bin/netorare": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/netorare/bin/netorare, which the flake does not supply."
+  },
+  "local-night-school-study": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "d34938b9bcb405099601ec6ddd18c370bebd77573c4ee291dee048a71e271e2b",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-ahegao-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "5d112a30f3f0b466a32b964a646f157bc3ce4a62700b2137d009c25464d84917",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/bespoke/bin/bespoke": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torori/bin/torori": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/bespoke/bin/bespoke, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+  },
+  "local-nsfw-content-generation": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "ae6e230fa3d4370fbf7ac5d68b668e5956de832c8224b7c7b228f7e0894af5fb",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-correct": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "c362a5916aa7e16af574168d96c8d07125c8533c7591e59d7ed895abebc43760",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-dialogue": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "961ca162aae57ffd132fbfc30f5bb3843fdeaa97a2c0cbd56ff99c438de54a7c",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/ardor/bin/ardor": "installed on this estate only",
+    "/opt/neemu/bin/neemu": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torori/bin/torori": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ardor/bin/ardor, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+  },
+  "local-nsfw-face-states": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "b981d397491b8272169e4e6a4d845e5fc92ef79145af7877d1d4e46a86e947e6",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-game-mechanics": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "de5b73390be840c236a118b0b73c89d1cec9c369b1d52eb0a4c9f189972b435f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/ardor/bin/ardor": "installed on this estate only",
+    "/opt/bespoke/bin/bespoke": "installed on this estate only",
+    "/opt/neemu/bin/neemu": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, which the flake does not supply."
+  },
+  "local-nsfw-hypnosis-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "5293ead0362118177937cb36a157029a82abc4256684bb4b775135fdc8b09206",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/bespoke/bin/bespoke": "installed on this estate only",
+    "/opt/mesmer/bin/mesmer": "installed on this estate only",
+    "/opt/neemu/bin/neemu": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torori/bin/torori": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/bespoke/bin/bespoke, /opt/mesmer/bin/mesmer, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+  },
+  "local-nsfw-intimate-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "878c5fc38d87bc8d64dac3652be66a0b06f9183ff5a2423a3986deeb2af1ee64",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/ardor/bin/ardor": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torori/bin/torori": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ardor/bin/ardor, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+  },
+  "local-nsfw-kink-systems": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "cc45f71090eac64f751a6b16da383510618a5c7437fbf982eb9cc470cdeecdcf",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/ache/bin/ache": "installed on this estate only",
+    "/opt/ardor/bin/ardor": "installed on this estate only",
+    "/opt/bespoke/bin/bespoke": "installed on this estate only",
+    "/opt/boudoir/bin/boudoir": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/ache/bin/ache, /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/boudoir/bin/boudoir, /opt/torogao/bin/torogao, which the flake does not supply."
+  },
+  "local-nsfw-personality-extraction": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "6305b83fcce50d8eb061ddd622024e832fc805f8d57f5ca9c35949d3c866214b",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/bespoke/bin/bespoke": "installed on this estate only",
+    "/opt/neemu/bin/neemu": "installed on this estate only",
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torori/bin/torori": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/bespoke/bin/bespoke, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+  },
+  "local-nsfw-reframe": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "4beab35bd2126486b33e81d41ed0af020dfd9e9f7129bb94d5903afd0455a79d",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-vocalization": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "923cc51846357b99b9e23e6b032dd51493335e041aa41707eafc2810bbad3451",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-nsfw-voice-direction": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "3e316384eb052e77625d3061979746383f21b30b398598b8797dc0c62dbc0b60",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-ntr-corpus": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "b90df9743a69dc44ef7414cbef82460ade7a14235b567415ca0bde3d8d932729",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-ntr-crate-lockdown": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "1b75c428fce969bb27e8287fd6d49a234f0177c6fa9717075f2383b1156c0153",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "cargo-audit",
+    "cargo-deny",
+    "gcc",
+    "python3",
+    "rustc"
+   ],
+   "outside": {
+    "Rust 1.100.1": "the pin has stable 1.98.1"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs Rust 1.100.1, which the flake does not supply."
+  },
+  "local-opennsfw-library": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "5b606702ca1ed66726c5a26fa2d5596b15758d241b0501538c5baa1876f687cb",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-pattern-cards": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "40382bf68296f64bbcb674836881657fca59c722d99f91fe0197e5315c50b6a4",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-phorge-pipeline": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9f108c69bcd133980eb66510eac45aec9d9a98677a9427742f550cedef89c1f7",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-pixel-art-micro-loops": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "1de0b8598c613e3a167afcdfdbf4585b1dcca49654d8afbe78c5699192012905",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-pixel-staging": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "fc2ef872eefa21495f7f59a4f63ef2b1557fc6bf3e065ed65aa040a46973cbbd",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-plate-level-packages": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "21ad60fcebf56cf7017ad1aba4e12764a4f9a7b8252132454be23363219864cc",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "cargo",
+    "gcc",
+    "git",
+    "rustc"
+   ],
+   "outside": {
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-remake-a-game": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "72802efb7bfc2b575cf8ad4c25001e39422684f3dbbe24a2816c2734734274e7",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "coreutils"
+   ],
+   "outside": {
+    "the fathom server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the fathom server, which the flake does not supply."
+  },
+  "local-seamless-micro-loops": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9c87d947b8b5058b26b05dba4a03c2e69054c71ab9efd7cc409bc25eb7e2aa56",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-short-cycle-vignettes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "2a1325e5cdf33647b4a7dd5ce5cd2d65bacab31f7f49599edfcb4099b7219635",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-smooth-3d-interpolation": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "f6e9f3c1f5225db3d4ec8706bb357cedd919c53e300e0f09dbc4153993be3769",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-smutbase-census": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "90ca0226495ac23b3fdfd4249474927d05320bde1415bc7771546740baa068f5",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "curl",
+    "python3"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-strobe-asset-intake": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "644791dc9c4bd4fd74740532b5d8d79c0efe545ef3f14df7476b1aaa28c90d90",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "bash",
+    "blender",
+    "coreutils",
+    "findutils",
+    "gnugrep",
+    "gnused",
+    "python3"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-strobe-game": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "3ba1a91dcf727b2482e4ca64b21e318c33cf3a8f3f982bd2ca8b47dceda60b25",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-strobe-publish": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "c821957bc5d9916b8cd65dd769b0834528574cb6f4783354348e3946e217e41f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "butler"
+   ],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-torogao-cli": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "9bc64eb8024d29c0d834c4cff6e5d474f7b7df6b542fbb02dc6b1d64cd6d2860",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/torogao/bin/torogao": "installed on this estate only",
+    "/opt/torogao/tools/rig-check": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/torogao/bin/torogao, /opt/torogao/tools/rig-check, which the flake does not supply."
+  },
+  "local-torogao-editor": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "ba92e333ea9d5ae9aa432c15916290e02c844883b9d2f6fc2f1148ebf181a2c1",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the torogao server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the torogao server, which the flake does not supply."
+  },
+  "local-torori-catalogue": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "6247a1e97e28c2129aab298a358af9e96b09c802693d9209800eba6bee67056f",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "/opt/torori/bin/torori": "installed on this estate only",
+    "~/workspace/bin/skill-trust.py": "installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs /opt/torori/bin/torori, ~/workspace/bin/skill-trust.py, which the flake does not supply."
+  },
+  "local-tweened-panel-motion": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "cb0e28d3a96b504a51ec1ba093378a07c3bdd2fed628a1f424913b4b7f781148",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-tweened-puppet-loops": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "f59d6b6a30747868b0d4d22d107aa796b0d10fe5020df83603e77f3bd9124c42",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-two-body-verdict": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "cdc1cd416bf7e728367745a398a1690ed33bbb2f86cf87662d2b7b4851206dd2",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-voice-pipeline": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "02ce853f048fafc6f95eb853879b87df90fa6b1861e48bd3eaeb5a933f009603",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {
+    "the torori server": "an estate server, installed on this estate only"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs the torori server, which the flake does not supply."
+  },
+  "local-voiced-long-form-scenes": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "bad5516908b357c59c5593f10d6254e8adbeb0df8d602c115cb89712fc7ddfa5",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  },
+  "local-wan-native-parity": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "79620398c2129186e671170d841dc941bb65bd459f975bdf2744be34279d885e",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [],
+   "outside": {},
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "none named",
+   "state": "verified",
+   "checked": "2026-12-17"
+  }
+ }
+}

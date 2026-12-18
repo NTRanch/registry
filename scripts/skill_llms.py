@@ -140,6 +140,7 @@ def skill_sections(entries, profiles, cats, notes, page_url, command):
             lines.append(f"- [{e['name']}]({page_url(e)}): When to use: {when_to_use(e['description'])}")
             lines.append(f"  - Install: `{command(e)}`")
             lines.append(f"  - SKILL.md SHA-256: {profiles[e['name']]['audit']['skill_md_sha256'] or 'not on record'}")
+            lines.append(f"  - Environment: {profiles[e['name']]['environment']['line']}")
             if near[e["name"]]:
                 others = "; ".join(f"{notes['scopes'][n]} (`{n}`)" for n in sorted(near[e["name"]]))
                 lines.append(f"  - Not for: {others}.")

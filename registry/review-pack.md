@@ -72,3 +72,9 @@ torsocks curl -fsS http://ADDRESS/skills/ | cmp - public/skills/index.html
 Branch `claude/skills-adopt-20261217`, stacked on `claude/skills-llms-20261217`. 80 skills listed, 2 new, 12 recordings.
 Each new page shows the audit of the outside work it was adapted from (`registry/skill-source-audits.json`).
 The diffstat and the expected counts above describe the branch below this one.
+
+## Added by instruction set 8, 2026-12-17
+
+Branch `claude/skills-flakes-20261217`, stacked on `claude/skills-adopt-20261217`. 82 skills listed, 2 new from another estate lane, 12 recordings.
+Every page has an Environment block, from `registry/skill-environments.json`: 82 flakes, 53 verified, 29 unverified with the reason.
+Gates: verifier and tests pass; 98 pages fit a phone; all 82 `llms.txt` links resolve; data, pages, `llms.txt` and flakes on disk agree.

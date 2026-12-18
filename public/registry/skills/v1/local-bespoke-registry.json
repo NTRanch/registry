@@ -1,0 +1,16 @@
+{
+ "name": "local-bespoke-registry",
+ "dir_name": "local-bespoke-registry",
+ "home": "custom-skills",
+ "description": "Operate bespoke, the NSFW artefact-registry twin (gunsmith is the SFW twin): register artefact cards, file task contracts, submit gate receipts, and read task-run verdicts — with the cured run semantics of 2026-12-17: the 262,144-file manifest bound, self-excluded receipt binding for records inside an output root (and the binding_manifest_digest that teaches it), the contract- time parent baseline for the emitted-child scan, per- output registry assignment with peer-store joins, the producer-resolution order, and the receipt envelope the twin now states in its own errors. Use when a lane registers outputs with bespoke, when task-run blocks on an unregistered emitted child, a partial manifest, a wrong producer, or a receipt that will not bind, or when a receipt submission is refused. Trigger keywords: bespoke, artifact-register, artifact-gates, task-contract, task-run, binding_manifest_digest, parent baseline, emitted child, peer_store_dir, receipt envelope, lane-close-check.",
+ "version": "9d7d7bb17319",
+ "content_sha256": "9d7d7bb17319502b25b99034c6369de5bf77d503fc432b25cf815952d1471d7a",
+ "content_bytes": 9034,
+ "content_label": "nsfw",
+ "provenance": "installed on primo by another estate lane, 2026-12-17",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

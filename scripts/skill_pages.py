@@ -149,6 +149,12 @@ def demo_html(p):
             'signed in.</figcaption>\n</figure>\n')
 
 
+def environment_html(p):
+    return ('<h2 id="environment">Environment</h2>\n<table>\n'
+            + "".join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>\n' for k, v in p["environment"]["rows"])
+            + "</table>\n")
+
+
 def audit_html(e, p):
     a = p["audit"]
     pv, fl, ad, rv = a["provenance"], a["flags"], a["adapt"], a["review"]
@@ -203,7 +209,7 @@ def skill_page(e, p, cats):
         f'<p class="dim">Version {e["version"]}, {e["content_bytes"]} bytes, labelled {esc(e["content_label"])}.</p>\n'
         f'<h2>What it does</h2>\n<p>{esc(e["description"])}</p>\n'
         f'<h2>When to use it</h2>\n<p>{esc(use_when(e["description"]))}</p>\n{steps}'
-        f'<h2 id="demo">Demo</h2>\n{demo_html(p)}<h2 id="audit">Audit</h2>\n{audit_html(e, p)}'
+        f'<h2 id="demo">Demo</h2>\n{demo_html(p)}{environment_html(p)}<h2 id="audit">Audit</h2>\n{audit_html(e, p)}'
         "<h2>Get the record</h2>\n"
         f"<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/{slug}.json</code></pre>\n"
         "<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. "

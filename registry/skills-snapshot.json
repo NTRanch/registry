@@ -4,7 +4,7 @@
   "generated_at": "2026-12-18T03:06:16Z",
   "census_tool": "firsthand frontmatter census by the nsfw-skills-registry lane (hatch custom-skills tree of record)",
   "seed": "membership of record from NTRanch/registry main 7b6877d (60 members), refreshed firsthand 2026-12-16; frontmatter-labelled joins added; prior-act content-classified members retained by name",
-  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6); 2 joins from instruction set 7"
+  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6); 2 joins from instruction set 7; 2 joins from instruction set 8"
  },
  "entries": [
   {
@@ -82,6 +82,22 @@
    ]
   },
   {
+   "name": "local-adult-game-mechanics",
+   "dir_name": "local-adult-game-mechanics",
+   "home": "custom-skills",
+   "description": "Pattern-level mechanics of adult games, distilled from extraction censuses (of record: Modification App 0.12.3 — 286 scripts, 112 game / 174 addons, ten minigame controllers, cafe and stream-hijack ambient systems): the stat/modification loop, the one-controller-per-minigame family pattern over a shared state bus, ambient-system design (shops, schedules, interruption events), dialogue + state as the first reimplementation slice, and scene-unlock graphs. Patterns only — no title's data, text, or assets. Use when reimplementing an adult title's logic clean-room, designing an original adult game's systems, or censusing an extracted title's mechanics for the adaptation record. Trigger keywords: adult game mechanics, modification loop, stat training, minigame controller, unlock graph, ambient system, scene unlock.",
+   "version": "eed49cd4d17e",
+   "content_sha256": "eed49cd4d17e1b5d95e71707a9f30d1924da50e9de6da968709342ca81599489",
+   "content_bytes": 4413,
+   "content_label": "nsfw",
+   "provenance": "installed on primo by another estate lane, 2026-12-17",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
    "name": "local-adult-release-compliance",
    "dir_name": "local-adult-release-compliance",
    "home": "custom-skills",
@@ -149,6 +165,22 @@
    "content_bytes": 7606,
    "content_label": "nsfw",
    "provenance": "custom-skills tree (hatch); joined 2026-12-16 by the nsfw-skills-registry lane — frontmatter content_label of record",
+   "verification": {
+    "status": "well-formed",
+    "issues": []
+   },
+   "history": []
+  },
+  {
+   "name": "local-bespoke-registry",
+   "dir_name": "local-bespoke-registry",
+   "home": "custom-skills",
+   "description": "Operate bespoke, the NSFW artefact-registry twin (gunsmith is the SFW twin): register artefact cards, file task contracts, submit gate receipts, and read task-run verdicts — with the cured run semantics of 2026-12-17: the 262,144-file manifest bound, self-excluded receipt binding for records inside an output root (and the binding_manifest_digest that teaches it), the contract- time parent baseline for the emitted-child scan, per- output registry assignment with peer-store joins, the producer-resolution order, and the receipt envelope the twin now states in its own errors. Use when a lane registers outputs with bespoke, when task-run blocks on an unregistered emitted child, a partial manifest, a wrong producer, or a receipt that will not bind, or when a receipt submission is refused. Trigger keywords: bespoke, artifact-register, artifact-gates, task-contract, task-run, binding_manifest_digest, parent baseline, emitted child, peer_store_dir, receipt envelope, lane-close-check.",
+   "version": "9d7d7bb17319",
+   "content_sha256": "9d7d7bb17319502b25b99034c6369de5bf77d503fc432b25cf815952d1471d7a",
+   "content_bytes": 9034,
+   "content_label": "nsfw",
+   "provenance": "installed on primo by another estate lane, 2026-12-17",
    "verification": {
     "status": "well-formed",
     "issues": []

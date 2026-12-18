@@ -98,6 +98,48 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "bf9bf6bf4dad775c5c1a9b24057d7d85e17152adaaa24706f8a98b96ef29ef25",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "python3"
+  ],
+  "outside": {},
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "ran as recorded",
+  "state": "verified",
+  "checked": "2026-12-17",
+  "line": "`nix develop` in the skill's folder; python3; verified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "python3"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Verified 2026-12-17"
+   ]
+  ]
+ },
  "demo": {
   "file": "local-adult-release-compliance.gif",
   "poster": "local-adult-release-compliance.webp",

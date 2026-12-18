@@ -64,6 +64,49 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "90ca0226495ac23b3fdfd4249474927d05320bde1415bc7771546740baa068f5",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "curl",
+   "python3"
+  ],
+  "outside": {},
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "none named",
+  "state": "verified",
+  "checked": "2026-12-17",
+  "line": "`nix develop` in the skill's folder; curl, python3; verified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "curl, python3"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Verified 2026-12-17"
+   ]
+  ]
+ },
  "demo": {
   "none": "Its output is explicit, so it was not recorded."
  }

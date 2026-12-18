@@ -57,6 +57,57 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "5293ead0362118177937cb36a157029a82abc4256684bb4b775135fdc8b09206",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {
+   "/opt/bespoke/bin/bespoke": "installed on this estate only",
+   "/opt/mesmer/bin/mesmer": "installed on this estate only",
+   "/opt/neemu/bin/neemu": "installed on this estate only",
+   "/opt/torogao/bin/torogao": "installed on this estate only",
+   "/opt/torori/bin/torori": "installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/bespoke/bin/bespoke, /opt/mesmer/bin/mesmer, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; no programs; also needs /opt/bespoke/bin/bespoke, /opt/mesmer/bin/mesmer, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No programs"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/bespoke/bin/bespoke (installed on this estate only); /opt/mesmer/bin/mesmer (installed on this estate only); /opt/neemu/bin/neemu (installed on this estate only); /opt/torogao/bin/torogao (installed on this estate only); /opt/torori/bin/torori (installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/bespoke/bin/bespoke, /opt/mesmer/bin/mesmer, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, /opt/torori/bin/torori, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "none": "Its output is explicit, so it was not recorded."
  }

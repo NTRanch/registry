@@ -223,6 +223,32 @@ def adapt_summary(a):
             "failed": [x["name"] for x in a["checks"] if x["status"] == "fail"]}
 
 
+def environment(name, env, pin):
+    """The Environment block: the recorded facts plus the rows every page prints."""
+    if not env["flake"]:
+        line = f"none, {env['reason']}"
+        return {**env, "line": line, "rows": [["Nix flake", f"No. {env['reason'][0].upper()}{env['reason'][1:]}."],
+                                              ["Checked", "Unverified"]]}
+    if env["nixpkgs_rev"] != pin["rev"]:
+        raise SystemExit(f"build-skill-profiles: {name} locks {env['nixpkgs_rev']}, not the registry pin")
+    if env["state"] == "verified" and (env["outside"] or not (env["flake_check"] and env["tools_resolve"])):
+        raise SystemExit(f"build-skill-profiles: {name} says verified without passing every check")
+    has = ", ".join(env["packages"]) or ("no programs" if env["outside"] else "no runtime dependencies")
+    missing = "; ".join(f"{k} ({why})" for k, why in env["outside"].items())
+    state = f"Verified {env['checked']}" if env["state"] == "verified" else f"Unverified. {env['reason']}"
+    rows = [["Nix flake", "Yes"],
+            ["nixpkgs revision", env["nixpkgs_rev"]],
+            ["Lock file", "Committed, on the registry's shared revision"],
+            ["Provides", has[0].upper() + has[1:] if not env["packages"] else has],
+            ["Enter it", "nix develop, in the skill's folder"],
+            ["Checked", state]]
+    if missing:
+        rows.insert(4, ["Needs from the machine", missing])
+    line = f"`nix develop` in the skill's folder; {has}"
+    line += f"; also needs {', '.join(env['outside'])}" if missing else ""
+    return {**env, "line": f"{line}; {env['state']}", "rows": rows}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
@@ -245,6 +271,8 @@ def main():
     reviews = json.loads(rp.read_text())["reviews"] if rp.is_file() else {}
     sp = reg / "skill-source-audits.json"
     source_audits = json.loads(sp.read_text())["audits"] if sp.is_file() else {}
+    ep = reg / "skill-environments.json"
+    envs = json.loads(ep.read_text())
     adapt = {}
     if a.export:
         adapt = {e["census"]["name"]: e["adapt"] for e in json.loads(Path(a.export).read_text())["entries"]
@@ -282,6 +310,10 @@ def main():
         audit["review"] = r if r and r["skill_md_sha256"] == audit["skill_md_sha256"] else None
         audit["status"] = "reviewed" if audit["review"] else "unaudited"
         p["audit"] = audit
+        if n not in envs["environments"]:
+            bad.append(f"{n}: no environment record")
+            continue
+        p["environment"] = environment(n, envs["environments"][n], envs["pin"])
         d, why = demos["demos"].get(n), demos["none"].get(n)
         if bool(d) == bool(why):
             bad.append(f"{n}: needs exactly one of a demo or a reason")
@@ -290,6 +322,7 @@ def main():
     known = {e["name"] for e in entries}
     bad += [f"{n}: demo or reason for a skill not in the registry"
             for n in sorted((set(demos["demos"]) | set(demos["none"])) - known)]
+    bad += [f"{n}: environment for a skill not in the registry" for n in sorted(set(envs["environments"]) - known)]
     bad += [f"{n}: source audit for a skill not in the registry" for n in sorted(set(source_audits) - known)]
     if bad:
         sys.exit("build-skill-profiles: FAIL\n  " + "\n  ".join(bad))

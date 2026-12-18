@@ -58,6 +58,57 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "cc45f71090eac64f751a6b16da383510618a5c7437fbf982eb9cc470cdeecdcf",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {
+   "/opt/ache/bin/ache": "installed on this estate only",
+   "/opt/ardor/bin/ardor": "installed on this estate only",
+   "/opt/bespoke/bin/bespoke": "installed on this estate only",
+   "/opt/boudoir/bin/boudoir": "installed on this estate only",
+   "/opt/torogao/bin/torogao": "installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/ache/bin/ache, /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/boudoir/bin/boudoir, /opt/torogao/bin/torogao, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; no programs; also needs /opt/ache/bin/ache, /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/boudoir/bin/boudoir, /opt/torogao/bin/torogao; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No programs"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/ache/bin/ache (installed on this estate only); /opt/ardor/bin/ardor (installed on this estate only); /opt/bespoke/bin/bespoke (installed on this estate only); /opt/boudoir/bin/boudoir (installed on this estate only); /opt/torogao/bin/torogao (installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/ache/bin/ache, /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/boudoir/bin/boudoir, /opt/torogao/bin/torogao, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "none": "Its output is explicit, so it was not recorded."
  }

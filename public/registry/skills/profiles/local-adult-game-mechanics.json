@@ -1,0 +1,92 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "The census comes first",
+   "The patterns. The genre's spine: a repeatable action raises (or spends) a named stat; stat thresholds gate scenes, dialogue branches, and further actions.",
+   "Parity discipline",
+   "Failure classes"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "eed49cd4d17e1b5d95e71707a9f30d1924da50e9de6da968709342ca81599489",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": null,
+  "review": null,
+  "status": "unaudited"
+ },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "381b5a65f99d28e8b6fd08231c763f333f5d0bc0ad6589b9da939c625ea15105",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {},
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "none named",
+  "state": "verified",
+  "checked": "2026-12-17",
+  "line": "`nix develop` in the skill's folder; no runtime dependencies; verified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No runtime dependencies"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Verified 2026-12-17"
+   ]
+  ]
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

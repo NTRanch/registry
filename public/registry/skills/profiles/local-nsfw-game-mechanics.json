@@ -57,6 +57,56 @@
   "review": null,
   "status": "unaudited"
  },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "de5b73390be840c236a118b0b73c89d1cec9c369b1d52eb0a4c9f189972b435f",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [],
+  "outside": {
+   "/opt/ardor/bin/ardor": "installed on this estate only",
+   "/opt/bespoke/bin/bespoke": "installed on this estate only",
+   "/opt/neemu/bin/neemu": "installed on this estate only",
+   "/opt/torogao/bin/torogao": "installed on this estate only"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; no programs; also needs /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "No programs"
+   ],
+   [
+    "Needs from the machine",
+    "/opt/ardor/bin/ardor (installed on this estate only); /opt/bespoke/bin/bespoke (installed on this estate only); /opt/neemu/bin/neemu (installed on this estate only); /opt/torogao/bin/torogao (installed on this estate only)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs /opt/ardor/bin/ardor, /opt/bespoke/bin/bespoke, /opt/neemu/bin/neemu, /opt/torogao/bin/torogao, which the flake does not supply."
+   ]
+  ]
+ },
  "demo": {
   "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
  }
