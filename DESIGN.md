@@ -91,3 +91,47 @@ hosts the SFW site, until a dedicated VPS exists:
 - The onion address is deliberately not printed in this repo;
   it lives in the build record of record and is printed by
   `deploy/deploy.sh` at deploy time.
+
+---
+
+*Lifted 2026-12-17 (Phase P0 of the adopted NVIDIA standards adaptation plan) into this design document and into the qompass.ai registry design of record, verbatim in substance, so the provenance lives in the estate's own docs permanently. Source of record: hatch `~/workspace/nvidia-standards-adaptation-plan-20261217/PLAN.md` §1 (record sealed PRESENT `ff2f821b…`); adoption ruling: `RULING-20261217.md` in the same home, 2026-12-17.*
+
+## 1. Standards reference (for the estate's registry documentation)
+
+*This section is written to be lifted, as-is, into the registry design documents of both registries (qompass.ai registry DESIGN and NTRanch registry DESIGN.md), so the provenance lives in the estate's own docs permanently. Each entry: the standard, its canonical source, what it governs, and what was read for this plan (read 2026-12-17/18).*
+
+### 1.1 Agent Skills specification
+- **Canonical:** https://agentskills.io/specification (page carries no version string; footer "Updated: 2026-08-04" on the fetched copy — cite by URL + read date).
+- **Governs:** the `SKILL.md` format, directory structure, naming rules, and the progressive-disclosure loading model (metadata ~100 tokens at startup → instructions <5,000 tokens on activation → resources as needed). Frontmatter: `name` (required, ≤64 chars, lowercase alnum+hyphens, must equal the parent directory name), `description` (required, 1–1024 chars), optional `license`, `compatibility` (≤500 chars), `metadata` (arbitrary string map), `allowed-tools` (experimental). `scripts/`, `references/`, `assets/` are conventions, not requirements.
+- **Read:** the specification page in full. Note: the specification defines **no** evals format; the companion guide https://agentskills.io/skill-creation/evaluating-skills (updated 2026-03-16) places test cases at `evals/evals.json` (prompt / expected output / optional input files; assertions added per case; grading produces `grading.json` / `benchmark.json` in a workspace tree with `with_skill/` and `without_skill/` arms).
+
+### 1.2 OpenSSF Model Signing (OMS)
+- **Canonical:** spec repo https://github.com/ossf/model-signing-spec — spec text v1.0 (in-document version; the repo carries no GitHub releases). Reference implementation: https://github.com/sigstore/model-transparency (`model-signing` Python package; PyPI newest 1.1.1, 2025-10-10; Apache-2.0; spec documents under Community Specification License 1.0).
+- **Governs:** detached signing of an artefact tree. An OMS bundle is a Sigstore-format JSON bundle wrapping a DSSE envelope carrying an in-toto statement whose predicate (`https://model_signing/signature/v1.0`) lists every regular file in the tree with its digest (`resources[]`: `name`, `digest`, `algorithm`, sorted lexicographically) plus `serialization` (method `files`/`shards`, hash type, `allow_symlinks`, optional `ignore_paths`). Signing methods: `key`, `certificate`, `sigstore` (keyless). Nothing in the spec restricts the signed tree to ML weights — the unit is any directory tree of regular files. Caution of record: the implementation's `main` branch documents flags newer than the 1.1.1 release — pin to a release.
+- **Read:** spec v1.0 text and the model-transparency README in full.
+
+### 1.3 The skill card (NVIDIA)
+- **Canonical:** NVIDIA Skill Documentation — "Release Checklist", https://docs.nvidia.com/skills/release-checklist, and "A Trust Pipeline for Agent Skills and Plugins", https://docs.nvidia.com/skills/agent-skill-trust-pipeline (both updated 2026-11-25 on the fetched copies). There is no standalone skill-card specification; these two pages are the documents of record.
+- **Governs:** the per-skill governance card's contents. Release Checklist, Skill Card section (verbatim requirements): one-sentence description naming the actual behaviour; owner is a person or accountable team; license or terms linked; use case names intended users and workflows; deployment geography explicit; known risks with specific mitigations; output type and format clear; version or signing identifier matches the release. Trust Pipeline adds: references. The card is authored, then reviewed; it is completed after evaluation and before signing.
+- **Read:** both pages in full.
+
+### 1.4 SkillEvaluator and BENCHMARK.md (NVIDIA)
+- **Canonical:** https://docs.nvidia.com/skills/evaluating-agent-skills (updated 2026-11-25); repo https://github.com/NVIDIA/SkillEvaluator (Apache-2.0; README states support level **Experimental**, community-supported, no SLA; install line assumes `skillevaluator[all]>=1.4.0`).
+- **Governs:** the three-tier evaluation model and the published benchmark report. Tier 1 — Validation (schema, license, PII, Unicode safety, SkillSpector security scan over a staged subset; can block on high-severity findings). Tier 2 — Deduplication (semantic overlap against the catalog; advisory). Tier 3 — Live evaluation (real agents run the task set in a sandbox, with and without the skill; can block via the verdict). `BENCHMARK.md` records the agents used, the evaluation date, per-dimension scores in both conditions as `baseline → with skill (change)`, and an overall verdict, across five dimensions: **security, correctness, discoverability, effectiveness, efficiency**. PASS requires every configured dimension to pass for at least one supported agent. A skill with no task set gets a BENCHMARK.md reporting no live results, "treated the same as a missing report during review."
+- **Read:** the evaluating page in full; the repo README.
+
+### 1.5 The evals dataset and run configuration (NVIDIA SkillEvaluator)
+- **Canonical:** "Eval Datasets" format reference, https://docs.nvidia.com/skills/skillevaluator/eval-datasets (updated 2026-12-17 — the freshest page read for this plan), and "Prepare a Tier 3 Dataset", https://docs.nvidia.com/skills/skillevaluator/prepare-dataset (updated 2026-11-19); run options at https://docs.nvidia.com/skills/skillevaluator/tier3-run-options.
+- **Governs:** the task-set format and its run policy. New datasets use the agentskills.io shape: top-level `skill_name` + `evals[]`; per case, required `id`, `prompt`, `expected_output`; optional `assertions[]`, `expected_skill` (null for negative cases), `expected_script`, `acceptable_skills`, `should_trigger`, `files`, deterministic `checks[]`. Dataset sufficiency policy `dataset-sufficiency-v1`: ≥10 distinct cases, ≥1 negative case, 95% Wilson pass-rate interval half-width ≤0.20, ≥10 paired cases for lift comparison — runs below it are labelled provisional. `evals/config.yml` (schema_version 1) governs the run: `harbor.*` (attempts, thresholds, budgets, case selection, resources, agents), `skill_workspace.*`, `grading.mode`, `plugin.*`; unknown keys are rejected. Only `evals/evals.json` is required in the directory; `config.yml`, `EVAL.md`, `files/`, `environment/`, `grader.py|sh` are optional and additive.
+- **Read:** all three pages in full, including the complete config key list.
+
+### 1.6 SkillSpector (NVIDIA)
+- **Canonical:** https://docs.nvidia.com/skills/scanning-agent-skills (updated 2026-11-25) and https://github.com/NVIDIA/SkillSpector (Apache-2.0). It is the security scanner inside SkillEvaluator's Tier 1: static analysis plus optional LLM semantic analysis over git repos, URLs, zips, directories, or single files; reports in terminal/JSON/Markdown/SARIF with a 0–100 risk score. Discrepancy of record: the docs page says 68 vulnerability patterns across 17 categories; the repo README says 71 — the docs lag the repo. No canonical latest-release version was asserted by the recon (the Releases page was not fetched); do not cite a version from secondary roundups.
+- **Read:** the docs page and the repo README (pinned-commit copy).
+
+### 1.7 SEP-2640 — Skills over MCP
+- **Canonical:** SEP text https://modelcontextprotocol.info/seps/2640-skills-extension/ and the current overview https://modelcontextprotocol.info/extensions/skills/overview (the pages resolve on modelcontextprotocol.info; no modelcontextprotocol.io page was fetched). SEP-2640: Status **Final**, created 2026-04-23, Extensions Track; the SEP page itself directs readers to the current specification for authoritative requirements.
+- **Governs:** transport only — serving Agent Skills over MCP's Resources primitive. `skills/list` / `skills/get` return entries of `{uri, frontmatter (verbatim, as JSON), resources}` where each resource is `{uri, digest (sha256:{hex}), size}` or the string `"dynamic"`; identity is the pair (server identity, URI); hosts must verify size + digest before use and compare fetched frontmatter field-by-field. The SEP states the limit plainly: **"Digests are unsigned… Hosts MUST NOT treat a digest match as a security boundary."** Limits: ≤512 resources per skill, ≤16 MiB total.
+- **Read:** the SEP text and the overview in full.
+
+---
