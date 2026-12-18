@@ -48,6 +48,10 @@ check("  - Not for: strong wind (`blue-kite`)." in out, "a neighbour is named wi
 check(sum(x.startswith("  - Not for") for x in out) == 2, "a skill with no neighbour has no Not for line")
 check([x for x in out if x.startswith("## ")] == ["## Skills: Home", "## Skills: Play"], "grouped by category, empty ones left out")
 check(sum(x == f"  - Environment: env of {n}" for n in TEXT for x in out) == 4, "every skill has its environment line")
+check(any(x.startswith("- [red-kite]") and x.endswith(" Choose it for steady wind.") for x in out),
+      "a skill with a neighbour says what it is chosen for")
+away = lines({**NOTES, "scopes": {**NOTES["scopes"], "soup": "hot soup"}, "not_here": {"soup": ["cold soup"]}})
+check("  - Not for: cold soup (no skill here does this)." in away, "work nothing here does is named, with no other skill")
 check("  - SKILL.md SHA-256: not on record" in out, "a missing hash is said, not invented")
 check(s.when_to_use(TEXT["tax-form"]).startswith("Fill") and s.when_to_use(TEXT["blue-kite"]).startswith("Use when"),
       "the trigger sentence is used, or the whole text when it is too short")
@@ -72,6 +76,9 @@ stopped("pair ruled out with no reason", "without a reason",
 stopped("stale ruling", "ruled out but not found", lambda n: n["rejected_pairs"].append({"pair": ["soup", "tax-form"], "reason": "x"}))
 stopped("pair naming an unlisted skill", "unlisted skill: ghost", lambda n: n["added_pairs"].append(["ghost", "soup"]))
 stopped("leftover scope phrase", "no neighbour: soup", lambda n: n["scopes"].update(soup="x"))
+stopped("outside work for an unlisted skill", "unlisted skill: ghost", lambda n: n.update(not_here={"ghost": ["x"]}))
+stopped("outside work with no scope phrase", "no scope phrase for soup", lambda n: n.update(not_here={"soup": ["x"]}))
+stopped("an empty outside phrase", "empty not_here", lambda n: n.update(not_here={"red-kite": [" "]}))
 stopped("gap a listed skill covers", "is named by tax-form", lambda n: n["gaps"][0].update(absent=["tax"]))
 stopped("gap in a category that has skills", "category home has skills", lambda n: n["gaps"][1].update(empty_category="home"))
 stopped("gap without evidence", "gap without evidence", lambda n: n["gaps"][0].update(evidence=""))

@@ -124,5 +124,6 @@
   "recorded": "2026-12-17",
   "caption": "The server refusing to open a session when no consent profile exists.",
   "network": false
- }
+ },
+ "chosen_for": "operating the mesmer session server"
 }

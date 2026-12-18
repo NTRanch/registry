@@ -1,0 +1,10 @@
+{
+ "format": "skill-names/1",
+ "note": "Names this registry assigns. The key is the name in the skill's own files, which stays as it is and is kept as an alias.",
+ "names": {
+  "local-mature-avatar-pipeline": {
+   "canonical": "local-ntranch-mature-sprites",
+   "why": "Its source name differed from an older skill's only by a prefix."
+  }
+ }
+}

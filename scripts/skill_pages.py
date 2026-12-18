@@ -130,7 +130,7 @@ def card(e, p, cats):
     keys = " ".join([p["category"]["primary"], *p["category"]["secondary"]])
     return (f'<li class="card" data-cat="{keys}" data-audit="{p["audit"]["status"]}" '
             f'data-demo="{"yes" if "file" in p["demo"] else "no"}">\n'
-            f'<h3><a href="/skills/{e["dir_name"]}/">{esc(e["name"])}</a></h3>\n'
+            f'<h3><a href="/skills/{e["name"]}/">{esc(e["name"])}</a></h3>\n'
             f'<p>{esc(first_sentence(e["description"]))}</p>\n'
             f'<p class="dim">{cat_link(p["category"]["primary"], cats)}</p>\n{badges(p)}</li>\n')
 
@@ -195,7 +195,7 @@ def audit_html(e, p):
 
 
 def skill_page(e, p, cats):
-    slug = e["dir_name"]
+    slug = e["name"]
     tags = "".join(f"<li>{cat_link(c, cats)}</li>" for c in [p["category"]["primary"], *p["category"]["secondary"]])
     tag = "ol" if p["steps"]["kind"] == "steps" else "ul"
     steps = ""
@@ -203,12 +203,15 @@ def skill_page(e, p, cats):
         steps = ('<h2 id="steps">Main instructions</h2>\n<p class="dim">Taken from the skill\'s own text and '
                  f'shortened.</p>\n<{tag}>\n' + "".join(f"<li>{esc(s)}</li>\n" for s in p["steps"]["items"])
                  + f"</{tag}>\n")
+    alias = "" if e["name"] == e["dir_name"] else \
+        f'<p class="dim">Also known as {esc(e["dir_name"])}, the name in its own files.</p>\n'
+    chosen = f'<p>Choose it for {esc(p["chosen_for"])}.</p>\n' if p["chosen_for"] else ""
     return shell(f"{e['name']} - NTRanch skills", (
         f'<p><a href="/skills/">All skills</a></p>\n<h1>{esc(e["name"])}</h1>\n<ul class="tags">{tags}</ul>\n'
         f'<p>{esc(first_sentence(e["description"]))}</p>\n{badges(p)}'
-        f'<p class="dim">Version {e["version"]}, {e["content_bytes"]} bytes, labelled {esc(e["content_label"])}.</p>\n'
+        f'<p class="dim">Version {e["version"]}, {e["content_bytes"]} bytes, labelled {esc(e["content_label"])}.</p>\n{alias}'
         f'<h2>What it does</h2>\n<p>{esc(e["description"])}</p>\n'
-        f'<h2>When to use it</h2>\n<p>{esc(use_when(e["description"]))}</p>\n{steps}'
+        f'<h2>When to use it</h2>\n<p>{esc(use_when(e["description"]))}</p>\n{chosen}{steps}'
         f'<h2 id="demo">Demo</h2>\n{demo_html(p)}{environment_html(p)}<h2 id="audit">Audit</h2>\n{audit_html(e, p)}'
         "<h2>Get the record</h2>\n"
         f"<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/{slug}.json</code></pre>\n"
@@ -295,14 +298,14 @@ def check_profiles(doc, entries, demo_dir):
 
 def render(skills, doc):
     """Every file under public/skills/, as {relative path: bytes}."""
-    entries = sorted(skills["entries"], key=lambda e: e["dir_name"])
+    entries = sorted(skills["entries"], key=lambda e: e["name"])
     profiles, cats = doc["profiles"], doc["categories"]
     used = {c for e in entries for c in [profiles[e["name"]]["category"]["primary"],
                                          *profiles[e["name"]]["category"]["secondary"]]}
     out = {"skills.css": CSS.encode(), "skills.js": JS.encode(),
            "index.html": index_page(entries, profiles, cats, skills["snapshot"]["generated_at"])}
     for e in entries:
-        out[f"{e['dir_name']}/index.html"] = skill_page(e, profiles[e["name"]], cats)
+        out[f"{e['name']}/index.html"] = skill_page(e, profiles[e["name"]], cats)
     for k in used:
         out[f"category/{k}/index.html"] = category_page(k, entries, profiles, cats)
     return out
@@ -322,8 +325,8 @@ def llms(root):
         "SHA-256 is the same value the skill's page shows.", "",
         *skill_llms.rules_section(),
         *skill_llms.skill_sections(
-            entries, profiles, cats, notes, lambda e: f"/skills/{e['dir_name']}/",
-            lambda e: f"torsocks curl -fsS http://ADDRESS/registry/skills/profiles/{e['dir_name']}.json"),
+            entries, profiles, cats, notes, lambda e: f"/skills/{e['name']}/",
+            lambda e: f"torsocks curl -fsS http://ADDRESS/registry/skills/profiles/{e['name']}.json"),
         *skill_llms.gaps_section(notes),
     ]
     return ("\n".join(lines).rstrip() + "\n").encode("utf-8")

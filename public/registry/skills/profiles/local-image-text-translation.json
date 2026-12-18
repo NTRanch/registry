@@ -105,5 +105,6 @@
  },
  "demo": {
   "none": "Needs a GPU model run, and none was made for this page."
- }
+ },
+ "chosen_for": "translating text drawn into images"
 }

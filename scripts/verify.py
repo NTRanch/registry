@@ -50,35 +50,35 @@ check(sorted(s["name"] for s in idx["servers"]) == sorted(e["name"] for e in sna
       "server index membership", f"{len(idx['servers'])} servers")
 
 sidx = json.load(open(os.path.join(pub, "skills", "v1", "index.json")))
-check(sorted(s["dir_name"] for s in sidx["skills"]) == sorted(e["dir_name"] for e in skills["entries"]),
+check(sorted(s["name"] for s in sidx["skills"]) == sorted(e["name"] for e in skills["entries"]),
       "skill index membership", f"{len(sidx['skills'])} skills")
 for e in skills["entries"]:
-    p = os.path.join(pub, "skills", "v1", e["dir_name"] + ".json")
+    p = os.path.join(pub, "skills", "v1", e["name"] + ".json")
     try:
         ent = json.load(open(p))
         check(ent["content_sha256"] == e["content_sha256"]
               and ent["content_bytes"] == e["content_bytes"]
               and ent["content_label"] == e["content_label"],
-              "skill " + e["dir_name"], "published entry == snapshot entry")
+              "skill " + e["name"], "published entry == snapshot entry")
     except Exception as ex:
-        check(False, "skill " + e["dir_name"], str(ex))
+        check(False, "skill " + e["name"], str(ex))
 
 # The skill pages, read back on their own terms: the generator's code is
 # not used here, so a page it gets wrong cannot pass by agreement.
 doc = json.load(open(os.path.join(ROOT, "registry", "skill-profiles.json")))
 prof = doc["profiles"]
 site = os.path.join(ROOT, "public", "skills")
-want = sorted(e["dir_name"] for e in skills["entries"])
+want = sorted(e["name"] for e in skills["entries"])
 def page(*parts):
     with open(os.path.join(site, *parts, "index.html"), encoding="utf-8") as f:
         return f.read()
 def linked(text):
     return sorted(set(re.findall(r'href="/skills/([a-z0-9-]+)/"', text)))
 check(sorted(d for d in os.listdir(site) if os.path.isdir(os.path.join(site, d)) and d != "category") == want
-      == linked(page()) == sorted(prof[e["name"]] and e["dir_name"] for e in skills["entries"]),
+      == linked(page()) == sorted(prof[e["name"]] and e["name"] for e in skills["entries"]),
       "skill pages", f"{len(want)} in snapshot, profiles, index and pages")
 for e in skills["entries"]:
-    p, text, why = prof[e["name"]], page(e["dir_name"]), []
+    p, text, why = prof[e["name"]], page(e["name"]), []
     plain = html.unescape(text)
     for part in ('id="audit"', 'id="demo"', e["content_sha256"], " ".join(e["description"].split())):
         if part not in " ".join(plain.split()):
@@ -98,14 +98,14 @@ for e in skills["entries"]:
             why.append("demo over cap")
     elif d["none"] not in plain:
         why.append("demo reason")
-    if json.load(open(os.path.join(pub, "skills", "profiles", e["dir_name"] + ".json"))) != p:
+    if json.load(open(os.path.join(pub, "skills", "profiles", e["name"] + ".json"))) != p:
         why.append("published profile")
-    check(not why, "page " + e["dir_name"], ", ".join(why) or "audit, demo and description present")
+    check(not why, "page " + e["name"], ", ".join(why) or "audit, demo and description present")
 cats = {}
 for e in skills["entries"]:
     c = prof[e["name"]]["category"]
     for k in [c["primary"], *c["secondary"]]:
-        cats.setdefault(k, []).append(e["dir_name"])
+        cats.setdefault(k, []).append(e["name"])
 check(sorted(os.listdir(os.path.join(site, "category"))) == sorted(cats)
       and all(linked(page("category", k)) == sorted(v) for k, v in cats.items()),
       "category pages", f"{len(cats)} list exactly their members")
@@ -132,9 +132,9 @@ for e in skills["entries"]:
     b, p = blocks.get(e["name"]), prof[e["name"]]
     if b is None:
         continue
-    ok = (b["slug"] == e["dir_name"] and b["section"] == "Skills: " + doc["categories"][p["category"]["primary"]]["name"]
+    ok = (b["slug"] == e["name"] and b["section"] == "Skills: " + doc["categories"][p["category"]["primary"]]["name"]
           and f"SKILL.md SHA-256: {e['content_sha256']}" in b["lines"]
-          and any(x.startswith("Install: `torsocks curl") and f"/{e['dir_name']}.json`" in x for x in b["lines"])
+          and any(x.startswith("Install: `torsocks curl") and f"/{e['name']}.json`" in x for x in b["lines"])
           and all(n in blocks and n != e["name"] for x in b["lines"] if x.startswith("Not for: ")
                   for n in re.findall(r"\(`([a-z0-9-]+)`\)", x)))
     check(ok, "llms.txt " + e["name"], "section, link, hash, command and neighbours")

@@ -115,5 +115,6 @@
   "recorded": "2026-12-17",
   "caption": "A two-line dataset frozen into a manifest, changed, and then refused by the verifier.",
   "network": false
- }
+ },
+ "chosen_for": ""
 }

@@ -117,5 +117,6 @@
   "recorded": "2026-12-17",
   "caption": "The call the API guide describes, sent to a disarmed server on its mock transport, and refused. No device is contacted.",
   "network": false
- }
+ },
+ "chosen_for": "the Lovense interface that Strobe uses"
 }

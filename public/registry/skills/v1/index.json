@@ -440,18 +440,6 @@
    "demo": false
   },
   {
-   "name": "local-mature-avatar-pipeline",
-   "dir_name": "local-mature-avatar-pipeline",
-   "content_label": "nsfw",
-   "description": "Build mature-appearance full-body sprite variants with Aseprite-native Lua: write and gate the Lua helpers first, trial on one character with pixel-identical round-trip and adversarial cases, compare honestly against the reference implementation with pixel-diff stats, and run the fleet only after explicit user approval. Trigger when the Owner asks for mature variants of the Light Show companions or to run/extend the mature pipeline.",
-   "entry": "/registry/skills/v1/local-mature-avatar-pipeline.json",
-   "page": "/skills/local-mature-avatar-pipeline/",
-   "profile": "/registry/skills/profiles/local-mature-avatar-pipeline.json",
-   "category": "nsfw-lane",
-   "audit": "unaudited",
-   "demo": false
-  },
-  {
    "name": "local-mesmer",
    "dir_name": "local-mesmer",
    "content_label": "nsfw",
@@ -714,6 +702,18 @@
    "category": "security-crypto",
    "audit": "unaudited",
    "demo": true
+  },
+  {
+   "name": "local-ntranch-mature-sprites",
+   "dir_name": "local-mature-avatar-pipeline",
+   "content_label": "nsfw",
+   "description": "Build mature-appearance full-body sprite variants with Aseprite-native Lua: write and gate the Lua helpers first, trial on one character with pixel-identical round-trip and adversarial cases, compare honestly against the reference implementation with pixel-diff stats, and run the fleet only after explicit user approval. Trigger when the Owner asks for mature variants of the Light Show companions or to run/extend the mature pipeline.",
+   "entry": "/registry/skills/v1/local-ntranch-mature-sprites.json",
+   "page": "/skills/local-ntranch-mature-sprites/",
+   "profile": "/registry/skills/profiles/local-ntranch-mature-sprites.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-opennsfw-library",

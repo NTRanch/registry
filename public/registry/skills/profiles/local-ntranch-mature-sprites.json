@@ -1,0 +1,119 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [
+   "character-art-rigging"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. Write the Lua helpers first. No character is touched until the helpers exist.",
+   "2. Trial on ONE character in scratch space. Pick one character (Séraphine was the trial subject). Run headless:",
+   "3. Adversarial cases. Feed the script malformed inputs (missing sprite, wrong color mode, missing params, out-of-range values) and verify each is rejected with a precise error…",
+   "4. Compare against the reference — honestly.",
+   "5. Phone-readable comparison, then fleet approval.",
+   "6. Atlas contract is sacred. Variant sheets keep the identical grid as the base sheets (light-show: 96x192 cells, 4 frames/row, 6 mood rows) so they stay drop-in compatible.",
+   "Activation. A dedicated activation tool wraps this skill at load time.",
+   "Available connectors. Use muse.connector_search to find the current connector docs before following recovered instructions."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "839cc9e187f0410f06217b7b76d591f27d66c77f00bee179134e9e0a7442a3f8",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "environment": {
+  "flake": true,
+  "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+  "flake_sha256": "dbba9de08569cc739b0334dfc55a89d65690f04c28ead5b5733d9c6d5b40d7a9",
+  "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+  "packages": [
+   "lua5_3"
+  ],
+  "outside": {
+   "aseprite": "unfree licence, refused by nixpkgs defaults"
+  },
+  "flake_check": true,
+  "tools_resolve": true,
+  "demo": "not run, because something it needs is missing",
+  "state": "unverified",
+  "checked": "2026-12-17",
+  "reason": "It also needs aseprite, which the flake does not supply.",
+  "line": "`nix develop` in the skill's folder; lua5_3; also needs aseprite; unverified",
+  "rows": [
+   [
+    "Nix flake",
+    "Yes"
+   ],
+   [
+    "nixpkgs revision",
+    "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f"
+   ],
+   [
+    "Lock file",
+    "Committed, on the registry's shared revision"
+   ],
+   [
+    "Provides",
+    "lua5_3"
+   ],
+   [
+    "Needs from the machine",
+    "aseprite (unfree licence, refused by nixpkgs defaults)"
+   ],
+   [
+    "Enter it",
+    "nix develop, in the skill's folder"
+   ],
+   [
+    "Checked",
+    "Unverified. It also needs aseprite, which the flake does not supply."
+   ]
+  ]
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ },
+ "chosen_for": "older-looking sprite variants of the Light Show companions"
+}

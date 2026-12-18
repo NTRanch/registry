@@ -103,5 +103,6 @@
  },
  "demo": {
   "none": "It needs live searches of trademark registers, storefronts and domains, and the recording sandbox has no network."
- }
+ },
+ "chosen_for": "checking whether a title name is free to use"
 }

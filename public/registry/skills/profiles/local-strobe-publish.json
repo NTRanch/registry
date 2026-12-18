@@ -102,5 +102,6 @@
  },
  "demo": {
   "none": "Publishes to a live store or registry. Recording it would mean a real release."
- }
+ },
+ "chosen_for": "releasing Strobe to its stores"
 }

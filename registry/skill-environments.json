@@ -556,24 +556,6 @@
    "checked": "2026-12-17",
    "reason": "It also needs ~/workspace/bin/skill-trust.py, which the flake does not supply."
   },
-  "local-mature-avatar-pipeline": {
-   "flake": true,
-   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
-   "flake_sha256": "dbba9de08569cc739b0334dfc55a89d65690f04c28ead5b5733d9c6d5b40d7a9",
-   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
-   "packages": [
-    "lua5_3"
-   ],
-   "outside": {
-    "aseprite": "unfree licence, refused by nixpkgs defaults"
-   },
-   "flake_check": true,
-   "tools_resolve": true,
-   "demo": "not run, because something it needs is missing",
-   "state": "unverified",
-   "checked": "2026-12-17",
-   "reason": "It also needs aseprite, which the flake does not supply."
-  },
   "local-mesmer": {
    "flake": true,
    "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
@@ -934,6 +916,24 @@
    "state": "unverified",
    "checked": "2026-12-17",
    "reason": "It also needs Rust 1.100.1, which the flake does not supply."
+  },
+  "local-ntranch-mature-sprites": {
+   "flake": true,
+   "nixpkgs_rev": "7a0f122f5090cf4c2ade2a13a0e229d4e19ba71f",
+   "flake_sha256": "dbba9de08569cc739b0334dfc55a89d65690f04c28ead5b5733d9c6d5b40d7a9",
+   "lock_sha256": "835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+   "packages": [
+    "lua5_3"
+   ],
+   "outside": {
+    "aseprite": "unfree licence, refused by nixpkgs defaults"
+   },
+   "flake_check": true,
+   "tools_resolve": true,
+   "demo": "not run, because something it needs is missing",
+   "state": "unverified",
+   "checked": "2026-12-17",
+   "reason": "It also needs aseprite, which the flake does not supply."
   },
   "local-opennsfw-library": {
    "flake": true,

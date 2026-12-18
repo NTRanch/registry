@@ -52,11 +52,17 @@ manifests and a live census, never asserted.
 ## Working on it
 
 ```
+export SKILL_REGISTRY_OTHER=PATH      # the second skill registry's checkout, read only
 python3 scripts/generate.py   # regenerate public/ from registry/
+python3 scripts/check_collisions.py   # no name or category can be mistaken for another
 python3 scripts/verify.py     # prove public/ matches the snapshots
 python3 scripts/test_skill_pages.py   # proofs for the pages and their gates
 python3 scripts/test_skill_llms.py    # proofs for llms.txt
 ```
+
+`SKILL_REGISTRY_OTHER` lets the generator check names against both
+registries. Without it, only an unchanged `llms.txt` regenerates.
+Nothing from the second registry is written here.
 
 Regeneration is deterministic; a snapshot change is the only
 input. Verify must pass before any push, and again against a

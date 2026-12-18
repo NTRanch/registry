@@ -271,6 +271,8 @@ def main():
     reviews = json.loads(rp.read_text())["reviews"] if rp.is_file() else {}
     sp = reg / "skill-source-audits.json"
     source_audits = json.loads(sp.read_text())["audits"] if sp.is_file() else {}
+    np = reg / "llms-notes.json"
+    scopes = json.loads(np.read_text())["scopes"] if np.is_file() else {}
     ep = reg / "skill-environments.json"
     envs = json.loads(ep.read_text())
     adapt = {}
@@ -303,7 +305,8 @@ def main():
         else:
             p["steps"] = {"kind": "none", "items": []}
             audit.update(skill_md_sha256=None, provenance=None, flags=None)
-        audit["adapt"] = adapt_summary(adapt[n]) if n in adapt else None
+        own = e["dir_name"]  # the export knows a renamed skill by its own name
+        audit["adapt"] = adapt_summary(adapt[own]) if own in adapt else None
         if n in source_audits:
             audit["source_audit"] = source_audits[n]
         r = reviews.get(n)
@@ -318,6 +321,7 @@ def main():
         if bool(d) == bool(why):
             bad.append(f"{n}: needs exactly one of a demo or a reason")
         p["demo"] = d or {"none": why}
+        p["chosen_for"] = scopes.get(n, "")
         out[n] = p
     known = {e["name"] for e in entries}
     bad += [f"{n}: demo or reason for a skill not in the registry"

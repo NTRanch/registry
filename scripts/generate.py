@@ -14,7 +14,7 @@ DIR/<name>/SKILL.md; any mismatch stops the run before a write.
 import hashlib, json, os, shutil, sys
 import xml.etree.ElementTree as ET
 
-import skill_pages
+import check_collisions, skill_pages
 
 ARGS = sys.argv[1:]
 SKILL_FILES = None
@@ -56,6 +56,8 @@ def main():
                                      os.path.join(ROOT, "public", "registry", "skills", "demos"))
     if bad:
         sys.exit("REFUSED:\n  " + "\n  ".join(bad))
+    llms = skill_pages.llms(ROOT)
+    check_collisions.guard(ROOT, llms.decode("utf-8"))
     gen_at = snap["snapshot"]["generated_at"]
     pub = os.path.join(ROOT, "public", "registry")
 
@@ -90,18 +92,18 @@ def main():
     }))
 
     skills_index = []
-    for e in sorted(skills["entries"], key=lambda x: x["dir_name"]):
+    for e in sorted(skills["entries"], key=lambda x: x["name"]):
         p = profiles["profiles"][e["name"]]
-        write(os.path.join(pub, "skills", "v1", e["dir_name"] + ".json"), dump(e))
+        write(os.path.join(pub, "skills", "v1", e["name"] + ".json"), dump(e))
         # Beside the entry, not in it: an entry must equal its snapshot row.
-        write(os.path.join(pub, "skills", "profiles", e["dir_name"] + ".json"), dump(p))
+        write(os.path.join(pub, "skills", "profiles", e["name"] + ".json"), dump(p))
         skills_index.append({
             "name": e["name"], "dir_name": e["dir_name"],
             "content_label": e["content_label"],
             "description": e["description"],
-            "entry": f"/registry/skills/v1/{e['dir_name']}.json",
-            "page": f"/skills/{e['dir_name']}/",
-            "profile": f"/registry/skills/profiles/{e['dir_name']}.json",
+            "entry": f"/registry/skills/v1/{e['name']}.json",
+            "page": f"/skills/{e['name']}/",
+            "profile": f"/registry/skills/profiles/{e['name']}.json",
             "category": p["category"]["primary"], "audit": p["audit"]["status"],
             "demo": "file" in p["demo"],
         })
@@ -117,7 +119,7 @@ def main():
     shutil.rmtree(pages, ignore_errors=True)
     for rel, data in skill_pages.render(skills, profiles).items():
         write(os.path.join(pages, rel), data)
-    write(os.path.join(ROOT, "public", "llms.txt"), skill_pages.llms(ROOT))
+    write(os.path.join(ROOT, "public", "llms.txt"), llms)
 
     # Tooling index (ntranch-tooling-index/1) — the lane's tooling
     # layer beside the skills layer, generated from its own snapshot

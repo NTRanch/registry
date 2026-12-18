@@ -1,0 +1,114 @@
+{
+ "format": "category-near-duplicates/1",
+ "note": "Each row is one concept. Only one label from a row may be in use. The first is the one chosen.",
+ "rows": [
+  [
+   "Measured animation rules",
+   "Animation grammar",
+   "Animation rules"
+  ],
+  [
+   "Animation production",
+   "Animation",
+   "Making animation"
+  ],
+  [
+   "3D and mesh pipelines",
+   "3D pipelines",
+   "Mesh pipelines"
+  ],
+  [
+   "Character art and rigging",
+   "Character art",
+   "Rigging"
+  ],
+  [
+   "Corpus and research",
+   "Research",
+   "Corpora"
+  ],
+  [
+   "Reverse engineering",
+   "Game reverse engineering",
+   "Game extraction"
+  ],
+  [
+   "Game engines and makers",
+   "Game engines",
+   "Game development"
+  ],
+  [
+   "Game titles",
+   "Games"
+  ],
+  [
+   "MCP servers",
+   "MCP fleet",
+   "Model Context Protocol"
+  ],
+  [
+   "Measurement and gates",
+   "Verification",
+   "Quality gates"
+  ],
+  [
+   "Media and audio",
+   "Media generation",
+   "Audio and voice"
+  ],
+  [
+   "Process and craft",
+   "Process",
+   "Agent workflow"
+  ],
+  [
+   "Publishing and release",
+   "Publishing",
+   "Release"
+  ],
+  [
+   "Security and compliance",
+   "Security",
+   "Compliance"
+  ],
+  [
+   "Agent operations",
+   "Agents",
+   "Agent ops"
+  ],
+  [
+   "Code frameworks",
+   "Frameworks",
+   "App frameworks"
+  ],
+  [
+   "Editor tooling",
+   "Neovim",
+   "Editors"
+  ],
+  [
+   "Language style guides",
+   "Languages",
+   "Code style"
+  ],
+  [
+   "Interface design and motion",
+   "UI motion",
+   "Interface design"
+  ],
+  [
+   "Studio pipeline",
+   "Game studio",
+   "Production pipeline"
+  ],
+  [
+   "Systems administration",
+   "Systems admin",
+   "Server administration"
+  ],
+  [
+   "Nix and flakes",
+   "Nix"
+  ]
+ ]
+}

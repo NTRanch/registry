@@ -123,5 +123,6 @@
   "recorded": "2026-12-17",
   "caption": "The validator refusing a document whose format it does not know.",
   "network": false
- }
+ },
+ "chosen_for": ""
 }

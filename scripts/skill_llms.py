@@ -4,8 +4,9 @@ neighbours it is mistaken for, and needs no listed skill covers.
 Everything comes from three files in registry/: the skills snapshot,
 skill-profiles.json and llms-notes.json. The first two are generated.
 The notes hold what a person decided: one scope phrase per skill that has
-a neighbour, pairs added by hand, pairs ruled out (with the reason) and
-the coverage gaps (with the evidence).
+a neighbour, pairs added by hand, pairs ruled out (with the reason), work a
+skill is mistaken for that nothing here does (not_here) and the coverage
+gaps (with the evidence).
 
 Neighbours are found mechanically, never picked: shared category, shared
 rare words, shared rare name parts. A pair that has neither a scope phrase
@@ -28,6 +29,8 @@ while who will with without work working you your estate skill skills trigger ke
 
 RULES = [
     "Pick a skill by its exact canonical name only. Do not shorten, translate or guess a name.",
+    "A name in this file selects only a skill in this registry. When a request matches a name or a skill found only "
+    "somewhere else, select nothing from this file, never the nearest name here.",
     "A skill applies only when the task matches its stated trigger, the \"When to use\" text of its entry.",
     "Similarity of name, topic or category is not applicability. Read the \"Not for\" line where there is one.",
     "When two skills' triggers both match, the more specific trigger wins.",
@@ -81,7 +84,10 @@ def ruled_pairs(entries, profiles, notes):
     bad += [f"pair ruled out but not found: {a} / {b}" for a, b in sorted(set(rejected) - found)]
     bad += [f"pair ruled out without a reason: {a} / {b}" for (a, b), why in sorted(rejected.items()) if not why.strip()]
     pairs = (found - set(rejected)) | added
-    wanted = {n for p in pairs for n in p}
+    not_here = notes.get("not_here", {})
+    bad += [f"not_here names an unlisted skill: {n}" for n in sorted(set(not_here) - names)]
+    bad += [f"empty not_here phrase for {n}" for n, why in sorted(not_here.items()) if not why or not all(w.strip() for w in why)]
+    wanted = {n for p in pairs for n in p} | set(not_here)
     bad += [f"no scope phrase for {n}" for n in sorted(wanted) if not notes["scopes"].get(n, "").strip()]
     bad += [f"scope phrase for a skill with no neighbour: {n}" for n in sorted(set(notes["scopes"]) - wanted)]
     prose = {e["name"]: f'{e["name"]} {e["description"]}'.lower() for e in entries}
@@ -137,13 +143,16 @@ def skill_sections(entries, profiles, cats, notes, page_url, command):
     for key in sorted(groups, key=lambda k: cats[k]["name"].lower()):
         lines += [f"## Skills: {cats[key]['name']}", ""]
         for e in sorted(groups[key], key=lambda e: e["name"]):
-            lines.append(f"- [{e['name']}]({page_url(e)}): When to use: {when_to_use(e['description'])}")
+            scope = notes["scopes"].get(e["name"])
+            lines.append(f"- [{e['name']}]({page_url(e)}): When to use: {when_to_use(e['description'])}"
+                         + (f" Choose it for {scope}." if scope else ""))
             lines.append(f"  - Install: `{command(e)}`")
             lines.append(f"  - SKILL.md SHA-256: {profiles[e['name']]['audit']['skill_md_sha256'] or 'not on record'}")
             lines.append(f"  - Environment: {profiles[e['name']]['environment']['line']}")
-            if near[e["name"]]:
-                others = "; ".join(f"{notes['scopes'][n]} (`{n}`)" for n in sorted(near[e["name"]]))
-                lines.append(f"  - Not for: {others}.")
+            others = [f"{notes['scopes'][n]} (`{n}`)" for n in sorted(near[e["name"]])]
+            others += [f"{what} (no skill here does this)" for what in notes.get("not_here", {}).get(e["name"], [])]
+            if others:
+                lines.append(f"  - Not for: {'; '.join(others)}.")
         lines.append("")
     return lines
 

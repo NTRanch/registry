@@ -3,64 +3,79 @@
  "note": "One primary category per skill. source \"taxonomy\" is carried from the estate skill taxonomy (estate-skill-categories/1); source \"registry\" is assigned here because the taxonomy does not list the skill yet.",
  "categories": {
   "animation-grammar": {
-   "name": "Animation grammar",
-   "description": "Measured cadence and construction rules for authoring original animation."
+   "name": "Measured animation rules",
+   "description": "Measured cadence and construction rules for authoring original animation.",
+   "scope": "spine"
   },
   "animation-production": {
    "name": "Animation production",
-   "description": "Making character, scene and effect animation from start to finish."
+   "description": "Making character, scene and effect animation from start to finish.",
+   "scope": "spine"
   },
   "character-art-rigging": {
    "name": "Character art and rigging",
-   "description": "Character design, art, rigs, and measuring faces and bodies."
+   "description": "Character design, art, rigs, and measuring faces and bodies.",
+   "scope": "spine"
   },
   "corpus-research": {
    "name": "Corpus and research",
-   "description": "Finding, counting, admitting and searching source material."
+   "description": "Finding, counting, admitting and searching source material.",
+   "scope": "spine"
   },
   "fathom-re": {
    "name": "Reverse engineering",
-   "description": "Reading shipped files and games, and rebuilding from what was measured."
+   "description": "Reading shipped files and games, and rebuilding from what was measured.",
+   "scope": "spine"
   },
   "game-engines-makers": {
    "name": "Game engines and makers",
-   "description": "Building games, levels and scenes in the engines in use here."
+   "description": "Building games, levels and scenes in the engines in use here.",
+   "scope": "spine"
   },
   "game-titles": {
    "name": "Game titles",
-   "description": "Skills tied to one game."
+   "description": "Skills tied to one game.",
+   "scope": "spine"
   },
   "mcp-fleet": {
    "name": "MCP servers",
-   "description": "Writing, testing and running MCP servers."
+   "description": "Writing, testing and running MCP servers.",
+   "scope": "spine"
   },
   "measurement-gates": {
    "name": "Measurement and gates",
-   "description": "Checks that measure something and return a verdict."
+   "description": "Checks that measure something and return a verdict.",
+   "scope": "spine"
   },
   "media-generation": {
    "name": "Media and audio",
-   "description": "Making or processing images, video, music, voice and transcripts."
+   "description": "Making or processing images, video, music, voice and transcripts.",
+   "scope": "spine"
   },
   "mesh-3d-pipeline": {
    "name": "3D and mesh pipelines",
-   "description": "Scans, images and video turned into meshes, plus repair and sculpting."
+   "description": "Scans, images and video turned into meshes, plus repair and sculpting.",
+   "scope": "spine"
   },
   "nsfw-lane": {
    "name": "Adult lane",
-   "description": "Skills whose main subject is the adult content pipeline itself."
+   "description": "Skills whose main subject is the adult content pipeline itself.",
+   "scope": "registry-local"
   },
   "process-craft": {
    "name": "Process and craft",
-   "description": "Planning, review, teaching, memory and writing skills."
+   "description": "Planning, review, teaching, memory and writing skills.",
+   "scope": "spine"
   },
   "publishing-release": {
    "name": "Publishing and release",
-   "description": "Getting work into stores and registries, and checking it arrived."
+   "description": "Getting work into stores and registries, and checking it arrived.",
+   "scope": "spine"
   },
   "security-crypto": {
    "name": "Security and compliance",
-   "description": "Security testing, cryptography, access control and compliance work."
+   "description": "Security testing, cryptography, access control and compliance work.",
+   "scope": "spine"
   }
  },
  "skills": {
@@ -271,13 +286,6 @@
    "secondary": [],
    "source": "registry"
   },
-  "local-mature-avatar-pipeline": {
-   "primary": "nsfw-lane",
-   "secondary": [
-    "character-art-rigging"
-   ],
-   "source": "taxonomy"
-  },
   "local-mesmer": {
    "primary": "mcp-fleet",
    "secondary": [
@@ -413,6 +421,13 @@
     "publishing-release"
    ],
    "source": "registry"
+  },
+  "local-ntranch-mature-sprites": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "character-art-rigging"
+   ],
+   "source": "taxonomy"
   },
   "local-opennsfw-library": {
    "primary": "corpus-research",

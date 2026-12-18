@@ -34,6 +34,7 @@ DOC = {"demo_cap_bytes": 100, "categories": {"c": {"name": "Cat", "description":
                      "skill_md_sha256": SHA, "adapt": None, "review": None, "status": "unaudited",
                      "provenance": {"author": "", "upstream": [], "basis": "", "licence": ""},
                      "flags": {"network": OFF, "shell": OFF, "credentials": OFF, "installs": OFF}},
+           "chosen_for": "one <i>job</i>",
            "environment": {"line": "`nix develop` in the skill's folder; jq; verified", "rows": [["Nix flake", "Yes"], ["Provides", "<b>jq</b>"]]},
            "demo": {"file": "a.gif", "poster": "a.webp", "bytes": len(GIF), "seconds": 1.0,
                     "sha256": hashlib.sha256(GIF).hexdigest(), "recorded": "2026-01-01", "caption": "A run."}}}}
@@ -56,6 +57,12 @@ with tempfile.TemporaryDirectory() as tmp:
     doc["profiles"]["alpha"]["audit"]["source_audit"] = {"summary": "CLEAN <i>x</i>"}
     check("<td>CLEAN &lt;i&gt;x&lt;/i&gt;</td>" in skill_pages.render(SKILLS, doc)["alpha/index.html"].decode(),
           "a source audit is shown, escaped")
+    check("Choose it for one &lt;i&gt;job&lt;/i&gt;." in text, "the sharpened trigger is shown, escaped")
+    check("Also known as" not in text, "a skill under its own name claims no alias")
+    renamed = skill_pages.render({**SKILLS, "entries": [{**ENTRY, "name": "alpha-two"}]},
+                                 {**DOC, "profiles": {"alpha-two": DOC["profiles"]["alpha"]}})
+    check("alpha/index.html" not in renamed and b"Also known as alpha, " in renamed["alpha-two/index.html"],
+          "a renamed skill has one page, which gives its old name")
     check("Unaudited" in text and "Reviewed" not in text, "an unreviewed skill says unaudited")
     check("Use when asked." in text.split("When to use it")[1], "when to use it comes from the skill")
     check(skill_pages.render(SKILLS, DOC) == skill_pages.render(SKILLS, DOC), "rendering is deterministic")

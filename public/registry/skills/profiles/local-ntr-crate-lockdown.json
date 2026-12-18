@@ -164,5 +164,6 @@
   "recorded": "2026-12-17",
   "caption": "A new crate checked, then given the shipped template's settings and checked again. The crate is made up.",
   "network": false
- }
+ },
+ "chosen_for": "a Rust crate that belongs to an NTRanch repository"
 }

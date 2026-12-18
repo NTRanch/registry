@@ -1,0 +1,16 @@
+{
+ "name": "local-ntranch-mature-sprites",
+ "dir_name": "local-mature-avatar-pipeline",
+ "home": "custom-skills",
+ "description": "Build mature-appearance full-body sprite variants with Aseprite-native Lua: write and gate the Lua helpers first, trial on one character with pixel-identical round-trip and adversarial cases, compare honestly against the reference implementation with pixel-diff stats, and run the fleet only after explicit user approval. Trigger when the Owner asks for mature variants of the Light Show companions or to run/extend the mature pipeline.",
+ "version": "839cc9e187f0",
+ "content_sha256": "839cc9e187f0410f06217b7b76d591f27d66c77f00bee179134e9e0a7442a3f8",
+ "content_bytes": 7413,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — held as Q-2 by the unlabelled-residual lane (record: unlabelled-server-audit-20261214); classified nsfw by Owner ruling 2026-12-14 12:45 PT, stamped at the source, and joined by the mature-avatar-join lane (record: mature-avatar-join-20261214)",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

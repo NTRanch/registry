@@ -80,12 +80,14 @@
   "ache-haptics": "operating or developing ache, as the skill shipped in its repository (a near-duplicate)",
   "ardor-name-clearance": "checking whether a title name is free to use",
   "local-ache": "operating or developing ache, as the hand-maintained skill (a near-duplicate of the repository's own)",
+  "local-adult-game-mechanics": "the recurring patterns behind adult game systems, with no single title as source",
   "local-adult-release-compliance": "the legal questions before any adult title is released",
   "local-ardor": "operating or developing ardor as a whole",
   "local-cinematic-locked-3d": "cinematic 3D from one locked low camera",
   "local-dialogue-ensemble-scenes": "3D group scenes carried by speech and reactions",
   "local-doujin-corpus": "building the hypnosis doujin corpus",
   "local-emissive-3d": "glowing 3D motion in a dark setting",
+  "local-fleet-parametric-builds": "building a cast member's rig from its written spec",
   "local-frame-exact-long-loop": "a long 3D scene whose last frame meets its first exactly",
   "local-full-cadence-scenes": "continuous motion on a three-frame cycle",
   "local-game-localization": "translating a whole shipped game",
@@ -100,6 +102,7 @@
   "local-moondeep": "building and gating MoonDeep",
   "local-moondeep-animation": "animating MoonDeep's battles and interactions",
   "local-multi-animator-3d-set": "one character carried across several separate 3D pieces",
+  "local-night-school-study": "running one Night School study plan through its five passes",
   "local-nsfw-ahegao-scenes": "climax face work for a scene",
   "local-nsfw-dialogue": "writing and building the dialogue itself",
   "local-nsfw-face-states": "naming and specifying adult face states",
@@ -110,9 +113,12 @@
   "local-nsfw-vocalization": "choosing voice and sound effects for each scene stage",
   "local-nsfw-voice-direction": "directing one scene's voice performance",
   "local-ntr-corpus": "admitting an item to the ntr corpus",
+  "local-ntr-crate-lockdown": "a Rust crate that belongs to an NTRanch repository",
+  "local-ntranch-mature-sprites": "older-looking sprite variants of the Light Show companions",
   "local-opennsfw-library": "the licence terms and pulls of the OpenNSFW audio library",
   "local-pixel-art-micro-loops": "short silent pixel-art loops",
   "local-pixel-staging": "fixed pixel scenes that change in stages",
+  "local-plate-level-packages": "level packages cut from one finished MoonDeep background plate",
   "local-remake-a-game": "rebuilding a whole game natively",
   "local-seamless-micro-loops": "short locked-camera loops on a three-frame cycle",
   "local-short-cycle-vignettes": "4 to 10 second sounded pieces built on one slow cycle",
@@ -126,8 +132,7 @@
   "local-tweened-puppet-loops": "short loops of rigged 2D puppets",
   "local-two-body-verdict": "judging whether a two-body scene passes",
   "local-voice-pipeline": "creating a cast member's voice",
-  "local-voiced-long-form-scenes": "voiced narrative scenes that do not loop",
-  "local-adult-game-mechanics": "the recurring patterns behind adult game systems, with no single title as source"
+  "local-voiced-long-form-scenes": "voiced narrative scenes that do not loop"
  },
  "gaps": [
   {
@@ -189,5 +194,35 @@
     "region-exact"
    ]
   }
- ]
+ ],
+ "not_here": {
+  "local-fleet-parametric-builds": [
+   "turning a 2D sprite into a 3D character",
+   "diagnosing weights on one Blender rig, or a Rigify rig"
+  ],
+  "local-night-school-study": [
+   "taking a studied game from intake to a finished rebuild"
+  ],
+  "local-nsfw-face-states": [
+   "measuring eyes, mouth and gaze in an image that already exists"
+  ],
+  "local-ntr-crate-lockdown": [
+   "hardening a Cargo.toml outside NTRanch"
+  ],
+  "local-ntranch-mature-sprites": [
+   "rigging one illustration as a live 2D mesh"
+  ],
+  "local-plate-level-packages": [
+   "painting a layered game background from a locked palette and light"
+  ],
+  "local-remake-a-game": [
+   "studying an outside game from intake to a clean-room rebuild"
+  ],
+  "local-tweened-puppet-loops": [
+   "a 2D portrait puppet of weighted meshes with swapped face parts"
+  ],
+  "local-voice-pipeline": [
+   "adding dictation, read-aloud or voice notes to an app"
+  ]
+ }
 }
