@@ -11,6 +11,8 @@ Everything comes from a source that can be checked:
 - verdicts from the checker output passed in;
 - reviews from registry/skill-reviews.json, and only while the reviewed
   SHA-256 still equals the file's;
+- source audits from registry/skill-source-audits.json, for skills adapted
+  from outside work or written to audit it;
 - demos from registry/skill-demos.json and the assets beside it.
 
 Safety flags are a text scan. Each "found" carries the file, line and
@@ -241,6 +243,8 @@ def main():
     demos = json.loads((reg / "skill-demos.json").read_text())
     rp = reg / "skill-reviews.json"
     reviews = json.loads(rp.read_text())["reviews"] if rp.is_file() else {}
+    sp = reg / "skill-source-audits.json"
+    source_audits = json.loads(sp.read_text())["audits"] if sp.is_file() else {}
     adapt = {}
     if a.export:
         adapt = {e["census"]["name"]: e["adapt"] for e in json.loads(Path(a.export).read_text())["entries"]
@@ -272,6 +276,8 @@ def main():
             p["steps"] = {"kind": "none", "items": []}
             audit.update(skill_md_sha256=None, provenance=None, flags=None)
         audit["adapt"] = adapt_summary(adapt[n]) if n in adapt else None
+        if n in source_audits:
+            audit["source_audit"] = source_audits[n]
         r = reviews.get(n)
         audit["review"] = r if r and r["skill_md_sha256"] == audit["skill_md_sha256"] else None
         audit["status"] = "reviewed" if audit["review"] else "unaudited"
@@ -284,6 +290,7 @@ def main():
     known = {e["name"] for e in entries}
     bad += [f"{n}: demo or reason for a skill not in the registry"
             for n in sorted((set(demos["demos"]) | set(demos["none"])) - known)]
+    bad += [f"{n}: source audit for a skill not in the registry" for n in sorted(set(source_audits) - known)]
     if bad:
         sys.exit("build-skill-profiles: FAIL\n  " + "\n  ".join(bad))
     (reg / "skill-profiles.json").write_text(json.dumps(

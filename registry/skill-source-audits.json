@@ -1,0 +1,87 @@
+{
+ "format": "skill-source-audits/1",
+ "note": "For skills adapted from outside work: what was audited, at which bytes, and what was read. A skill that is not listed has no source audit on record.",
+ "audits": {
+  "local-adult-release-compliance": {
+   "date": "2026-12-17",
+   "verdict": "CLEAN",
+   "summary": "2026-12-17: CLEAN. 3 source skills scanned in full, with every strong signal ruled on and the files used read. Nothing was copied or run.",
+   "basis": "clean-room",
+   "sources": [
+    {
+     "name": "magnus919/agent-skills/compliance",
+     "licence": "MIT",
+     "audit": "CLEAN",
+     "tree_sha256": "e1a5547822e42cf1d3923d91fadaac19fd4d45aa3f67375d1c7d171a86034bd7",
+     "files_read": [
+      "SKILL.md",
+      "references/decisions.md",
+      "references/sources.md"
+     ]
+    },
+    {
+     "name": "magnus919/agent-skills/compliance-gdpr",
+     "licence": "MIT",
+     "audit": "CLEAN",
+     "tree_sha256": "986ed9b284b7ec007f6789d5f660ba5ff0c2461e128ab382596183179b300549",
+     "files_read": [
+      "SKILL.md",
+      "references/sources.md"
+     ]
+    },
+    {
+     "name": "magnus919/agent-skills/compliance-ccpa",
+     "licence": "MIT",
+     "audit": "CLEAN",
+     "tree_sha256": "74e172c62dfe7fe0fcf956dbfd2b58c3c89af25cb451aa510ad337f6f12469ea",
+     "files_read": [
+      "SKILL.md",
+      "references/sources.md"
+     ]
+    }
+   ]
+  },
+  "local-ntr-crate-lockdown": {
+   "date": "2026-12-17",
+   "verdict": "CLEAN",
+   "summary": "2026-12-17: CLEAN. 3 source skills scanned in full, with every strong signal ruled on and the files used read. Nothing was copied or run.",
+   "basis": "clean-room",
+   "sources": [
+    {
+     "name": "leonardomso/rust-skills",
+     "licence": "MIT",
+     "audit": "CLEAN",
+     "tree_sha256": "a792efca7a95225694624b838bcd052e15cb122cd0ce47d91dd404872139a2ac",
+     "files_read": [
+      "rules/proj-dependency-cooldown.md",
+      "rules/proj-msrv-declare.md",
+      "rules/proj-workspace-deps.md",
+      "rules/proj-build-rs-minimal.md",
+      "rules/lint-workspace-lints.md",
+      "rules/lint-build-warnings.md",
+      "rules/lint-cargo-lints.md",
+      "rules/perf-release-profile.md"
+     ]
+    },
+    {
+     "name": "full-stack-skills/rust-skills/rust-dependencies",
+     "licence": "Apache-2.0",
+     "audit": "CLEAN",
+     "tree_sha256": "44a81bae991553a42b5fc416091f1d737f61e296d15ecefa893835d15d883014",
+     "files_read": [
+      "SKILL.md"
+     ]
+    },
+    {
+     "name": "full-stack-skills/rust-skills/rust-cargo-build",
+     "licence": "Apache-2.0",
+     "audit": "CLEAN",
+     "tree_sha256": "eaf3d81d2ff5e83e4d1d05f40f56b32dee60c785e3121bea2f883523b68f5741",
+     "files_read": [
+      "SKILL.md"
+     ]
+    }
+   ]
+  }
+ }
+}

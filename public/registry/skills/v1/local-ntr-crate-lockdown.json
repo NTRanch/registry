@@ -1,0 +1,16 @@
+{
+ "name": "local-ntr-crate-lockdown",
+ "dir_name": "local-ntr-crate-lockdown",
+ "home": "custom-skills",
+ "description": "Lock down a Rust crate that belongs to an NTRanch repository, such as a game, the animation editor or a lane server: refuse accidental publishing, then set edition 2024, exact versions, denied lints and overflow checks in its own Cargo.toml. Ships a checker, templates and the order to work in when most crates still fail. Use when adding or reviewing an NTRanch crate. Not for Rust outside NTRanch, and not for packaging a finished game.",
+ "version": "47bb4c9cbff7",
+ "content_sha256": "47bb4c9cbff710673ca415c3ac970a10f3919c652d48f105934fcd00dfb95fad",
+ "content_bytes": 6044,
+ "content_label": "nsfw",
+ "provenance": "written on primo for instruction set 7, 2026-12-17",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

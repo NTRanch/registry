@@ -23,6 +23,16 @@
    "caption": "The server on its mock transport: it starts disarmed, and an output call is refused until someone arms it. No device is contacted.",
    "network": false
   },
+  "local-adult-release-compliance": {
+   "file": "local-adult-release-compliance.gif",
+   "poster": "local-adult-release-compliance.webp",
+   "bytes": 40035,
+   "sha256": "635a2112eaeaf5c6aa2ada35c3a1843def3a4f1920984a5f9ad9f193e5d6a19a",
+   "seconds": 12.1,
+   "recorded": "2026-12-17",
+   "caption": "The shipped made-up example checked, then checked again with one answer missing.",
+   "network": false
+  },
   "local-ardor": {
    "file": "local-ardor.gif",
    "poster": "local-ardor.webp",
@@ -81,6 +91,16 @@
    "seconds": 8.8,
    "recorded": "2026-12-17",
    "caption": "A two-line dataset frozen into a manifest, changed, and then refused by the verifier.",
+   "network": false
+  },
+  "local-ntr-crate-lockdown": {
+   "file": "local-ntr-crate-lockdown.gif",
+   "poster": "local-ntr-crate-lockdown.webp",
+   "bytes": 248189,
+   "sha256": "eb5523bea0bd89f8e1dddd33458f6c59cb766646bbd82e5ef2fc0235a7d98697",
+   "seconds": 13.8,
+   "recorded": "2026-12-17",
+   "caption": "A new crate checked, then given the shipped template's settings and checked again. The crate is made up.",
    "network": false
   },
   "local-torogao-cli": {

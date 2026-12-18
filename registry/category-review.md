@@ -44,3 +44,10 @@ Decisions wanted come first. These stay as assigned until someone rules on them.
 | `local-nsfw-vocalization` | `media-generation` (also `nsfw-lane`) | Voice and sound staging. | high |
 | `local-nsfw-voice-direction` | `media-generation` (also `nsfw-lane`) | Voice performance. | high |
 | `local-two-body-verdict` | `measurement-gates` (also `animation-production`) | A verdict gate for two-character scenes. | high |
+
+## Added by instruction set 7, 2026-12-17
+
+| Skill | Assigned | Rationale | Confidence |
+|---|---|---|---|
+| `local-adult-release-compliance` | `security-crypto` (also `publishing-release`, `nsfw-lane` | Compliance; the registry description names it, the taxonomy text does not. | low |
+| `local-ntr-crate-lockdown` | `security-crypto` (also `publishing-release` | Build and supply-chain safety. | high |

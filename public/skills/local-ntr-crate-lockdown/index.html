@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-ntr-crate-lockdown - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-ntr-crate-lockdown</h1>
+<ul class="tags"><li><a href="/skills/category/security-crypto/">Security and compliance</a></li><li><a href="/skills/category/publishing-release/">Publishing and release</a></li></ul>
+<p>Lock down a Rust crate that belongs to an NTRanch repository, such as a game, the animation editor or a lane server: refuse accidental publishing, then set edition 2024, exact versions, denied lints…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version 47bb4c9cbff7, 6044 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Lock down a Rust crate that belongs to an NTRanch repository, such as a game, the animation editor or a lane server: refuse accidental publishing, then set edition 2024, exact versions, denied lints and overflow checks in its own Cargo.toml. Ships a checker, templates and the order to work in when most crates still fail. Use when adding or reviewing an NTRanch crate. Not for Rust outside NTRanch, and not for packaging a finished game.</p>
+<h2>When to use it</h2>
+<p>Use when adding or reviewing an NTRanch crate. Not for Rust outside NTRanch, and not for packaging a finished game.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Run the checker and keep its list. It reads files only, so it is safe on a project you do not trust yet.</li>
+<li>Copy from templates/: workspace.Cargo.toml for the root, member.Cargo.toml for each crate, rust-toolchain.toml beside the root.</li>
+<li>Pin each dependency to the version already in Cargo.lock, so the change moves no code: cargo tree --locked --depth 1 prints them.</li>
+<li>Build and test with the lockfile frozen: cargo test --workspace --locked. New warnings are now errors. Fix them; do not lower the lint.</li>
+<li>Run the checker again. Exit 0 means the standard is met.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-ntr-crate-lockdown.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (243 KB)</summary>
+<img src="/registry/skills/demos/local-ntr-crate-lockdown.gif" alt="Terminal recording. A new crate checked, then given the shipped template&#x27;s settings and checked again. The crate is made up." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">A new crate checked, then given the shipped template&#x27;s settings and checked again. The crate is made up. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Audit of outside sources</th><td>2026-12-17: CLEAN. 3 source skills scanned in full, with every strong signal ruled on and the files used read. Nothing was copied or run.</td></tr>
+<tr><th scope="row">Source and licence check</th><td>11 passed, 0 failed, 0 could not be judged.</td></tr>
+<tr><th scope="row">Author</th><td>NTRanch</td></tr>
+<tr><th scope="row">Projects it cites</th><td>leonardomso/rust-skills, full-stack-skills/rust-skills</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Apache-2.0</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>47bb4c9cbff710673ca415c3ac970a10f3919c652d48f105934fcd00dfb95fad</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 5 lines. SKILL.md:32: <code>python3 scripts/check_manifest.py PROJECT # lists every gap, runs nothing</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-ntr-crate-lockdown.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

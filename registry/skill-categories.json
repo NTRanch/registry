@@ -57,6 +57,10 @@
   "publishing-release": {
    "name": "Publishing and release",
    "description": "Getting work into stores and registries, and checking it arrived."
+  },
+  "security-crypto": {
+   "name": "Security and compliance",
+   "description": "Security testing, cryptography, access control and compliance work."
   }
  },
  "skills": {
@@ -85,6 +89,14 @@
     "nsfw-lane"
    ],
    "source": "taxonomy"
+  },
+  "local-adult-release-compliance": {
+   "primary": "security-crypto",
+   "secondary": [
+    "publishing-release",
+    "nsfw-lane"
+   ],
+   "source": "registry"
   },
   "local-animation-grammar-atlas": {
    "primary": "measurement-gates",
@@ -380,6 +392,13 @@
    "primary": "corpus-research",
    "secondary": [],
    "source": "taxonomy"
+  },
+  "local-ntr-crate-lockdown": {
+   "primary": "security-crypto",
+   "secondary": [
+    "publishing-release"
+   ],
+   "source": "registry"
   },
   "local-opennsfw-library": {
    "primary": "corpus-research",

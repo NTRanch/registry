@@ -1,0 +1,16 @@
+{
+ "name": "local-adult-release-compliance",
+ "dir_name": "local-adult-release-compliance",
+ "home": "custom-skills",
+ "description": "Check the legal side of publishing an adult game, comic, film or site before release: age checks by US state and in the UK, performer records, take-down of real people's images, buyer data about sex life, AI labels, card and store rules. Ships a dated question list and a checker. Use before a title goes on sale, when putting samples on our own site, or when a store or payment company asks. Not for picking a store's content settings or for judging whether an image is explicit.",
+ "version": "80d96cac38e6",
+ "content_sha256": "80d96cac38e6cceaf2091c45cd252599af07a9db1d5ad80c988ff404d8c2d903",
+ "content_bytes": 4349,
+ "content_label": "nsfw",
+ "provenance": "written on primo for instruction set 7, 2026-12-17",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

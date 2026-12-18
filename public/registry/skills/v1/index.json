@@ -1,10 +1,10 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-18T02:12:56Z",
+  "generated_at": "2026-12-18T03:06:16Z",
   "census_tool": "firsthand frontmatter census by the nsfw-skills-registry lane (hatch custom-skills tree of record)",
   "seed": "membership of record from NTRanch/registry main 7b6877d (60 members), refreshed firsthand 2026-12-16; frontmatter-labelled joins added; prior-act content-classified members retained by name",
-  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6)"
+  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry; 2 joins on 2026-12-17 (instruction set 6); 2 joins from instruction set 7"
  },
  "skills": [
   {
@@ -52,6 +52,18 @@
    "page": "/skills/local-ache/",
    "profile": "/registry/skills/profiles/local-ache.json",
    "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
+  },
+  {
+   "name": "local-adult-release-compliance",
+   "dir_name": "local-adult-release-compliance",
+   "content_label": "nsfw",
+   "description": "Check the legal side of publishing an adult game, comic, film or site before release: age checks by US state and in the UK, performer records, take-down of real people's images, buyer data about sex life, AI labels, card and store rules. Ships a dated question list and a checker. Use before a title goes on sale, when putting samples on our own site, or when a store or payment company asks. Not for picking a store's content settings or for judging whether an image is explicit.",
+   "entry": "/registry/skills/v1/local-adult-release-compliance.json",
+   "page": "/skills/local-adult-release-compliance/",
+   "profile": "/registry/skills/profiles/local-adult-release-compliance.json",
+   "category": "security-crypto",
    "audit": "unaudited",
    "demo": true
   },
@@ -666,6 +678,18 @@
    "category": "corpus-research",
    "audit": "unaudited",
    "demo": false
+  },
+  {
+   "name": "local-ntr-crate-lockdown",
+   "dir_name": "local-ntr-crate-lockdown",
+   "content_label": "nsfw",
+   "description": "Lock down a Rust crate that belongs to an NTRanch repository, such as a game, the animation editor or a lane server: refuse accidental publishing, then set edition 2024, exact versions, denied lints and overflow checks in its own Cargo.toml. Ships a checker, templates and the order to work in when most crates still fail. Use when adding or reviewing an NTRanch crate. Not for Rust outside NTRanch, and not for packaging a finished game.",
+   "entry": "/registry/skills/v1/local-ntr-crate-lockdown.json",
+   "page": "/skills/local-ntr-crate-lockdown/",
+   "profile": "/registry/skills/profiles/local-ntr-crate-lockdown.json",
+   "category": "security-crypto",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-opennsfw-library",

@@ -170,6 +170,7 @@ def audit_html(e, p):
     unstated = "Not stated in the skill"
     rows = [("Last reviewed", esc(rv["date"]) if rv else "Never"),
             ("Format check", f'{esc(a["format"]["status"])}, {a["format_checked"]}'),
+            ("Audit of outside sources", esc(a.get("source_audit", {"summary": "None on record"})["summary"])),
             ("Source and licence check", esc(adapt)),
             ("Author", esc(pv["author"] or unstated)),
             ("Projects it cites", esc(", ".join(pv["upstream"]) or "None")),

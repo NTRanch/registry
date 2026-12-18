@@ -66,3 +66,9 @@ torsocks curl -fsS http://ADDRESS/llms.txt | cmp - public/llms.txt
 torsocks curl -fsS http://ADDRESS/llms.txt | grep -c '^- \[.*/skills/[a-z0-9-]*/): When to use'    # 78
 torsocks curl -fsS http://ADDRESS/skills/ | cmp - public/skills/index.html
 ```
+
+## Added by instruction set 7, 2026-12-17
+
+Branch `claude/skills-adopt-20261217`, stacked on `claude/skills-llms-20261217`. 80 skills listed, 2 new, 12 recordings.
+Each new page shows the audit of the outside work it was adapted from (`registry/skill-source-audits.json`).
+The diffstat and the expected counts above describe the branch below this one.

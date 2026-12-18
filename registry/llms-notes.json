@@ -7,8 +7,16 @@
    "local-lovense-api"
   ],
   [
+   "ardor-name-clearance",
+   "local-adult-release-compliance"
+  ],
+  [
    "local-ache",
    "local-lovense-api"
+  ],
+  [
+   "local-adult-release-compliance",
+   "local-strobe-publish"
   ],
   [
    "local-cinematic-locked-3d",
@@ -72,6 +80,7 @@
   "ache-haptics": "operating or developing ache, as the skill shipped in its repository (a near-duplicate)",
   "ardor-name-clearance": "checking whether a title name is free to use",
   "local-ache": "operating or developing ache, as the hand-maintained skill (a near-duplicate of the repository's own)",
+  "local-adult-release-compliance": "the legal questions before any adult title is released",
   "local-ardor": "operating or developing ardor as a whole",
   "local-cinematic-locked-3d": "cinematic 3D from one locked low camera",
   "local-dialogue-ensemble-scenes": "3D group scenes carried by speech and reactions",
@@ -110,7 +119,7 @@
   "local-smooth-3d-interpolation": "real-time 3D with continuous motion and no drawn holds",
   "local-strobe-asset-intake": "screening third-party models and packs for Strobe",
   "local-strobe-game": "developing the Strobe game",
-  "local-strobe-publish": "preparing Strobe for stores",
+  "local-strobe-publish": "releasing Strobe to its stores",
   "local-torogao-cli": "driving torogao from the command line or MCP",
   "local-torogao-editor": "using the torogao editor app by hand",
   "local-torori-catalogue": "working torori's own sound catalogue",
@@ -141,9 +150,13 @@
    "empty_category": "salesforce"
   },
   {
-   "need": "Security testing, cryptography and compliance",
-   "evidence": "no skill in this registry is in the taxonomy's `security-crypto` category",
-   "empty_category": "security-crypto"
+   "need": "Security testing and cryptography",
+   "evidence": "the security category holds only a crate standard and a release check",
+   "absent": [
+    "penetration test",
+    "cryptograph",
+    "vulnerabilit"
+   ]
   },
   {
    "need": "The studio pipeline from concept to story closure",

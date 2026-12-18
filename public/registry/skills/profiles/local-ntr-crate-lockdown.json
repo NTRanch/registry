@@ -1,0 +1,114 @@
+{
+ "category": {
+  "primary": "security-crypto",
+  "secondary": [
+   "publishing-release"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Run the checker and keep its list. It reads files only, so it is safe on a project you do not trust yet.",
+   "Copy from templates/: workspace.Cargo.toml for the root, member.Cargo.toml for each crate, rust-toolchain.toml beside the root.",
+   "Pin each dependency to the version already in Cargo.lock, so the change moves no code: cargo tree --locked --depth 1 prints them.",
+   "Build and test with the lockfile frozen: cargo test --workspace --locked. New warnings are now errors. Fix them; do not lower the lint.",
+   "Run the checker again. Exit 0 means the standard is met."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "47bb4c9cbff710673ca415c3ac970a10f3919c652d48f105934fcd00dfb95fad",
+  "provenance": {
+   "author": "NTRanch",
+   "upstream": [
+    "leonardomso/rust-skills",
+    "full-stack-skills/rust-skills"
+   ],
+   "basis": "",
+   "licence": "Apache-2.0"
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 5,
+    "at": "SKILL.md:32",
+    "text": "python3 scripts/check_manifest.py PROJECT # lists every gap, runs nothing"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "adapted",
+   "pass": 11,
+   "fail": 0,
+   "skip": 0,
+   "failed": []
+  },
+  "source_audit": {
+   "date": "2026-12-17",
+   "verdict": "CLEAN",
+   "summary": "2026-12-17: CLEAN. 3 source skills scanned in full, with every strong signal ruled on and the files used read. Nothing was copied or run.",
+   "basis": "clean-room",
+   "sources": [
+    {
+     "name": "leonardomso/rust-skills",
+     "licence": "MIT",
+     "audit": "CLEAN",
+     "tree_sha256": "a792efca7a95225694624b838bcd052e15cb122cd0ce47d91dd404872139a2ac",
+     "files_read": [
+      "rules/proj-dependency-cooldown.md",
+      "rules/proj-msrv-declare.md",
+      "rules/proj-workspace-deps.md",
+      "rules/proj-build-rs-minimal.md",
+      "rules/lint-workspace-lints.md",
+      "rules/lint-build-warnings.md",
+      "rules/lint-cargo-lints.md",
+      "rules/perf-release-profile.md"
+     ]
+    },
+    {
+     "name": "full-stack-skills/rust-skills/rust-dependencies",
+     "licence": "Apache-2.0",
+     "audit": "CLEAN",
+     "tree_sha256": "44a81bae991553a42b5fc416091f1d737f61e296d15ecefa893835d15d883014",
+     "files_read": [
+      "SKILL.md"
+     ]
+    },
+    {
+     "name": "full-stack-skills/rust-skills/rust-cargo-build",
+     "licence": "Apache-2.0",
+     "audit": "CLEAN",
+     "tree_sha256": "eaf3d81d2ff5e83e4d1d05f40f56b32dee60c785e3121bea2f883523b68f5741",
+     "files_read": [
+      "SKILL.md"
+     ]
+    }
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-ntr-crate-lockdown.gif",
+  "poster": "local-ntr-crate-lockdown.webp",
+  "bytes": 248189,
+  "sha256": "eb5523bea0bd89f8e1dddd33458f6c59cb766646bbd82e5ef2fc0235a7d98697",
+  "seconds": 13.8,
+  "recorded": "2026-12-17",
+  "caption": "A new crate checked, then given the shipped template's settings and checked again. The crate is made up.",
+  "network": false
+ }
+}
