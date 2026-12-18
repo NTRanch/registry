@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Identify the area first, then its command list from persona.rs / the stage itself — never from memory.",
+   "Dual usability: anything done by hand must also be drivable to surgical precision through code (CLI/headless — see local-torogao-cli); if a workflow exists only as clicks, say so…",
+   "Headless checks before eye claims: --persona-audit for the Persona model, --headless-eval (headless.rs) for parameter evaluation.",
+   "Rigs, scenes, and playroom content are NSFW-lane material: keep worked examples in-lane (Bloch law)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "d9766bc02fab0d2a7a5ca9a06ec0b1da3320d9bac74911c63f6aafba651252eb",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

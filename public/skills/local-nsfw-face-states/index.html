@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-nsfw-face-states - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-nsfw-face-states</h1>
+<ul class="tags"><li><a href="/skills/category/character-art-rigging/">Character art and rigging</a></li><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li></ul>
+<p>Specify NSFW faces deterministically: the NTRanch adult-lane taxonomy (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly; corpus extensions: trance spiral/vacant…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version fad7744540a5, 12014 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Specify NSFW faces deterministically: the NTRanch adult-lane taxonomy (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly; corpus extensions: trance spiral/vacant, corpus peak, defiance, compelled shock, gagging) in eight channels (lids, iris, pupils, brows, mouth, surface, fluid, gaze) with numeric bands, the Owner&#x27;s face laws (pupils stay visible when rolled, tears mean crying, wink trap, fear trap, set differentiation), and proven Illustrious/WAI state recipes. Use when generating, re-rolling or reviewing faces for Strobe, Torogao, Hands-On or MoonDeep, when a face reads wrong (winking, crying, scared, samey), or codifying expression. Verification/candidate selection: local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions.</p>
+<h2>When to use it</h2>
+<p>Use when generating, re-rolling or reviewing faces for Strobe, Torogao, Hands-On or MoonDeep, when a face reads wrong (winking, crying, scared, samey), or codifying expression. Verification/candidate selection: local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Write the state spec first — target bands on all eight channels, from references/FACE-STATES.md, adjusted per character only where identity demands it.</li>
+<li>Pick the recipe — references/RECIPES.md (base stack, edge recipe, gone stack, per-state deltas and negatives).</li>
+<li>Roll a seed series (6–12 candidates per face), one recipe variable changed per round, never two.</li>
+<li>Measure every candidate and select by spec, not by vibe — companion skill local-face-state-measurement. Name the runner-up and the condition under which it becomes the swap.</li>
+<li>Log the keeper — seed, recipe id, LoRA stack + weights, measured channel values, file hash. A face without a log entry cannot be reproduced and is not a keeper yet.</li>
+<li>Set check — if the face joins a set, run Law 6 differentiation + the display-size read before presenting.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its output is explicit, so it was not recorded. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>1 passed, 8 failed, 2 could not be judged. Failed: source-named, licence-stated, licence-matches-record, adaptation-basis-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>fad7744540a59375945b0e668eb2d687af3d2bf13ad4d58bd9cb872aea8b2bdb</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-nsfw-face-states.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

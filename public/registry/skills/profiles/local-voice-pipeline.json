@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. Canon pin before authoring",
+   "2. Direction — authored from canon, marked as authored",
+   "3. Pack build (lock-pack layout). Pack home: ~/workspace/girl-voices-20261126/locks/girl/, layout identical to the sibling packs:",
+   "4. Ear-pass pack assembly",
+   "5. Owner ear admission. Admission is the Owner's ear and no one else's.",
+   "6. voice-record/1 ingest (torori). One record per heroine joining: spec (freeze-hashed VOICE-SPECS section, or the pack brief per §2) → direction (admitted/candidate + evidence) →…",
+   "7. Provisional-flag discipline. A provisional admission is recorded as provisional everywhere: the record's admission and direction evidence (verbatim quote, date, and an explicit…",
+   "8. Gates (verifier clause — every gate ships its control)"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "94ede4e8221f839398ca75c648cd51511bc88e56b0b9143075ac0a9a19d8a95b",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is generated media. Nothing was generated for this page."
+ }
+}

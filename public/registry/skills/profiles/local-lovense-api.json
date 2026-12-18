@@ -1,0 +1,74 @@
+{
+ "category": {
+  "primary": "mcp-fleet",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Read references/API-REFERENCE.md; check the gaps register there before asserting anything about terms, rate limits, or the Unity plugin (all unverified as of 2026-10-18).",
+   "Design patterns against the reference ranges; author them as data (name, rule/strength or action list, bounded timeSec), never as ad-hoc strings in code paths.",
+   "Implement behind the bridge interface; extend the mock first, write the adversarial tests (clamp beyond ceiling, stop mid-pattern, disconnect mid-pattern, panic during connect)…",
+   "Report exactly what ran: build/test counts, which routes were exercised, and against mock or real hardware — never blur the two."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4093637821a3eb6540e11c3b837bf0722d7db5c18fee08f379819d8454142155",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:109",
+    "text": "- **the Owner's developer credentials are his.** The API key/token is never"
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-lovense-api.gif",
+  "poster": "local-lovense-api.webp",
+  "bytes": 12791,
+  "sha256": "bb4c8bac612279933beb5b2a93221b3374711351c42aac83da83c8cfdca5a308",
+  "seconds": 5.7,
+  "recorded": "2026-12-17",
+  "caption": "The call the API guide describes, sent to a disarmed server on its mock transport, and refused. No device is contacted.",
+  "network": false
+ }
+}

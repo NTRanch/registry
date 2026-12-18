@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-ache - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-ache</h1>
+<ul class="tags"><li><a href="/skills/category/mcp-fleet/">MCP servers</a></li><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li></ul>
+<p>Operate or develop ache, NTRanch&#x27;s unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind a gated 16-tool surface.</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version 974059b64088, 31333 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Operate or develop ache, NTRanch&#x27;s unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind a gated 16-tool surface. Use when calling ache&#x27;s tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), configuring the server (ACHE_MCP_CONFIG, 42 TOML options), building or testing it, or when its safety contract is in question: master-off by default, pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.</p>
+<h2>When to use it</h2>
+<p>Use when calling ache&#x27;s tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), configuring the server (ACHE_MCP_CONFIG, 42 TOML options), building or testing it, or when its safety contract is in question: master-off by default, pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Census first. Gather the device class&#x27;s primary records: its Buttplug protocol definition, its IoST record, and/or the manufacturer specification.</li>
+<li>Map class → capabilities. Translate each stated feature into the unified model: a gate-vocabulary feature (Vibrate 20, Rotate 20, Pump 3, Thrusting 20, Fingering 20, Suction 20…</li>
+<li>Unmapped stays unmapped. A capability outside the gate&#x27;s vocabulary — an electrical modality above all — is carried with no max, refused by the gate by name…</li>
+<li>Class E marking. If the device is electrical, mark it Class E at declaration (class_e = true on an XToys declaration; class_marks on the unified device record) and set…</li>
+<li>Verify by discovery. With the device declared/connected, call ache_devices / ache_device and check the unified record against the census: id, provider, capabilities and maxima…</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-ache.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (24 KB)</summary>
+<img src="/registry/skills/demos/local-ache.gif" alt="Terminal recording. The server on its mock transport: it starts disarmed, and an output call is refused until someone arms it. No device is contacted." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">The server on its mock transport: it starts disarmed, and an output call is refused until someone arms it. No device is contacted. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>3 passed, 6 failed, 2 could not be judged. Failed: source-named, adaptation-basis-stated, attribution-present, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>974059b640885f4d5da0873cc0bceac051845f914f1deadd88368a81edaacf9c</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 8 lines. SKILL.md:386: <code>Run: `cargo run` in `companion/` with those set. Tests:</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Found, 8 lines. SKILL.md:125: <code>9. **No credentials in config, ever.** Config names</code></td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-ache.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

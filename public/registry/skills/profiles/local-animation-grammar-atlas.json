@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "measurement-gates",
+  "secondary": [
+   "animation-grammar"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Range first — frames 1–12 with matched end values (f12 = f1 at rest; wrap step 0.000000).",
+   "Keys second, sparse — 1, 3, 6, 9, 12.",
+   "Curves last — Auto family for the action; one deliberately pulled Free handle into the settle key."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "3ec94fad03e82b040dae1d3e78f53f9e18fa8d7db28a66b62a820ae1b2a4eed6",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:54",
+    "text": "- Fetch `GET https://danbooru.donmai.us/posts/<id>.json` through the estate connector's credential"
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 4,
+   "fail": 3,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

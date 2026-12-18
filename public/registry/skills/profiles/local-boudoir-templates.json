@@ -1,0 +1,74 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. Enrolment mechanics",
+   "2. Gates (verifier clause)",
+   "3. Bloch labels",
+   "4. Families and version state of record. Versioning is the two-register rule: boudoir is in the development register (SemVer 0.MINOR.PATCH); a family landing is a MINOR bump…",
+   "5. Consuming templates — template_resolve.",
+   "6. Authoring — cookbooks, links, skills. The cookbook fold (0.4.0) made boudoir an authoring surface, not just a store.",
+   "7. Landing discipline",
+   "Install status (/opt) — INSTALLED, verified 2026-12-08."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "60a7b596f698532ba4ade9e48fcc66d19879fa3a7c9907b342c6ba6dd627b52a",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 2,
+    "at": "SKILL.md:100",
+    "text": "warnings, `cargo fmt --check` clean."
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 6,
+   "fail": 3,
+   "skip": 2,
+   "failed": [
+    "adaptation-basis-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-boudoir-templates.gif",
+  "poster": "local-boudoir-templates.webp",
+  "bytes": 11394,
+  "sha256": "23b2412cf0e7190d9b03ce2172ba286e3be42773e6ecf2a83eb21b14a0b47ba8",
+  "seconds": 5.9,
+  "recorded": "2026-12-17",
+  "caption": "The validator refusing a document whose format it does not know.",
+  "network": false
+ }
+}

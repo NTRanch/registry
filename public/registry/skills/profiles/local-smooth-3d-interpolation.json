@@ -1,0 +1,67 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Block phrases, not poses: a small set of sustained configurations per set; join them with short repositioning beats. No cuts inside a set.",
+   "Interpolate everything: keys on the phrase shapes; zero held frames. If a passage must settle, settle the framing (the 4637817 pattern), not the figure.",
+   "Set the phrase clock where the motion has one: family reference 9 frames at 30 fps. Where it doesn't, leave the motion aperiodic — forcing a cycle reads as a loop error.",
+   "Run secondary motion on an independent offset cycle, deliberately out of phase with the phrase beats.",
+   "Cover by drift/reframe: wide ↔ close on the same set; keep the set dressed and soft behind the figures.",
+   "Beats land large: a repositioning beat should register as a state change (family luma range 40–74), not a nudge.",
+   "Sound: sparse cue field in neemu form + short voiced phrases; verify any whole-track \"span\" as the detector artifact it is before scoring to it.",
+   "Freeze the scene spec and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ae57500ea0eb7b64b1bb1f295d78dec84b2b40077d5b2db74edb69d875560d4b",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source models, sets, or figures reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

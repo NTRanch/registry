@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Choose the single cyclic idea and its period (0.5–4.6 s); the piece is that cycle, stated 2–5 times. If the material wants a second idea, it wants a longer form (N-1 or B2-3).",
+   "Author at ~30 fps, full cadence: no holds, no repeated frames; emphasis comes from the cycle's phase, not from parking on a pose.",
+   "Sound it: a short sounded field (voice/music) is part of the founding signature; a silent cut exits toward the loop families.",
+   "End by statement: cut at a phase boundary that reads as completion; do not engineer seam closure — 0/7 founding items close, and faking closure changes the form.",
+   "Freeze and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "67ab2d85d4bbca31db8be2c4ca1e7c66364c335f8a2064e8943da4ed5d480e13",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

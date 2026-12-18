@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "animation-production",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Contact census — authored contact in band; unexplained interpenetration = 0; holds in contact ≥99% of span (A1–A6).",
+   "Determinism — solve / freeze / eval twins byte-identical (D-1397 discipline).",
+   "Stage coherence — face, body, voice, SFX on the same S0–S4 stage at every beat; a mismatch is a defect by law (§5, I-11).",
+   "Eye gates at judged size (C1–C6) — stills + phone-spec clip; a stills PASS never overrides a measurement FAIL.",
+   "Controls void the run — any planted-control (TS-4) failure voids every other A number in the run."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4624c58605cad843f3ca5788606d1494328515bf360b0afff5401e295874c359",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 5,
+   "fail": 5,
+   "skip": 1,
+   "failed": [
+    "adaptation-basis-stated",
+    "attribution-present",
+    "validation-note",
+    "bloch-label",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "Phone hub — six apps, hard cap (D7). Status (stage, baselines, her learnable frequency) · Session (the encounter) · Store (purchases are new verbs, never stat sticks) · Protocols…",
+   "Core systems",
+   "Workspace law (rust/). Dependency direction is one-way, written in rust/Cargo.toml: strobe-game and strobe-bridge depend on strobe-core; strobe-core depends on neither and on no…",
+   "Port parity proof — the discipline. The C# core is the executable specification: where Rust and C# disagree about a number, the C# as-built wins until a ruling changes it.",
+   "Content authoring"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4567e49b4a535dcae34dd0f1373c31d3d0b46f45e5050a50d36d16d995132aa7",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

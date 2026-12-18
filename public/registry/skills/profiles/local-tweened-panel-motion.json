@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Fix the composition and the foreground loop.",
+   "Design the graphic layer as a separate score.",
+   "Place the graphic beats against the motion, not on it.",
+   "For multi-panel work, share one clock and offset only the follow-through across panels (9099617's 40 f cycle); do not run independent periods per panel.",
+   "End deliberately: terminal cut, black tail after a near-return, or phrase near-return — declare the shape in the spec.",
+   "Audio keys to graphic events: state changes get the cues; an audio dropout may mirror a dim/blackout beat.",
+   "Freeze the spec; double-render for byte-identity."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "12df2918107662abf79f31a495edb1c4d727415009689fa6b26046c6ecc99dc0",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source frames, layouts, or audio reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Reproduce firsthand. Run the checker --full on the home yourself and read the finding from its output. Never cure from a census summary or another lane's report of the finding.",
+   "Close the attribution from sealed records.",
+   "Confirm the bytes are accounted before touching paper.",
+   "Back up inside scratch/. Copy the pre-edit game.toml to home/scratch/game.toml.bak-date-gametoml-cure and hash-verify it identical before editing.",
+   "Edit exactly two places.",
+   "Diff-verify. Diff the edited file against the backup: exactly the intended lines changed (the provenance append + the one removal-set line).",
+   "Re-verify. Re-run the checker --full: the home must read CLEAN, rc=0 (the standing notes — a host-tagged reference part not checked from here, scratch occupancy = your backup —…",
+   "Record + point. Seal the lane record with the finding, the attribution chain (seals cited), the diff, and the post-cure checker output."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "8cb4328607cba6da0c30637d4f024174a744abae0bde6674ab6f79a022a77c70",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:129",
+    "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

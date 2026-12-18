@@ -3,14 +3,19 @@
  "dir_name": "local-pattern-cards",
  "home": "custom-skills",
  "description": "Reusable single-post animation patterns from WS1 walk group W-8, admitted by the Owner as individual pattern cards for reference — NOT a family: the eight posts share no grammar, and each card codifies the one construction trick its post measurably demonstrates (locked-wide positional phrases, 24 fps filmic coverage, a practical lamp as metronome, stillness texture, the pure cycle, travelling camera, cycle-and-park alternation, 24 fps travelling short). Consult a card when a scene needs that specific device. Trigger keywords: pattern card, W-8, device, construction trick.",
- "version": "cfdd45a5c4e0",
- "content_sha256": "cfdd45a5c4e0e25c237a2ab12c347e1f0463b403888c066be736d663e274db67",
- "content_bytes": 13720,
+ "version": "d02d0070f523",
+ "content_sha256": "d02d0070f523fac69ab6b995ce1f233dc99475d4b71ecfc6025dd8981a777337",
+ "content_bytes": 4163,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "cfdd45a5c4e0",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

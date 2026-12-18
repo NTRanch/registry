@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-doujin-corpus - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-doujin-corpus</h1>
+<ul class="tags"><li><a href="/skills/category/corpus-research/">Corpus and research</a></li><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li></ul>
+<p>Build and govern the estate&#x27;s hypnosis/mind-control doujin corpus: census a source listing, screen every work fail-closed for adult coding, extract facial expressions, dialogue, and plot devices from…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 76b2076cbab1, 23931 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Build and govern the estate&#x27;s hypnosis/mind-control doujin corpus: census a source listing, screen every work fail-closed for adult coding, extract facial expressions, dialogue, and plot devices from cleared works into per-work corpus files, register genuinely new expressions as candidate face codes, and tier every work honestly for provenance (analysis corpus vs training-cleared). Reuses the legal NSFW scraper&#x27;s canonical blocklist screen and manifest discipline rather than forking them. Use when censusing or extracting from doujin listings (doujins.com or a successor source), screening a work for the corpus, writing or checking corpus files, or deciding what corpus material may feed LoRA / fine-tuning work. Trigger keywords: doujin corpus, hypnosis doujin, mind control tag, expression inventory, dialogue corpus, plot devices, corpus screen, new faces, danbooru, animated works, animation atlas.</p>
+<h2>When to use it</h2>
+<p>Use when censusing or extracting from doujin listings (doujins.com or a successor source), screening a work for the corpus, writing or checking corpus files, or deciding what corpus material may feed LoRA / fine-tuning work. Trigger keywords: doujin corpus, hypnosis doujin, mind control tag, expression inventory, dialogue corpus, plot devices, corpus screen, new faces, danbooru, animated works, animation atlas.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>neemu_register_work — §1/§5 intake: register the work (media hashed; idempotent by content hash). A Tier T claim requires rights evidence in the call.</li>
+<li>neemu_validate_ingest — validate-first pre-flight; mints the PreflightRecord every extraction tool requires as preflight_id.</li>
+<li>neemu_screen_work — §3: record the screen determination (evidence-based, fail-closed; a blocklist hit, any risk flag, or no positive adult evidence excludes, reason recorded).</li>
+<li>Extraction (§4, cleared works only; every call takes work_id + preflight_id): neemu_segment_scene (deterministic scenes; read-only), neemu_extract_faces (→ EXPRESSIONS.md…</li>
+<li>Voice lane: neemu_assess_voice_clonability (two-axis verdict — rights via a complete structured ConsentArtifact, plus technical sufficiency), neemu_derive_voice (a NEW estate…</li>
+<li>Reads and export: neemu_list_records (bounded, paginated; gate records stay listable on excluded works — the refusal trail — while extraction kinds on a non-cleared work refuse)…</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its output is explicit, so it was not recorded. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>3 passed, 6 failed, 2 could not be judged. Failed: source-named, adaptation-basis-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>76b2076cbab10058382967042f2dd0efb98a09a98e105570aa7d3c6d87084b57</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Found, 1 line. SKILL.md:69: <code>estate Danbooru connector&#x27;s credential mechanism, paced at one</code></td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-doujin-corpus.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

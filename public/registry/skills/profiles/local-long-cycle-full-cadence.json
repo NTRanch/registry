@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Set the cycle in seconds first (estate range: 0.13–1.40 s; pick the period the beat needs, then derive the frame lag from the delivery rate — never the reverse).",
+   "Author all motion as phase of the cycle: poses, accents, and secondary motion share the cycle clock, as in B2-5 — but at this period the cycle is perceptible as rhythm, so phrase…",
+   "Keep cadence full: no hold longer than the family's incident scale (founding still runs ≤ 13, median 0); if a passage wants stillness, shrink phase amplitude instead.",
+   "Score the scene as sounded: voice/onset density is part of the founding signature (median 191 onsets); a silent render exits the grammar toward the loop families.",
+   "Freeze and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "dcb1abb8dac003db5345f1504e07b1b81514583f328ec4864090f873515c7c11",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

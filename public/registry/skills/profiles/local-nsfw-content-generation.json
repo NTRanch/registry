@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Canon first. Keeper portrait + canon spec (proportions, palette, hair, signature features, signature kink per §6) are the identity of record.",
+   "Derive, don't re-roll. The first frame of a series is generated from canon; later frames brief against canon and the accepted earlier frames, with seed and parameters recorded per…",
+   "Unify. iris passes face/eyes on every frame of the series; measurable defects are repaired deterministically (pixel math, targeted edit-route passes) in preference to regenerating.",
+   "Drift is a defect. A frame that drifts from canon is rejected in the record with its reason; the series' keeper chain (path + hash per accepted frame) is the consistency proof."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "94accdb220d280d454130153c4c615609c7434a90d9c2de4d492b0599c02d5b3",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room estate skill.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 6,
+   "fail": 4,
+   "skip": 1,
+   "failed": [
+    "source-named",
+    "attribution-present",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

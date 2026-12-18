@@ -3,14 +3,19 @@
  "dir_name": "local-doujin-corpus",
  "home": "custom-skills",
  "description": "Build and govern the estate's hypnosis/mind-control doujin corpus: census a source listing, screen every work fail-closed for adult coding, extract facial expressions, dialogue, and plot devices from cleared works into per-work corpus files, register genuinely new expressions as candidate face codes, and tier every work honestly for provenance (analysis corpus vs training-cleared). Reuses the legal NSFW scraper's canonical blocklist screen and manifest discipline rather than forking them. Use when censusing or extracting from doujin listings (doujins.com or a successor source), screening a work for the corpus, writing or checking corpus files, or deciding what corpus material may feed LoRA / fine-tuning work. Trigger keywords: doujin corpus, hypnosis doujin, mind control tag, expression inventory, dialogue corpus, plot devices, corpus screen, new faces, danbooru, animated works, animation atlas.",
- "version": "a796e2222aee",
- "content_sha256": "a796e2222aee419b6a808b5aacc7d41b352f4e9d8bf8a889565119369fee3df3",
- "content_bytes": 23894,
+ "version": "76b2076cbab1",
+ "content_sha256": "76b2076cbab10058382967042f2dd0efb98a09a98e105570aa7d3c6d87084b57",
+ "content_bytes": 23931,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "a796e2222aee",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

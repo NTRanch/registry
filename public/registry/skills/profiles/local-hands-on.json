@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Pick the real system (fixed-step sim, reaction profile, safety router, format border) and name the real Rust module the learner will read after playing.",
+   "Design the exercise in CURRICULUM.md terms: the player performs the system's operation; success pays out as live feedback on the level's host, whose reactions run on the same…",
+   "Record the host first in CAST.md (identity, palette, kink/dynamic, sensitivity sketch, Evaluation block reading exactly pending — Owner play).",
+   "Author the reaction profile as data (SensitivityProfile: gain, threshold, reservoir_capacity, reservoir_rate, refractory_ticks) — a level never branches on who the host is.",
+   "Gate it: cargo build --release, ./target/release/hands-on --demo scripted smoke, plus the local-daddy-style gates. No verdict exists until the Owner plays it."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "a0463ee93f0c1b149bce4fe96278d5cc3ae2125851b6472519c0b64770565ea7",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:191",
+    "text": "5. **Gate it**: `cargo build --release`, `./target/release/hands-on --demo` scripted smoke, plus the…"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

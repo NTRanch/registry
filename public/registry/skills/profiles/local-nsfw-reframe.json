@@ -1,0 +1,59 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Start from the operator's own material — their words verbatim, the reference clip/still, the current artefact.",
+   "Teach 8–12 terms, ranked by consequence. For each term: the word, one plain sentence of meaning, the part of the operator's direction it names, and what it lets them ask for that…",
+   "Rewrite the direction with the new words.",
+   "Read-back check. The operator confirms the rewrite still says what they meant. A rewrite that drifts from intent is a failed reframe, however expert it sounds."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "5f07ef8ec4b0edfbbea12d071e4d33bdea0dd72072545825f8ddb17f1cd8c066",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 8,
+   "fail": 2,
+   "skip": 1,
+   "failed": [
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

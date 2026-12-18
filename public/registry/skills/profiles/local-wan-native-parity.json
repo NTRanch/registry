@@ -1,0 +1,67 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [
+   "media-generation"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "One hypothesis per lane. Name it (Hn), state the mechanism it claims, and fix the verdict shapes in advance, before any run: what result confirms, what result eliminates, what the…",
+   "Read both sides from their own source first.",
+   "Extract both sides' data two independent ways.",
+   "Controls in the same session, always:",
+   "One-variable proof for any rebuild. A test build lives in a lane-local variant tree; the route of record is never disturbed.",
+   "Environmental faults are recorded as environmental, never waived — OOM by a foreign tenant, a host reboot mid-chain, a self-matching waiter (the primo waiter-loop trap family…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "92fbdce66adc97608fd4b98021a72e32c3b1090dd5ef55fa9dac4fb29a155456",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Needs a GPU model run, and none was made for this page."
+ }
+}

@@ -3,14 +3,19 @@
  "dir_name": "local-long-cycle-full-cadence",
  "home": "custom-skills",
  "description": "Author original animation in the long-cycle full-cadence grammar admitted at the stage-3 walk (2026-11-23) as family N-1, sibling of B2-5: continuous every-frame motion built on a cycle of 0.133–1.404 SECONDS (never the 3-frame micro-cycle), sounded, spans 5–140 s, still runs ≤ 5 under the tightened v3 gate (founding max 13), exact repeats ≤ 0.03. The cycle is defined in seconds, not frames — it survives frame-rate changes. Use when a scene's motion must cycle at a human-perceptible period without holds. Trigger keywords: long-cycle, full cadence, cycle in seconds, N-1, B2-5 sibling.",
- "version": "b0b589329f4f",
- "content_sha256": "b0b589329f4fe5b7060136174a52288f6dc9c70a0c81e805d5318cba48a11485",
- "content_bytes": 33638,
+ "version": "dcb1abb8dac0",
+ "content_sha256": "dcb1abb8dac003db5345f1504e07b1b81514583f328ec4864090f873515c7c11",
+ "content_bytes": 7617,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "b0b589329f4f",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

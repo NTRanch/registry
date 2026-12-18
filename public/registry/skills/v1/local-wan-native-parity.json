@@ -5,7 +5,7 @@
  "description": "Iterate Wan native parity in torogao: hypothesis-lane discipline against the ComfyUI/Diffusers oracle — one hypothesis per lane, both sides' data extracted two independent ways, planted-perturbation controls, and verdict discipline where a confirmed delta is not a confirmed cause. Use when running or commissioning a Wan parity hypothesis lane, when comparing the native route against the oracle, or when reading the parity state of record. Trigger keywords: Wan native parity, parity hypothesis lane, LANE-I, sigma sequence divergence, H8 eliminated as cause, H9 first-step prediction resumption point, oracle comparison, frame-80 retention.",
  "version": "92fbdce66adc",
  "content_sha256": "92fbdce66adc97608fd4b98021a72e32c3b1090dd5ef55fa9dac4fb29a155456",
- "content_bytes": 11887,
+ "content_bytes": 11063,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-demucs-oracle - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-demucs-oracle</h1>
+<ul class="tags"><li><a href="/skills/category/media-generation/">Media and audio</a></li></ul>
+<p>Run Demucs (adefossez/demucs, MIT) as an oracle in its isolated primo seat for music source separation: four-stem separation (drums / bass / other / vocals) of estate and extracted game audio under a…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version d35de6976aed, 8080 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Run Demucs (adefossez/demucs, MIT) as an oracle in its isolated primo seat for music source separation: four-stem separation (drums / bass / other / vocals) of estate and extracted game audio under a fixed deterministic harness, with the pretrained weights gated by model_gate before any load. Use for vocal isolation ahead of viseme / lip-sync source prep, BGM/vocal splits for trailer stem work, accompaniment extraction, and per-stem census of extracted corpus audio. Trigger keywords: demucs, source separation, stem separation, vocal isolation, two-stems, htdemucs, separate this track, stem census.</p>
+<h2>When to use it</h2>
+<p>Use for vocal isolation ahead of viseme / lip-sync source prep, BGM/vocal splits for trailer stem work, accompaniment extraction, and per-stem census of extracted corpus audio. Trigger keywords: demucs, source separation, stem separation, vocal isolation, two-stems, htdemucs, separate this track, stem census.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ul>
+<li>The seat</li>
+<li>Weights gate — before ANY load, every time weights change.</li>
+<li>The deterministic harness. scripts/demucs_harness.py --weights gated safetensors --input wav/ogg 44.1 kHz --outdir dir --device cpu|cuda:0</li>
+<li>What the numbers said (proof of record). Synthetic control (four synthesised stems mixed by exact summation — ground truth known bit-for-bit; 44.1 kHz stereo, 24 s), gain-fit SDR…</li>
+<li>Product shapes</li>
+<li>Standing law for this seat</li>
+<li>Skill-trust. Record the outcome at lane close via ~/workspace/bin/skill-trust.py record (self-reported unless independently gated).</li>
+</ul>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Needs a GPU model run, and none was made for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 5 failed, 4 could not be judged. Failed: source-named, licence-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>d35de6976aed0988f8d43555eaf8a41ab442329f7ab48d4977db5092a344f49e</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 1 line. SKILL.md:182: <code>`~/workspace/bin/skill-trust.py record` (self-reported unless</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-demucs-oracle.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

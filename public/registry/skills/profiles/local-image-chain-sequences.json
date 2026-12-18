@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Author the image bank first. Discrete images in a fixed order; each must be a deliberate pose/state, because the cut is the beat. Count the bank (family range 8–148 images).",
+   "Write the exposure table. One exposure per image, in the scene spec (D-1397): working images in the tens-to-hundreds of ms; structural images (opening, principal beat, closing) at…",
+   "Declare closure. Exact return to the opening image, near return, or open chain. If it closes, the last image's exposure is part of the loop's rhythm.",
+   "Optionally mark a sub-chain cycle in image indices (family reference: 11 images) for a recurring passage; verify by autocorrelation over image indices, not seconds.",
+   "Register the frames. Keep the frame locked or reframe by ≤ ~2 px between images; check registration visually across the principal beat.",
+   "Field and line. One field colour framing the subject where the composition wants it; hard-edged shading; line register 1–4 px median dark runs.",
+   "Freeze the spec (images + table) and double-render."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "467adb601eeb6ec345ddeba56b071e9a7aa60af154a91b1ece4f1aa87d6e16da",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source images reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

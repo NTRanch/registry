@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-gametoml-cure - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-gametoml-cure</h1>
+<ul class="tags"><li><a href="/skills/category/game-titles/">Game titles</a></li></ul>
+<p>Cure a re-home game.toml whose checker reports a stale removal path ([REMOVAL-PATH-GONE]) after the path it names was removed by an attributed act: reproduce the finding firsthand, close the…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 8cb4328607cb, 6189 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Cure a re-home game.toml whose checker reports a stale removal path ([REMOVAL-PATH-GONE]) after the path it names was removed by an attributed act: reproduce the finding firsthand, close the attribution from sealed records, confirm the vanished path&#x27;s bytes are capture-accounted before touching the declaration, back the file up inside the home&#x27;s scratch/ (never a top-level backup — the checker&#x27;s coverage rule fails those), append the disposition to the provenance of the part that declared the vacated path, drop the path from [removal].paths, diff-verify exactly the intended lines changed, and re-run the checker to CLEAN. Use when check_game_home.py --full reports [REMOVAL-PATH-GONE] or a removal lane stops on a missing removal-path. Never use it to paper over an unattributed disappearance — that is a vanish-trend incident, not a cure candidate. Trigger keywords: game.toml cure, REMOVAL-PATH-GONE, stale removal path, re-home checker, check_game_home, removal set reconciliation.</p>
+<h2>When to use it</h2>
+<p>Use when check_game_home.py --full reports [REMOVAL-PATH-GONE] or a removal lane stops on a missing removal-path. Never use it to paper over an unattributed disappearance — that is a vanish-trend incident, not a cure candidate. Trigger keywords: game.toml cure, REMOVAL-PATH-GONE, stale removal path, re-home checker, check_game_home, removal set reconciliation.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Reproduce firsthand. Run the checker --full on the home yourself and read the finding from its output. Never cure from a census summary or another lane&#x27;s report of the finding.</li>
+<li>Close the attribution from sealed records.</li>
+<li>Confirm the bytes are accounted before touching paper.</li>
+<li>Back up inside scratch/. Copy the pre-edit game.toml to home/scratch/game.toml.bak-date-gametoml-cure and hash-verify it identical before editing.</li>
+<li>Edit exactly two places.</li>
+<li>Diff-verify. Diff the edited file against the backup: exactly the intended lines changed (the provenance append + the one removal-set line).</li>
+<li>Re-verify. Re-run the checker --full: the home must read CLEAN, rc=0 (the standing notes — a host-tagged reference part not checked from here, scratch occupancy = your backup —…</li>
+<li>Record + point. Seal the lane record with the finding, the attribution chain (seals cited), the diff, and the post-cure checker output.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Works inside one game&#x27;s private project, which isn&#x27;t shown here. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, adaptation-basis-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>8cb4328607cba6da0c30637d4f024174a744abae0bde6674ab6f79a022a77c70</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 1 line. SKILL.md:129: <code>`~/workspace/bin/skill-trust.py record` (self-reported unless</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-gametoml-cure.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

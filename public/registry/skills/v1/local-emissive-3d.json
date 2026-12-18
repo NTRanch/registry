@@ -3,14 +3,19 @@
  "dir_name": "local-emissive-3d",
  "home": "custom-skills",
  "description": "Author original 3D animation in the emissive 3D grammar measured by WS1 family B1-2: continuous ~30 fps rendering inside a dark environment that isolates emissive motion, silhouettes established by fitted surface shading and occlusion (dark-run median 7 px), and glow carried as a separate light/material component rather than painted colour. Timing and audio pacing are per-piece (cycle-locked transients or sparse accents). Use when authoring or reviewing a dark-scene 3D piece whose moving light is the subject. Trigger keywords: emissive 3D, glow, dark environment render, emissive motion, B1-2.",
- "version": "9ccf153ae906",
- "content_sha256": "9ccf153ae906ca7b061cb31384e0a8b7fd49ec3d961974e37c2b3b88a3e141a6",
- "content_bytes": 12210,
+ "version": "28864b261134",
+ "content_sha256": "28864b26113410e0bce1c40449f68e697221f61183af102dd4943702ad90a82c",
+ "content_bytes": 9574,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "9ccf153ae906",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

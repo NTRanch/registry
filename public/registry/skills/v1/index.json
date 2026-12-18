@@ -1,508 +1,923 @@
 {
  "format": "ntranch-skill-index/1",
  "snapshot": {
-  "generated_at": "2026-12-17T03:20:02Z",
+  "generated_at": "2026-12-18T01:22:05Z",
   "census_tool": "firsthand frontmatter census by the nsfw-skills-registry lane (hatch custom-skills tree of record)",
   "seed": "membership of record from NTRanch/registry main 7b6877d (60 members), refreshed firsthand 2026-12-16; frontmatter-labelled joins added; prior-act content-classified members retained by name",
-  "amended": "2026-12-16 — nsfw-skills-registry lane refresh: 4 frontmatter-labelled joins (local-audio-mechanisms, local-demucs-oracle, local-gametoml-cure, local-matte-harness); changed members refreshed with prior versions carried into history[]"
+  "amended": "2026-12-18 — refresh under Pax rulings 2, 3 and 4 of 2026-12-17: 39 changed members, 5 joins, content_bytes now SKILL.md alone in every entry"
  },
  "skills": [
   {
    "name": "local-3d-scene-authoring",
    "dir_name": "local-3d-scene-authoring",
    "content_label": "nsfw",
-   "description": "Author 3D scenes/games clean-room in the Hypno Worker / Papakatsu manner: study a reference build's scene architecture at mechanism level (UnityPy census of serialized scenes — composition, lighting rigs, cameras, character staging, UI overlay — mechanisms only, nothing ships from the reference), then compose a scene as a scene-3d/1 document (hierarchical nodes: piece / character / light / camera / anchor; named lighting group; one active camera), light it with a baked-style base plus a grouped practical point/spot rig, stage characters as data-composed models spawned at anchors (never hand-placed), overlay the 2D UI grammar over the 3D frame, and gate on a twin-run hash-equal rendered proof frame. Engine surface: torogao-render3d (scene3d.rs, scene3d-still bin). Maker surface: ardor group 22 scene_build_* tools + MCP Tasks jobs, scaffolds (staging-lounge, tutorial-overlay), boudoir pattern templates for the five recurring scene shapes. Use when building, reviewing, or extending a 3D scene, a 3D title's presentation, or the estate's 3D scene capability. Trigger keywords: 3d scene, scene-3d/1, scene_build, scene3d-still, staging lounge, tutorial overlay, practical lights, portrait capture rig, additive environment, clean-room scene, Hypno Worker manner.",
-   "entry": "/registry/skills/v1/local-3d-scene-authoring.json"
+   "description": "Author 3D scenes/games, Hypno Worker / Papakatsu manner: study reference architecture (UnityPy serialized-scene census: composition/lighting rigs/cameras/character staging/UI overlay; mechanisms only, nothing ships), then compose scene-3d/1 (nodes piece/character/light/camera/anchor; named lighting group; one active camera), light: baked-style base + practical point/spot rig, stage data-composed characters at anchors (never hand-placed), overlay 2D UI grammar, gate on twin-run hash-equal proof frame. Engine: torogao-render3d (scene3d.rs, scene3d-still). Maker: ardor group 22 scene_build_* + MCP Tasks jobs; scaffolds staging-lounge/tutorial-overlay; boudoir templates, 5 recurring scene shapes. Use: build/review/extend 3D scenes, 3D title presentation, estate 3D scene capability. Trigger keywords: 3d scene, scene-3d/1, scene_build, scene3d-still, staging lounge, tutorial overlay, practical lights, portrait capture rig, additive environment, clean-room scene, Hypno Worker manner.",
+   "entry": "/registry/skills/v1/local-3d-scene-authoring.json",
+   "page": "/skills/local-3d-scene-authoring/",
+   "profile": "/registry/skills/profiles/local-3d-scene-authoring.json",
+   "category": "mesh-3d-pipeline",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-ache",
    "dir_name": "local-ache",
    "content_label": "nsfw",
-   "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind one gated tool surface of 16 tools. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), when configuring the server (ACHE_MCP_CONFIG, the 42 TOML options), when building or testing it, or whenever its safety contract is in question: master-off by default, the pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and the heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.",
-   "entry": "/registry/skills/v1/local-ache.json"
+   "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind a gated 16-tool surface. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), configuring the server (ACHE_MCP_CONFIG, 42 TOML options), building or testing it, or when its safety contract is in question: master-off by default, pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.",
+   "entry": "/registry/skills/v1/local-ache.json",
+   "page": "/skills/local-ache/",
+   "profile": "/registry/skills/profiles/local-ache.json",
+   "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-animation-grammar-atlas",
    "dir_name": "local-animation-grammar-atlas",
    "content_label": "nsfw",
-   "description": "Extract an animation-grammar atlas from screened reference clips and score an original recreation against it: the Danbooru metadata route (full JSON, surrogate-only, paced), byte- exact download verification against post metadata, the measure.py motion pipeline (frame-diff series, autocorrelation dominant cycle, FFT phase-correlation camera class, with its stated limits as law), three-beat face-state reads in the F-code language, the per-clip atlas artifact and exact counts, and the beat_eval.py E1-E8 CV battery a recreation is gated against, with its self-test and calibration discipline. Lane: NTRanch RE; all reference material is Tier A ANALYSIS ONLY. Use when building or extending a reference atlas, measuring a clip's motion/camera/ expression grammar, or scoring a recreation beat. Trigger keywords: grammar extraction, motion grammar, atlas, beat eval, autocorrelation cycle, phase correlation camera, recreation reference. Also carries the long-form limited-animation grammar harvested from the hentai video corpus (§14: episode-scale holds, reaction-cut cycle, internal cutaway insert, state-change face arc).",
-   "entry": "/registry/skills/v1/local-animation-grammar-atlas.json"
+   "description": "Extract an animation-grammar atlas from screened clips and score a recreation against it: Danbooru metadata route (full JSON, surrogate-only, paced), byte-exact download verification against post metadata, measure.py motion pipeline (frame-diff series, autocorrelation cycle, FFT phase-correlation camera class, stated limits as law), three-beat face-state reads in F-codes, per-clip atlas artifact, exact counts, and beat_eval.py E1-E8 CV battery gating a recreation, with self-test/calibration discipline. Lane: NTRanch RE; reference material Tier A ANALYSIS ONLY. Use when building/extending a reference atlas, measuring a clip's motion/camera/expression grammar, or scoring a recreation beat. Trigger keywords: grammar extraction, motion grammar, atlas, beat eval, autocorrelation cycle, phase correlation camera, recreation reference. Also: long-form limited-animation grammar from hentai corpus (§14: episode-scale holds, reaction-cut cycle, internal cutaway insert, state-change face arc).",
+   "entry": "/registry/skills/v1/local-animation-grammar-atlas.json",
+   "page": "/skills/local-animation-grammar-atlas/",
+   "profile": "/registry/skills/profiles/local-animation-grammar-atlas.json",
+   "category": "measurement-gates",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-ardor",
    "dir_name": "local-ardor",
    "content_label": "nsfw",
-   "description": "Operate or develop ardor, NTRanch's game/app maker MCP server (138 tools as of the 0.3.0 landing — mechanically re-derived from src/contracts.rs, the census of record, and verified against the /opt install's tools/list on 2026-12-08): start a new ardor project, Genesis defaults and name clearance, project creation with the age-gate invariant, cast and canon, canon census, scenes, dialogue and safety surfaces, register a portrait lock, keeper-chain registry ops, the media-instrument groups 11-16 (colour, sheet, clip verify, rig, verdict pack, paint, vector), release handoff to 47 channels, and channel credential references. Use for any ardor tool call, any new NTRanch title's scaffolding, or any refusal from its write gate (secret_value_refused, auth_kind_mismatch, canon_unverified, census_stale). Trigger keywords: ardor, create_project, record_default_ruling, record_clearance_sheet, run_canon_census, register_portrait, lock_portrait, register_chain, prepare_handoff, publish_preflight, colour_sample, sheet_build, verdict_pack_build.",
-   "entry": "/registry/skills/v1/local-ardor.json"
+   "description": "Operate/develop ardor, NTRanch's game/app maker MCP server (138 tools, 0.3.0, re-derived from src/contracts.rs, the census of record, verified against the /opt install's tools/list on 2026-12-08): new projects, Genesis defaults and name clearance, project creation with the age-gate invariant, cast and canon, canon census, scenes, dialogue and safety surfaces, portrait-lock registration, keeper-chain registry ops, media-instrument groups 11-16 (colour, sheet, clip verify, rig, verdict pack, paint, vector), release handoff to 47 channels, and channel credential references. Use for any ardor tool call, any new NTRanch title's scaffolding, or any refusal from its write gate (secret_value_refused, auth_kind_mismatch, canon_unverified, census_stale). Trigger keywords: ardor, create_project, record_default_ruling, record_clearance_sheet, run_canon_census, register_portrait, lock_portrait, register_chain, prepare_handoff, publish_preflight, colour_sample, sheet_build, verdict_pack_build.",
+   "entry": "/registry/skills/v1/local-ardor.json",
+   "page": "/skills/local-ardor/",
+   "profile": "/registry/skills/profiles/local-ardor.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-audio-mechanisms",
    "dir_name": "local-audio-mechanisms",
    "content_label": "nsfw",
    "description": "Design guidance for the estate's two studied audio mechanisms: RVQ audio tokenization (EnCodec mechanism — prefix-nested codebook grids as an estate-internal analysis/census representation, spec shape audio-token/1) and localized audio watermarking (AudioSeal mechanism — a tiled 16-bit in-band provenance payload with per-sample detection, spec shape audio-mark/1). Use when designing torori storage/transmission for audio, planning a corpus audio census representation, deciding whether a token grid or a watermark belongs in a flow, or scoping a clean-room build of either mechanism. Companion to local-torori-catalogue (torori operations) and local-voice-pipeline (Aria voice admission); this skill is the mechanism/design layer, not an operating skill. Trigger keywords: EnCodec, RVQ, audio tokenizer, codebook grid, audio-token/1, AudioSeal, watermark, provenance marking, audio-mark/1, stem census representation.",
-   "entry": "/registry/skills/v1/local-audio-mechanisms.json"
+   "entry": "/registry/skills/v1/local-audio-mechanisms.json",
+   "page": "/skills/local-audio-mechanisms/",
+   "profile": "/registry/skills/profiles/local-audio-mechanisms.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-boudoir-templates",
    "dir_name": "local-boudoir-templates",
    "content_label": "nsfw",
-   "description": "Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the estate's NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and validate_all gates, planted refusal controls, and Bloch labels from boudoir's closed label set. Use when a templatable thing from an NSFW workflow needs a home, when adding a family or kind to boudoir, when enrolling a structure or instance document, or when checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.",
-   "entry": "/registry/skills/v1/local-boudoir-templates.json"
+   "description": "Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and validate_all gates, planted refusal controls, and Bloch labels from the closed label set. Use when a thing from an NSFW workflow needs a home, adding a family or kind to boudoir, enrolling a structure or instance document, or checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.",
+   "entry": "/registry/skills/v1/local-boudoir-templates.json",
+   "page": "/skills/local-boudoir-templates/",
+   "profile": "/registry/skills/profiles/local-boudoir-templates.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-cinematic-locked-3d",
    "dir_name": "local-cinematic-locked-3d",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the cinematic locked-camera 3D grammar measured by WS1 walk family W-2 — the walk batch's most internally consistent family: all members 1920×1080 at 60 fps, one set, one locked low frontal framing (camera 0.0–0.6% nonzero), one-shot spans of 64–99 s, and beats carried by tempo changes inside sustained phrases (accent-beat luma only 1.6–11.7) over a phrase cadence of 0.150–0.550 s. Use for long locked-off 3D performance scenes. Trigger keywords: locked camera, tempo beats, phrase cadence, 1080p60, W-2, Laplace3D bar.",
-   "entry": "/registry/skills/v1/local-cinematic-locked-3d.json"
+   "entry": "/registry/skills/v1/local-cinematic-locked-3d.json",
+   "page": "/skills/local-cinematic-locked-3d/",
+   "profile": "/registry/skills/profiles/local-cinematic-locked-3d.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-cups-measurement",
    "dir_name": "local-cups-measurement",
    "content_label": "nsfw",
    "description": "Bind a MEASURED cup grade under governed measurement-supersession (correspondence v1.8.0): evidence girls take a cure-A authored-rings fill commanded by the standing grade's conversion row; NO-EVIDENCE girls have the slider SOLVED from their own admitted build by plane-calibrated circumference inversion — never driven from a standing grade, which would be circular. Then bind springs at-cup and land through the governed supersession verb with twin-bake, planted-displacement, and planted wrong-grade controls. Use when measuring a cup grade, running a cure-A fill, superseding an ESTIMATED grade, or binding at-cup springs. Trigger keywords: cups measurement, cure-A fill, authored rings, MEASURED grade, measurement supersession, circumference inversion, at-cup springs, rings 24/18.",
-   "entry": "/registry/skills/v1/local-cups-measurement.json"
+   "entry": "/registry/skills/v1/local-cups-measurement.json",
+   "page": "/skills/local-cups-measurement/",
+   "profile": "/registry/skills/profiles/local-cups-measurement.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-daddy-style",
    "dir_name": "local-daddy-style",
    "content_label": "nsfw",
    "description": "Apply Daddy Style, the Hands-On lane's engineering discipline (SPEC 7.4): explicit contracts, assertions stay in, bounded work with named bounds, typed errors, determinism, no hidden behaviour, safety > performance > developer experience. Use when writing, regenerating, refactoring, or reviewing code in NTRanch/Hands-On (Rust crates, Lua launchers, trial tooling), or when a Hands-On gate requires cargo test / clippy -D warnings / fmt plus a named seed and twin-run hash. Trigger keywords: Daddy Style, Hands-On engineering discipline, SPEC 7.4, milking-core determinism gates.",
-   "entry": "/registry/skills/v1/local-daddy-style.json"
+   "entry": "/registry/skills/v1/local-daddy-style.json",
+   "page": "/skills/local-daddy-style/",
+   "profile": "/registry/skills/profiles/local-daddy-style.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-demucs-oracle",
    "dir_name": "local-demucs-oracle",
    "content_label": "nsfw",
    "description": "Run Demucs (adefossez/demucs, MIT) as an oracle in its isolated primo seat for music source separation: four-stem separation (drums / bass / other / vocals) of estate and extracted game audio under a fixed deterministic harness, with the pretrained weights gated by model_gate before any load. Use for vocal isolation ahead of viseme / lip-sync source prep, BGM/vocal splits for trailer stem work, accompaniment extraction, and per-stem census of extracted corpus audio. Trigger keywords: demucs, source separation, stem separation, vocal isolation, two-stems, htdemucs, separate this track, stem census.",
-   "entry": "/registry/skills/v1/local-demucs-oracle.json"
+   "entry": "/registry/skills/v1/local-demucs-oracle.json",
+   "page": "/skills/local-demucs-oracle/",
+   "profile": "/registry/skills/profiles/local-demucs-oracle.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-dialogue-ensemble-scenes",
    "dir_name": "local-dialogue-ensemble-scenes",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the dialogue-ensemble grammar measured by WS1 walk family W-6: 3D ensemble scenes where a shared framing is held and speech beats are carried by head turns, expression swaps, and reaction timing across the lineup — body motion stays small, in-scene text cards appear as physical props, and both measured scenes close near-seamlessly (seam MAE 0.193 and 1.575). Use for dialogue-led ensemble scenes that must loop. Trigger keywords: dialogue ensemble, reaction timing, expression swap, text cards, ensemble loop, W-6.",
-   "entry": "/registry/skills/v1/local-dialogue-ensemble-scenes.json"
+   "entry": "/registry/skills/v1/local-dialogue-ensemble-scenes.json",
+   "page": "/skills/local-dialogue-ensemble-scenes/",
+   "profile": "/registry/skills/profiles/local-dialogue-ensemble-scenes.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-doujin-corpus",
    "dir_name": "local-doujin-corpus",
    "content_label": "nsfw-pure",
    "description": "Build and govern the estate's hypnosis/mind-control doujin corpus: census a source listing, screen every work fail-closed for adult coding, extract facial expressions, dialogue, and plot devices from cleared works into per-work corpus files, register genuinely new expressions as candidate face codes, and tier every work honestly for provenance (analysis corpus vs training-cleared). Reuses the legal NSFW scraper's canonical blocklist screen and manifest discipline rather than forking them. Use when censusing or extracting from doujin listings (doujins.com or a successor source), screening a work for the corpus, writing or checking corpus files, or deciding what corpus material may feed LoRA / fine-tuning work. Trigger keywords: doujin corpus, hypnosis doujin, mind control tag, expression inventory, dialogue corpus, plot devices, corpus screen, new faces, danbooru, animated works, animation atlas.",
-   "entry": "/registry/skills/v1/local-doujin-corpus.json"
+   "entry": "/registry/skills/v1/local-doujin-corpus.json",
+   "page": "/skills/local-doujin-corpus/",
+   "profile": "/registry/skills/profiles/local-doujin-corpus.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-drawn-pose-cadence",
    "dir_name": "local-drawn-pose-cadence",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the drawn pose cadence grammar measured by WS1 family B1-1: rhythm from discrete drawing substitution on a fixed base grid (never interpolation), a small bank of extended poses interrupted by long anchor exposures, dark contour runs (median 2–6 px) separating field and figure, and accent elements (iris state, hair, particles, graphic accents, late colour-state changes) running on independent timing tracks. Use when authoring or reviewing a short drawn loop or one-shot that should step between poses rather than tween. Trigger keywords: drawn pose cadence, drawing substitution, pose stepping, discrete cadence, accent track, B1-1.",
-   "entry": "/registry/skills/v1/local-drawn-pose-cadence.json"
+   "entry": "/registry/skills/v1/local-drawn-pose-cadence.json",
+   "page": "/skills/local-drawn-pose-cadence/",
+   "profile": "/registry/skills/profiles/local-drawn-pose-cadence.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-emissive-3d",
    "dir_name": "local-emissive-3d",
    "content_label": "nsfw-pure",
    "description": "Author original 3D animation in the emissive 3D grammar measured by WS1 family B1-2: continuous ~30 fps rendering inside a dark environment that isolates emissive motion, silhouettes established by fitted surface shading and occlusion (dark-run median 7 px), and glow carried as a separate light/material component rather than painted colour. Timing and audio pacing are per-piece (cycle-locked transients or sparse accents). Use when authoring or reviewing a dark-scene 3D piece whose moving light is the subject. Trigger keywords: emissive 3D, glow, dark environment render, emissive motion, B1-2.",
-   "entry": "/registry/skills/v1/local-emissive-3d.json"
+   "entry": "/registry/skills/v1/local-emissive-3d.json",
+   "page": "/skills/local-emissive-3d/",
+   "profile": "/registry/skills/profiles/local-emissive-3d.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-finish-tranches",
    "dir_name": "local-finish-tranches",
    "content_label": "nsfw",
    "description": "Run a per-girl finish tranche on the Prima pilot template: author an append-only lightmap UV (TEXCOORD_2 — the pin's TEXCOORD_1 is a live toon data channel and is never overwritten), bake AO in Cycles behind a planted control and cross-check it against the estate estimator, audit the hair per girl against her own keeper (the D-H1 pattern), prove toon integration by pixel-diff, and preserve the rig by accessor byte-identity — with frame-class captioning (rule 9) throughout. Use when finishing a character artefact, running a finish tranche for a cast member, authoring a lightmap UV set, or baking AO for a pin GLB. Trigger keywords: finish tranche, TEXCOORD_2, lightmap UV, AO bake, occlusionTexture, D-H1 hair audit, toon integration, finished-class.",
-   "entry": "/registry/skills/v1/local-finish-tranches.json"
+   "entry": "/registry/skills/v1/local-finish-tranches.json",
+   "page": "/skills/local-finish-tranches/",
+   "profile": "/registry/skills/profiles/local-finish-tranches.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-fleet-parametric-builds",
    "dir_name": "local-fleet-parametric-builds",
    "content_label": "nsfw",
    "description": "Build a fleet character's rig parametrically: foundry spec of record → the D-654 parametric builder (build_character.py) → panel completion (36 → 57 Fac_ targets by panel algebra) → springs payload derived by key and probed in the estate harness → A10.2 census + A10.1 bend battery gates → pin artefacts (blend + GLB). Keeper portraits govern specs; pins are evidence. Use when building a rig for a cast member who has a spec but no 3D artefact, running a fleet rig batch, completing a face panel, or deriving a springs payload. Trigger keywords: parametric build, fleet rig, build_character.py, D-654 builder, panel completion, foundry spec build, pin admission, springs derive and probe.",
-   "entry": "/registry/skills/v1/local-fleet-parametric-builds.json"
+   "entry": "/registry/skills/v1/local-fleet-parametric-builds.json",
+   "page": "/skills/local-fleet-parametric-builds/",
+   "profile": "/registry/skills/profiles/local-fleet-parametric-builds.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-frame-exact-long-loop",
    "dir_name": "local-frame-exact-long-loop",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the frame-exact long-loop construction measured by WS1 walk family W-5: a multi-beat 3D scene of 56.7 s whose terminal state returns to its opening state at seam MAE 0.003 — frame-exact at measurement precision — with six full-size accent beats inside the loop. Codified from a single closing exemplar; its same-hand sibling does not close and is the control. Use when a long scene must loop invisibly. Trigger keywords: frame-exact loop, long loop, seam MAE, loop construction, W-5.",
-   "entry": "/registry/skills/v1/local-frame-exact-long-loop.json"
+   "entry": "/registry/skills/v1/local-frame-exact-long-loop.json",
+   "page": "/skills/local-frame-exact-long-loop/",
+   "profile": "/registry/skills/profiles/local-frame-exact-long-loop.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-full-cadence-scenes",
    "dir_name": "local-full-cadence-scenes",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the full-cadence grammar measured by WS1 family B2-5: motion on essentially every frame — 0–4 measured hold runs per piece, near-zero exact repeats — usually over a 3-frame local cycle, at spans from 8.0 s one-shots to a 51.3 s exactly-closing loop. Sound ranges from dense onset fields to a digitally silent track. Use when a scene must never park. Trigger keywords: full cadence, no holds, continuous motion, 3-frame cycle, one-shot, B2-5.",
-   "entry": "/registry/skills/v1/local-full-cadence-scenes.json"
+   "entry": "/registry/skills/v1/local-full-cadence-scenes.json",
+   "page": "/skills/local-full-cadence-scenes/",
+   "profile": "/registry/skills/profiles/local-full-cadence-scenes.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-game-localization",
    "dir_name": "local-game-localization",
    "content_label": "nsfw",
    "description": "Localize a shipped game (Japanese → English is the proven case) end to end: carrier census of where the text lives, volume and font verdicts, route choice between runtime (A), static (B) and hybrid (C), glossary lock before drafting, draft translation via local engines with a human review gate, XUnity pack assembly, texture override instead of asset reinjection, and census-driven QA. Drives ardor's group-21 loc_* tools and MCP Tasks jobs. Use when a fathom extraction-close cue lands as a loc_intake_cue work item, when a title is named for translation, or when assessing what \"fully English\" would cost for a build. Trigger keywords: game localization, translate this game, full English, carrier census, loc_census, loc_pack_xunity, XUnity pack, glossary lock, route A B C localization.",
-   "entry": "/registry/skills/v1/local-game-localization.json"
+   "entry": "/registry/skills/v1/local-game-localization.json",
+   "page": "/skills/local-game-localization/",
+   "profile": "/registry/skills/profiles/local-game-localization.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-gametoml-cure",
    "dir_name": "local-gametoml-cure",
    "content_label": "nsfw",
    "description": "Cure a re-home game.toml whose checker reports a stale removal path ([REMOVAL-PATH-GONE]) after the path it names was removed by an attributed act: reproduce the finding firsthand, close the attribution from sealed records, confirm the vanished path's bytes are capture-accounted before touching the declaration, back the file up inside the home's scratch/ (never a top-level backup — the checker's coverage rule fails those), append the disposition to the provenance of the part that declared the vacated path, drop the path from [removal].paths, diff-verify exactly the intended lines changed, and re-run the checker to CLEAN. Use when check_game_home.py --full reports [REMOVAL-PATH-GONE] or a removal lane stops on a missing removal-path. Never use it to paper over an unattributed disappearance — that is a vanish-trend incident, not a cure candidate. Trigger keywords: game.toml cure, REMOVAL-PATH-GONE, stale removal path, re-home checker, check_game_home, removal set reconciliation.",
-   "entry": "/registry/skills/v1/local-gametoml-cure.json"
+   "entry": "/registry/skills/v1/local-gametoml-cure.json",
+   "page": "/skills/local-gametoml-cure/",
+   "profile": "/registry/skills/profiles/local-gametoml-cure.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-hands-on",
    "dir_name": "local-hands-on",
    "content_label": "nsfw",
    "description": "Build or author Hands-On, the NTRanch teaching game: add a level or host, author a Playroom (P1-P9) or Study (S1-S8) level from a real system, work milking-core reaction profiles and the expression ladder, run the Owner-play Evaluation-block verdict workflow, or twin a MoonDeep slice as a Moonlight Track level (M1-M8). Engineering discipline is the sibling local-daddy-style. Use when adding a Hands-On level/host, tuning a reaction profile, or twinning a system into an exercise. Trigger keywords: Hands-On level, teaching game level, milking-core, reaction profile, Evaluation block, Moonlight Track, P1-P9, S1-S8.",
-   "entry": "/registry/skills/v1/local-hands-on.json"
+   "entry": "/registry/skills/v1/local-hands-on.json",
+   "page": "/skills/local-hands-on/",
+   "profile": "/registry/skills/profiles/local-hands-on.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-held-cel-animation",
    "dir_name": "local-held-cel-animation",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the held-cel grammar measured by WS1 family B2-4: at scene scale (17.8–48.0 s) the hold is the default state and motion is the interruption — 127–243 measured hold runs per piece at the ≤0.20/255 stillness threshold, exact-repeat shares up to ~11%, long holds of 36–65 frames at act boundaries. Mostly silent; the one sounded member's onsets are not cycle-locked. Use when authoring economical long-form drawn animation. Trigger keywords: held cel, hold economy, hold runs, limited animation, B2-4.",
-   "entry": "/registry/skills/v1/local-held-cel-animation.json"
+   "entry": "/registry/skills/v1/local-held-cel-animation.json",
+   "page": "/skills/local-held-cel-animation/",
+   "profile": "/registry/skills/profiles/local-held-cel-animation.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-held-composition-2d",
    "dir_name": "local-held-composition-2d",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the held-composition 2D grammar measured by WS1 walk family W-7: one drawn composition is never replaced — the entire motion budget goes to small-amplitude secondary cycles (breathing, hair, cloth, blink) layered over the held drawing, at spans from a 9.2 s single- illustration piece to a 115.9 s slow build on one keypose family. Admitted standalone; the Owner explicitly declined merging it into the pose-cadence family. Trigger keywords: held composition, single illustration, secondary cycles, layered cycles, slow push-in, W-7.",
-   "entry": "/registry/skills/v1/local-held-composition-2d.json"
+   "entry": "/registry/skills/v1/local-held-composition-2d.json",
+   "page": "/skills/local-held-composition-2d/",
+   "profile": "/registry/skills/profiles/local-held-composition-2d.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-house-style-3d-ensemble",
    "dir_name": "local-house-style-3d-ensemble",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the house-style 3D ensemble grammar measured by WS1 walk family W-4: seven independent productions sharing one model-family look and one scene architecture — long one-shot multi-beat ensemble scenes (50–128 s) in dressed interiors, with beats carried by reframes, coverage alternation, or full-frame lighting-state changes instead of cuts. Cadence varies by hand (local candidates 0.150–0.500 s, two members none) — the house style is look plus architecture, not a timing law, and this skill says so. Trigger keywords: house style, ensemble scene, lighting beats, reframe beats, W-4.",
-   "entry": "/registry/skills/v1/local-house-style-3d-ensemble.json"
+   "entry": "/registry/skills/v1/local-house-style-3d-ensemble.json",
+   "page": "/skills/local-house-style-3d-ensemble/",
+   "profile": "/registry/skills/profiles/local-house-style-3d-ensemble.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-hypno-technique",
    "dir_name": "local-hypno-technique",
    "content_label": "nsfw-pure",
    "description": "Author estate-original hypnosis audio for Torogao under the NTRanch/adult lane: the studied Bambi-genre corpus and its confidence discipline, SSB-AM subliminal encoding (T1/T2), layered-track construction (T3-T5), induction/session script architecture (T6), Addition D production law, and the named Torogao build gaps. Use when authoring a hypnosis session, encoding or verifying a subliminal layer, structuring an induction script, or planning hypno-track bindings. Trigger keywords: hypnosis authoring, subliminal encode, SSB-AM, binaural session, induction script, Addition D, hypno track.",
-   "entry": "/registry/skills/v1/local-hypno-technique.json"
+   "entry": "/registry/skills/v1/local-hypno-technique.json",
+   "page": "/skills/local-hypno-technique/",
+   "profile": "/registry/skills/profiles/local-hypno-technique.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-image-chain-sequences",
    "dir_name": "local-image-chain-sequences",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the image-chain grammar measured by WS1 family B2-1: no raster cadence at all — a discrete ordered set of images whose beats are image-to-image cuts, with timing carried entirely by a per-image exposure table (holds are whole images). Chains run 8–148 images; some close exactly on their opening image, some deliberately do not. Silent. Use when authoring or reviewing ugoira/GIF image-chain pieces where the exposure table is the timing. Trigger keywords: image chain, ugoira, per-image exposure, image-to-image cuts, exposure table, B2-1.",
-   "entry": "/registry/skills/v1/local-image-chain-sequences.json"
+   "entry": "/registry/skills/v1/local-image-chain-sequences.json",
+   "page": "/skills/local-image-chain-sequences/",
+   "profile": "/registry/skills/profiles/local-image-chain-sequences.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-image-text-translation",
    "dir_name": "local-image-text-translation",
    "content_label": "nsfw",
    "description": "Translate text baked into images and game textures: the staged pipeline detect → OCR → translate → inpaint → re-typeset → reinject-or-override, engine choices with their licences, the OCR hallucination gate, the vertical-text reading-order trap, re-typesetting rules, and the runtime-overlay residue route for text that cannot be baked. Drives ardor's loc_ocr_image and loc_image_pipeline_job. Use when a localization census finds image-carried text, when translating manga/comic pages or UI textures, or when deciding whether a texture gets the baked pipeline or an overlay. Trigger keywords: image text translation, translate text in images, OCR Japanese texture, manga-ocr, inpaint lettering, re-typeset, baked text, runtime overlay, LunaTranslator.",
-   "entry": "/registry/skills/v1/local-image-text-translation.json"
+   "entry": "/registry/skills/v1/local-image-text-translation.json",
+   "page": "/skills/local-image-text-translation/",
+   "profile": "/registry/skills/profiles/local-image-text-translation.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-kotama-style",
    "dir_name": "local-kotama-style",
    "content_label": "nsfw",
    "description": "Produce artwork of the estate's own cast in the Kotama-style register — a codified stage of the character-art pipeline that re-renders an identity-locked character in a measured style grammar (palette, line, cel/shading structure, lighting, composition, proportions) without ever touching identity. Clean-room: style grammar only, never the source artist's characters, assets, or compositions. Driven by a per-character job file (prompts-as-data) that a driver executes mechanically or a human runs by hand. Trigger when the Owner asks for cast artwork \"in the Kotama style\", a Kotama-register portrait / full-body / expression piece, or to enrol / extend the Kotama-style pipeline.",
-   "entry": "/registry/skills/v1/local-kotama-style.json"
+   "entry": "/registry/skills/v1/local-kotama-style.json",
+   "page": "/skills/local-kotama-style/",
+   "profile": "/registry/skills/profiles/local-kotama-style.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-long-cycle-full-cadence",
    "dir_name": "local-long-cycle-full-cadence",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the long-cycle full-cadence grammar admitted at the stage-3 walk (2026-11-23) as family N-1, sibling of B2-5: continuous every-frame motion built on a cycle of 0.133–1.404 SECONDS (never the 3-frame micro-cycle), sounded, spans 5–140 s, still runs ≤ 5 under the tightened v3 gate (founding max 13), exact repeats ≤ 0.03. The cycle is defined in seconds, not frames — it survives frame-rate changes. Use when a scene's motion must cycle at a human-perceptible period without holds. Trigger keywords: long-cycle, full cadence, cycle in seconds, N-1, B2-5 sibling.",
-   "entry": "/registry/skills/v1/local-long-cycle-full-cadence.json"
+   "entry": "/registry/skills/v1/local-long-cycle-full-cadence.json",
+   "page": "/skills/local-long-cycle-full-cadence/",
+   "profile": "/registry/skills/profiles/local-long-cycle-full-cadence.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-lovense-api",
    "dir_name": "local-lovense-api",
    "content_label": "nsfw",
    "description": "The Lovense API contract for Strobe (the HYPNOSYNC mod / the original Strobe product): the published API families and which one Strobe uses, the Game Mode LAN transport behind the plugin's Lovense bridge, pattern design, toy discovery, ports-as-config, and the full contract tables in references/API-REFERENCE.md. Use when building, reviewing, or debugging any Lovense integration for Strobe, or for any question about what the Lovense APIs can and cannot do.",
-   "entry": "/registry/skills/v1/local-lovense-api.json"
+   "entry": "/registry/skills/v1/local-lovense-api.json",
+   "page": "/skills/local-lovense-api/",
+   "profile": "/registry/skills/profiles/local-lovense-api.json",
+   "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-matte-harness",
    "dir_name": "local-matte-harness",
    "content_label": "nsfw",
-   "description": "Operate the estate matting harness (matte, D-747) on primo: neural background removal for character stills and cel sources under pinned, licence-cleared weights — and the traps around it. Carries the refusal discipline (banned weights refused by name at the request layer; hosted/cloud sessions refused through the same gate on the no-egress rule), the edge-mode ladder with colour decontamination as the default rung, and the output-contract cures proven 2026-12-16: never take the library's default cutout (it premultiplies RGB against black), estimate background colour from the SOURCE image's border ring — never from a cutout — and guarantee a probability alpha (sigmoid on out-of-range arrays) before any normalisation. Also the A/B fixture protocol for judging a matting change: hash-verified fixtures of record, coverage compared against the recorded numbers, semi-band definitions stated before any share is compared. Use when matting a still, changing the harness, judging a matting model or rung, or reviewing matte outputs for edge defects. Trigger keywords: matte, matting, rembg, birefnet, background removal, cutout, premultiplied alpha, edge mode, decontaminate, cloud session refusal, A/B fixtures.",
-   "entry": "/registry/skills/v1/local-matte-harness.json"
+   "description": "The estate matting harness (matte, D-747) on primo: neural background removal (character stills/cel sources) under pinned, licence-cleared weights. Refusal discipline (banned weights refused by name at request layer; hosted/cloud sessions refused via same gate, no-egress rule); edge-mode ladder, colour decontamination as default; output-contract cures proven 2026-12-16: never take library's default cutout (premultiplies RGB against black); background colour estimated from SOURCE border ring, never a cutout; guarantee probability alpha (sigmoid on out-of-range arrays) before normalisation. A/B fixture protocol: hash-verified fixtures of record, coverage vs recorded numbers, semi-band definitions stated before any share compared. Use: matting stills, changing harness, judging models/rungs, reviewing outputs for edge defects. Trigger keywords: matte, matting, rembg, birefnet, background removal, cutout, premultiplied alpha, edge mode, decontaminate, cloud session refusal, A/B fixtures.",
+   "entry": "/registry/skills/v1/local-matte-harness.json",
+   "page": "/skills/local-matte-harness/",
+   "profile": "/registry/skills/profiles/local-matte-harness.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-mature-avatar-pipeline",
    "dir_name": "local-mature-avatar-pipeline",
    "content_label": "nsfw",
    "description": "Build mature-appearance full-body sprite variants with Aseprite-native Lua: write and gate the Lua helpers first, trial on one character with pixel-identical round-trip and adversarial cases, compare honestly against the reference implementation with pixel-diff stats, and run the fleet only after explicit user approval. Trigger when the Owner asks for mature variants of the Light Show companions or to run/extend the mature pipeline.",
-   "entry": "/registry/skills/v1/local-mature-avatar-pipeline.json"
+   "entry": "/registry/skills/v1/local-mature-avatar-pipeline.json",
+   "page": "/skills/local-mature-avatar-pipeline/",
+   "profile": "/registry/skills/profiles/local-mature-avatar-pipeline.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-mesmer",
    "dir_name": "local-mesmer",
    "content_label": "nsfw",
    "description": "Operate or extend mesmer, NTRanch's consent-gated hypnosis content composer MCP server: 15 tools for consent profiles, envelope checks, canon, theme packs, engagement/replay triggers, server-owned sessions, playlists with typed compounding, and composite delivery. Use when you need to compose a mesmer session package, deliver a theme pack, create or amend a consent profile, build a playlist, deliver a composite, or operate the socket-activated service on primo. Consent is the spine: nothing is generated outside a profile the user created for herself, disclose-before-deliver is fail-closed, and revocation is total. Trigger keywords: mesmer, compose a mesmer session package, consent profile, envelope_check, theme pack, playlist compounding, composite delivery, disclose-before-deliver, MESMER-ENVELOPE-CLASS.",
-   "entry": "/registry/skills/v1/local-mesmer.json"
+   "entry": "/registry/skills/v1/local-mesmer.json",
+   "page": "/skills/local-mesmer/",
+   "profile": "/registry/skills/profiles/local-mesmer.json",
+   "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-mlp-energy-lora",
    "dir_name": "local-mlp-energy-lora",
    "content_label": "nsfw",
-   "description": "Extract a small LoRA from a full trained LoRA stack member: for each MLP module, keep the smallest rank (floor 4, cap 8) whose cumulative squared-singular-value energy reaches the threshold (0.995 of record), and drop every attention module entirely — the TenStrip MLP-energy method, implemented estate-side and measured on the estate's own MiniMax-H3 LoRAs (1,956 MB → 44.8 MB; 2,386 MB → 86.0 MB). Use when a pipeline wants a LoRA's MLP-borne character / motion seasoning without its attention behaviour, at a fraction of the size, and accepts the measured fidelity cost — or when asked to shrink, downrank, or make a LoRA stackable. Verification is a three-arm render (base / original stack / extracted stack) with frame metrics as diagnostics and the Owner's eye as the gate: the effect-retention correlation (Pearson 0.528 of record) never carries the usability verdict. Trigger keywords: MLP energy LoRA, extract a small LoRA from a full stack, energy downrank, resize_lora energy mode, attention-free LoRA patch, LoRA stackability.",
-   "entry": "/registry/skills/v1/local-mlp-energy-lora.json"
+   "description": "Extract a small LoRA from a trained LoRA stack member: for each MLP module, keep the smallest rank (floor 4, cap 8) whose cumulative squared-singular-value energy reaches the threshold (0.995 of record), and drop every attention module entirely — the TenStrip MLP-energy method, estate-side, measured on the estate's MiniMax-H3 LoRAs (1,956 MB → 44.8 MB; 2,386 MB → 86.0 MB). Use when a pipeline wants a LoRA's MLP-borne character/motion seasoning without its attention behaviour, at a fraction of the size, and accepts the measured fidelity cost — or when asked to shrink, downrank, or make a LoRA stackable. Verification: three-arm render (base / original stack / extracted stack), frame metrics as diagnostics, Owner's eye as gate: effect-retention correlation (Pearson 0.528 of record) never carries the usability verdict. Trigger keywords: MLP energy LoRA, extract a small LoRA from a full stack, energy downrank, resize_lora energy mode, attention-free LoRA patch, LoRA stackability.",
+   "entry": "/registry/skills/v1/local-mlp-energy-lora.json",
+   "page": "/skills/local-mlp-energy-lora/",
+   "profile": "/registry/skills/profiles/local-mlp-energy-lora.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-moondeep",
    "dir_name": "local-moondeep",
    "content_label": "nsfw",
    "description": "Build a MoonDeep slice, gate it, author conditioning-track data, work the Slint/Android shell, or ship a festival/demo build: core-first architecture (moondeep-core decides, shells only draw), G0-G6 gates with slice test floors, S0-S9 slices, track-data authoring, Slint 1.19.1 Android shell, and festival shipping. This is the game/slice skill - NOT MoonDeep animation authoring (that is local-moondeep-animation: Kotama grammar, freeze-hash clip admission). Use when building a MoonDeep slice, adding a track, working moondeep-slint/APK packaging, or cutting a demo. Trigger keywords: MoonDeep slice, build a MoonDeep slice, moondeep-core, G0-G6, conditioning track, Slint shell, MoonDeep festival.",
-   "entry": "/registry/skills/v1/local-moondeep.json"
+   "entry": "/registry/skills/v1/local-moondeep.json",
+   "page": "/skills/local-moondeep/",
+   "profile": "/registry/skills/profiles/local-moondeep.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-moondeep-animation",
    "dir_name": "local-moondeep-animation",
    "content_label": "nsfw",
    "description": "Author MoonDeep interaction and battle animation from the measured Kotama grammar: phase-chained battle timing and the pose+idle interaction grammar as build inputs, grammar-timed expression transitions (settle 32f / peak 16f / settle-after 24f), the emphasis pulse on register params, freeze-hash admission into the playback library (ADMITTED_CLIPS, CANON_PIN re-derived on admission, non-admitted refused by name), OE-1b gates, and the measured plate-route ceiling — plate rigs carry timing grammar and gesture-scale staging only; the 3D route is the fidelity path. Use when authoring MoonDeep clips, staging a contest turn, restaging an interaction scene, or admitting a clip to the library. Trigger keywords: MoonDeep animation, Kotama grammar, motion-clip freeze, ADMITTED_CLIPS, CANON_PIN, emphasis pulse, grammar-timed transition, plate ceiling, contest staging.",
-   "entry": "/registry/skills/v1/local-moondeep-animation.json"
+   "entry": "/registry/skills/v1/local-moondeep-animation.json",
+   "page": "/skills/local-moondeep-animation/",
+   "profile": "/registry/skills/profiles/local-moondeep-animation.json",
+   "category": "animation-production",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-multi-animator-3d-set",
    "dir_name": "local-multi-animator-3d-set",
    "content_label": "nsfw-pure",
    "description": "Author original animation as a multi-animator character set, the construction measured by WS1 walk family W-3: one figure carried across four independent 3D productions by different hands. The shared grammar is deliberately thin — continuous interpolation and a constant figure/render register — and this skill says so plainly: what transfers across a set is a construction menu (long close-framing pair, void-set short, closing 4:3 short), not a cadence. Use when commissioning or reviewing a set of pieces on one figure from multiple animators. Trigger keywords: character set, multi-animator, set discipline, W-3.",
-   "entry": "/registry/skills/v1/local-multi-animator-3d-set.json"
+   "entry": "/registry/skills/v1/local-multi-animator-3d-set.json",
+   "page": "/skills/local-multi-animator-3d-set/",
+   "profile": "/registry/skills/profiles/local-multi-animator-3d-set.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-netorare",
    "dir_name": "local-netorare",
    "content_label": "nsfw",
    "description": "Route model-alignment work on the NTRanch NSFW fleet through netorare, its model-alignment MCP front desk: netorare_info, fleet_census, model_census, and alignment_plan are live; since the tracks build (0.3.0), abliteration_run, finetune_run, and lora_train are live as gated jobs, and NR-GATED is the typed refusal a named gate returns when it fails. Use when you need to check a model for alignment, census the fleet's models, plan an abliteration / fine-tune / LoRA operation, or state the law a run would run under — above all the GGUF intake gate (gguf-radar before first load; the poisoned 2026-11 repos hard-excluded). This skill routes and states law; it does not authorize runs. Trigger keywords: netorare, check a model for alignment, fleet_census, model_census, alignment_plan, NR-GATED, GGUF intake gate, abliteration, LoRA training.",
-   "entry": "/registry/skills/v1/local-netorare.json"
+   "entry": "/registry/skills/v1/local-netorare.json",
+   "page": "/skills/local-netorare/",
+   "profile": "/registry/skills/profiles/local-netorare.json",
+   "category": "mcp-fleet",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-night-school-study",
    "dir_name": "local-night-school-study",
    "content_label": "nsfw",
    "description": "Run a Night School study plan: the five-pass protocol (Pass 0 intake, Pass 1 timed observation, Pass 2 distillation into Adopt/Adapt/Reject, Pass 3 clean-room rebuild, Pass 4 application and expected-vs-seen gate) over the 57 plans in NTRanch/night-school, with barred-at-intake screening, SHOULD-BE-SEEN before viewing, results-directory anatomy, and Bloch-labelled lesson filing. Use when running, planning, or gating a night school study plan or studying a tutorial video into estate capability. Trigger keywords: night school study plan, five-pass protocol, STUDY-PROTOCOL, technique sheet, clean-room rebuild.",
-   "entry": "/registry/skills/v1/local-night-school-study.json"
+   "entry": "/registry/skills/v1/local-night-school-study.json",
+   "page": "/skills/local-night-school-study/",
+   "profile": "/registry/skills/profiles/local-night-school-study.json",
+   "category": "process-craft",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-ahegao-scenes",
    "dir_name": "local-nsfw-ahegao-scenes",
    "content_label": "nsfw-pure",
    "description": "Author and judge ahegao and climax face work from the estate's measured face-state system: the eight-channel S0–S4 taxonomy, the 32-code ahegao family (torogao-ahegao/1) with its calibration gates, the stage parameter driving face/body/voice/SFX together, ahegao as the top of the arc (never a default), whole-body expression law, and the judged-size stills + mechanism-probe verdict discipline; gates are the anchor-exactness battery, Rule-10 expression proof, and the corpus-anchored fluidity tiers. Trigger when building an ahegao or orgasm face/scene, calibrating climax expressions, or when the request is vague — \"give her the face\", \"the climax expression is wrong\", \"make it more ahegao\".",
-   "entry": "/registry/skills/v1/local-nsfw-ahegao-scenes.json"
+   "entry": "/registry/skills/v1/local-nsfw-ahegao-scenes.json",
+   "page": "/skills/local-nsfw-ahegao-scenes/",
+   "profile": "/registry/skills/profiles/local-nsfw-ahegao-scenes.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
+  },
+  {
+   "name": "local-nsfw-content-generation",
+   "dir_name": "local-nsfw-content-generation",
+   "content_label": "nsfw",
+   "description": "Generate NSFW visual content on estate-local routes only — no paid API: wai originates stills (txt2img), iris unifies face/eyes, the primo Qwen edit route changes an existing canvas, TRELLIS/Blender builds 3D, Inochi2D authors Live2D, pixel routes make sprites. Six style families — 2D, Live2D, 2.5D, 3D, doujin, hentai — each bound to character canon (keeper portrait governs, identity locked at Step 0), the NSFW kink-system catalogue as content vocabulary, and boudoir templates. Output is candidate-stage, Owner eye-gated, never self-passed. Trigger when generating adult art, glamour, boudoir, pin-up, doujin or hentai imagery, building a consistent-character series, or when the request is vague — \"generate her\", \"make NSFW art of this character\", \"keep her consistent across styles\".",
+   "entry": "/registry/skills/v1/local-nsfw-content-generation.json",
+   "page": "/skills/local-nsfw-content-generation/",
+   "profile": "/registry/skills/profiles/local-nsfw-content-generation.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
+  },
+  {
+   "name": "local-nsfw-correct",
+   "dir_name": "local-nsfw-correct",
+   "content_label": "nsfw",
+   "description": "Turn a repeated NSFW production failure into an enforcement, not another lesson paragraph: mine lane records and Owner verdicts for mistake classes (a class counts at two occurrences), fix each class at the highest layer of the NSFW enforcement stack that can hold it — frozen-spec schema field, bespoke/gate validator, verdict-battery criterion, owning-skill checklist, prose last — and prove every new check fails on a real past artefact before it counts. Trigger when an NSFW scene, face, voice, or build fails the same way twice, when the Owner rejects two deliveries for the same shape of defect, or when a cure lane closes with a lesson nobody enforced.",
+   "entry": "/registry/skills/v1/local-nsfw-correct.json",
+   "page": "/skills/local-nsfw-correct/",
+   "profile": "/registry/skills/profiles/local-nsfw-correct.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-dialogue",
    "dir_name": "local-nsfw-dialogue",
    "content_label": "nsfw",
    "description": "Write and build NSFW dialogue from the estate's dialogue-mechanism lessons: speaker attribution as a solved mechanism, the reaction-is-the-edit ensemble discipline, dialogue as state-writes (choice + conditional read-back), voice-per-character under Aria discipline, English production with idiomatic UI strings, and the translation QA route through the launcher; gates are attribution accuracy on planted controls, register traced to corpus evidence, and the Owner's ear for voice. Trigger when writing scene dialogue, building dialogue systems, attributing speakers in extracted scripts, or when the request is vague — \"write her lines\", \"the dialogue feels flat\", \"who says this line\".",
-   "entry": "/registry/skills/v1/local-nsfw-dialogue.json"
+   "entry": "/registry/skills/v1/local-nsfw-dialogue.json",
+   "page": "/skills/local-nsfw-dialogue/",
+   "profile": "/registry/skills/profiles/local-nsfw-dialogue.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-face-states",
    "dir_name": "local-nsfw-face-states",
    "content_label": "nsfw-pure",
-   "description": "Specify NSFW character faces deterministically: the face-state taxonomy for the NTRanch/adult lane (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly, plus the 2026-11-29 corpus extensions: trance spiral/vacant, corpus peak, defiance, compelled shock, gagging) broken into eight measurable channels (lids, iris, pupils, brows, mouth, surface, fluid, gaze) with numeric target bands per state, the Owner's standing face laws (pupils stay visible when rolled, tears mean crying, the wink trap, the fear trap, set differentiation), and the proven Illustrious/WAI generation recipes per state. Use when generating, re-rolling, or reviewing adult-lane faces for Strobe, Torogao, Hands-On, or MoonDeep characters, when a face reads wrong (winking, crying, scared, samey), or when codifying a new expression for a cast member. Verification and candidate selection live in the companion skill local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions. Also carries the S0–S4 vocalization staging surface (references/ VOCALIZATION-STAGING.md): the vox.* / sfx.* sound catalogue staged on the same scale as the faces, the vocal-profile tuning curves, and the vox × sfx layering law. Trigger keywords: vocalization, vox, moan staging, stage-graded vocal, SFX stage curves, vocal profile, intensity curve.",
-   "entry": "/registry/skills/v1/local-nsfw-face-states.json"
+   "description": "Specify NSFW faces deterministically: the NTRanch adult-lane taxonomy (iki-gao, iki-kake, ahegao, torogao, ahetoro, mesugao, hanme, pleading, fucked silly; corpus extensions: trance spiral/vacant, corpus peak, defiance, compelled shock, gagging) in eight channels (lids, iris, pupils, brows, mouth, surface, fluid, gaze) with numeric bands, the Owner's face laws (pupils stay visible when rolled, tears mean crying, wink trap, fear trap, set differentiation), and proven Illustrious/WAI state recipes. Use when generating, re-rolling or reviewing faces for Strobe, Torogao, Hands-On or MoonDeep, when a face reads wrong (winking, crying, scared, samey), or codifying expression. Verification/candidate selection: local-face-state-measurement. Trigger keywords: ahegao, torogao, iki-kake, iki-gao, mesugao, face state, expression spec, heart pupils, rolled eyes, crossed eyes, NSFW face, expression recipe, trance face, spiral eyes, vacant eyes, hypnosis face, gagging face, defiant face, corpus expressions.",
+   "entry": "/registry/skills/v1/local-nsfw-face-states.json",
+   "page": "/skills/local-nsfw-face-states/",
+   "profile": "/registry/skills/profiles/local-nsfw-face-states.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-game-mechanics",
    "dir_name": "local-nsfw-game-mechanics",
    "content_label": "nsfw",
    "description": "Take an adult game's mechanics from studied source to an estate build: maker-engine event-graph extraction, save/state reading, attack-as-data and hit-timing law, code state machines, progression ladders and tiered corruption applications, pattern-template enrolment, and the D-1563 rebuild route; gates are round-trip exactness, parity checklists, and planted-error controls. Trigger when reverse-engineering how a game plays, porting a mechanic into torogao/lumen/ardor, designing a progression or combat system from a studied title, or when the request is vague — \"how does this game work\", \"rebuild its systems\", \"make the mechanics ours\".",
-   "entry": "/registry/skills/v1/local-nsfw-game-mechanics.json"
+   "entry": "/registry/skills/v1/local-nsfw-game-mechanics.json",
+   "page": "/skills/local-nsfw-game-mechanics/",
+   "profile": "/registry/skills/profiles/local-nsfw-game-mechanics.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-hypnosis-scenes",
    "dir_name": "local-nsfw-hypnosis-scenes",
    "content_label": "nsfw-pure",
    "description": "Build a hypnosis scene, session, or title mechanic from the estate's RE lessons on the §3-CLEARED titles: compositional suggestion grammar, flat drama state, function-specific app induction, trigger/wakener primitives, trance displayed through eye/face state, the stable session block architecture, SSB-AM layered audio under Addition D, and mesmer's consent architecture as a mechanism; gates are the §3 determination, null-calibrated verification, and the consent spine. Trigger when authoring a hypnosis scene or session, porting a hypnosis app's mechanics, designing trance/suggestion systems, or when the request is vague — \"make a hypnosis scene\", \"how does the app put her under\", \"add a trigger\".",
-   "entry": "/registry/skills/v1/local-nsfw-hypnosis-scenes.json"
+   "entry": "/registry/skills/v1/local-nsfw-hypnosis-scenes.json",
+   "page": "/skills/local-nsfw-hypnosis-scenes/",
+   "profile": "/registry/skills/profiles/local-nsfw-hypnosis-scenes.json",
+   "category": "animation-production",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-intimate-scenes",
    "dir_name": "local-nsfw-intimate-scenes",
    "content_label": "nsfw-pure",
    "description": "Author an intimate two-body scene from declared contact to a gated, verdict-passed result: contact as authored anchor relations, the compile-time contact solve, per-problem two-body method selection, sustained-scene composition laws, reaction coupling into performance, loop construction, stage-locked face/body/voice/SFX, and the 17-criterion verdict discipline; gates are the contact census, determinism twins, and judged-size eye gates. Trigger when building, animating, or judging a two-character intimate scene, a sex scene, a paired loop, or when the request is vague — \"animate them together\", \"make the scene work\", \"their hands don't meet\".",
-   "entry": "/registry/skills/v1/local-nsfw-intimate-scenes.json"
+   "entry": "/registry/skills/v1/local-nsfw-intimate-scenes.json",
+   "page": "/skills/local-nsfw-intimate-scenes/",
+   "profile": "/registry/skills/profiles/local-nsfw-intimate-scenes.json",
+   "category": "animation-production",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-kink-systems",
    "dir_name": "local-nsfw-kink-systems",
    "content_label": "nsfw",
    "description": "Design and build kink mechanics as game systems from the estate's RE lessons: the 36-entry mechanism catalogue's four-axis classification, the wakener as a first-class consent primitive, triggers as data, session block architecture, corruption/kink progression ladders, consent-and-content gating patterns, signature-kink character law, and the gated ache haptics channel; gates are catalogue-ID citation, consent-architecture binding, and adversarial sim tests. Trigger when designing a kink system, classifying a mechanism from a studied work, adding a fetish mechanic to a title, or when the request is vague — \"give her a kink system\", \"how does this game's hypnosis/corruption work as a mechanic\", \"make the fetish playable\".",
-   "entry": "/registry/skills/v1/local-nsfw-kink-systems.json"
+   "entry": "/registry/skills/v1/local-nsfw-kink-systems.json",
+   "page": "/skills/local-nsfw-kink-systems/",
+   "profile": "/registry/skills/profiles/local-nsfw-kink-systems.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-nsfw-personality-extraction",
    "dir_name": "local-nsfw-personality-extraction",
    "content_label": "nsfw",
    "description": "Extract a character's personality from a studied work into an estate-usable, identity-locked character: the per-field provenance ledger discipline (EVIDENCED / INFERRED / PROPOSED / NO-DATA), evidence-class honesty for every inference route, the persona-conditioning pipeline from script text to a served persona, canon construction under keeper-portrait governance, signature-kink canon, and the face/body anchor routes; gates are the Step-0 identity lock, the ledger's source/quote rule, and the Owner's eye. Trigger when extracting or reconstructing a character from a game, building a persona from scripts, or when the request is vague — \"who is she, really\", \"pull her personality from the game\", \"make her playable\".",
-   "entry": "/registry/skills/v1/local-nsfw-personality-extraction.json"
+   "entry": "/registry/skills/v1/local-nsfw-personality-extraction.json",
+   "page": "/skills/local-nsfw-personality-extraction/",
+   "profile": "/registry/skills/profiles/local-nsfw-personality-extraction.json",
+   "category": "character-art-rigging",
+   "audit": "unaudited",
+   "demo": false
+  },
+  {
+   "name": "local-nsfw-reframe",
+   "dir_name": "local-nsfw-reframe",
+   "content_label": "nsfw",
+   "description": "Translate plain-language direction for an NSFW build into the estate's expert vocabulary, then rewrite the direction in those terms: start from the operator's own words and the artefact in front of them, teach 8–12 terms drawn only from estate taxonomies of record (the face-state channels and named states, the S0–S4 stage scale, the kink-mechanism catalogue, full-body motion channels, contact anchors, the vox catalogue), each ranked by how much it changes what gets built, then rewrite the direction so a lane can spec against it. Trigger when direction for an adult scene, face, voice, or mechanic arrives vague or in lay terms — \"barely any movement\", \"the face is wrong\", \"make her sound more into it\", \"more like the source\" — or before any NSFW brief is frozen into a spec.",
+   "entry": "/registry/skills/v1/local-nsfw-reframe.json",
+   "page": "/skills/local-nsfw-reframe/",
+   "profile": "/registry/skills/profiles/local-nsfw-reframe.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
+  },
+  {
+   "name": "local-nsfw-vocalization",
+   "dir_name": "local-nsfw-vocalization",
+   "content_label": "nsfw-pure",
+   "description": "Stage an adult-lane character's voice and scene SFX on the shared S0–S4 scale (composed, warming, aroused, peak, afterglow) that also drives her face and rig: the vox.* sound catalogue (49 entries: breath, gasp, moan, orgasm, afterglow, edge, affect, verbal) and the sfx.* bank (35 entries) under stage coverage, the vocal-profile tuning curves (pitch centre, register, breathiness, tempo law, intensity curve, crest type) applied as delivery deltas, the locked render protocol, and the six vox × sfx layering rules. Use when staging vocalization for a Strobe, Torogao, Hands-On, or MoonDeep scene, authoring vox cues or SFX stage curves, or building a character's vocalization library. Voice lock and admission live in local-voice-pipeline; faces in local-nsfw-face-states. Trigger keywords: vocalization, vox, moan staging, stage-graded vocal, SFX stage curves, vocal profile, intensity curve.",
+   "entry": "/registry/skills/v1/local-nsfw-vocalization.json",
+   "page": "/skills/local-nsfw-vocalization/",
+   "profile": "/registry/skills/profiles/local-nsfw-vocalization.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
+  },
+  {
+   "name": "local-nsfw-voice-direction",
+   "dir_name": "local-nsfw-voice-direction",
+   "content_label": "nsfw",
+   "description": "Direct an NSFW scene's voice performance instead of assembling it: write the performance sheet from the scene's S0–S4 stage arc (per-segment level targets and dynamic-range bands, crest placement, floor discipline), verify the generation seat before any take (model snapshot present and hashed, runtime importable, output seat exists, pins recorded), run directed continuous takes on estate-local voice routes under the locked voice of record, and accept or re-take by measured per-second RMS against the sheet — never by ear alone and never by gain-riding. Trigger when a scene needs performed vox rather than catalogue stems, when an arc measures flat, when staging continuous takes after a sound-design sheet, or when the request is vague — \"make her sound more into it\", \"the audio feels flat\", \"record the scene's voice\".",
+   "entry": "/registry/skills/v1/local-nsfw-voice-direction.json",
+   "page": "/skills/local-nsfw-voice-direction/",
+   "profile": "/registry/skills/profiles/local-nsfw-voice-direction.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-ntr-corpus",
    "dir_name": "local-ntr-corpus",
    "content_label": "nsfw",
    "description": "Admit an item to the ntr corpus, or version its catalogue: Tier-P / Tier-I / Tier-X admission under _standards/ADMISSION.md, manifest + SHA-256 verification, Danbooru-vocabulary tags/ratings and structured captions, Hugging Face push preflight, struck-material quarantine, and catalogue versioning (current: catalogue v8, 601 rows in _catalog/, derived-from-recorded-evidence only, prior version never written). Use when admitting, screening, cataloguing, or pushing NTRanch/ntr-corpus material. Not the doujin corpus (local-doujin-corpus) or video study corpus. Trigger keywords: ntr corpus, admit an item to the ntr corpus, Tier-P, catalogue v8, catq, corpus admission.",
-   "entry": "/registry/skills/v1/local-ntr-corpus.json"
+   "entry": "/registry/skills/v1/local-ntr-corpus.json",
+   "page": "/skills/local-ntr-corpus/",
+   "profile": "/registry/skills/profiles/local-ntr-corpus.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-opennsfw-library",
    "dir_name": "local-opennsfw-library",
    "content_label": "nsfw-pure",
    "description": "Govern the OpenNSFW audio library (SFX pack + voice pack) for the NTRanch/adult lane: the pack terms operationalized (attribution, no-repackaging, no AI likeness replication, per-file CC checks on Freesound-sourced files), the staged primo voice-pack tree and how to pull a clip from it into a project manifest, the ingest procedure and catalog schema for new packs, and the trigger + seed spec for graduating the library into an NTRanch MCP. Use when pulling OpenNSFW primitives for comped audio assembly or reaction-engine assets, ingesting an OpenNSFW pack, checking whether an adult SFX/voice clip may ship, or when the MCP build is commissioned. Trigger keywords: OpenNSFW, OpenNSFWSP, NSFW sound pack, voice pack, adult SFX library, audio primitives, per-file CC check, NTRanch audio.",
-   "entry": "/registry/skills/v1/local-opennsfw-library.json"
+   "entry": "/registry/skills/v1/local-opennsfw-library.json",
+   "page": "/skills/local-opennsfw-library/",
+   "profile": "/registry/skills/profiles/local-opennsfw-library.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-pattern-cards",
    "dir_name": "local-pattern-cards",
    "content_label": "nsfw-pure",
    "description": "Reusable single-post animation patterns from WS1 walk group W-8, admitted by the Owner as individual pattern cards for reference — NOT a family: the eight posts share no grammar, and each card codifies the one construction trick its post measurably demonstrates (locked-wide positional phrases, 24 fps filmic coverage, a practical lamp as metronome, stillness texture, the pure cycle, travelling camera, cycle-and-park alternation, 24 fps travelling short). Consult a card when a scene needs that specific device. Trigger keywords: pattern card, W-8, device, construction trick.",
-   "entry": "/registry/skills/v1/local-pattern-cards.json"
+   "entry": "/registry/skills/v1/local-pattern-cards.json",
+   "page": "/skills/local-pattern-cards/",
+   "profile": "/registry/skills/profiles/local-pattern-cards.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-phorge-pipeline",
    "dir_name": "local-phorge-pipeline",
    "content_label": "nsfw",
    "description": "Plan a new game with phorge: walk a title through the eleven phorge axes (language stack, engine, animation type, genre, scope, reuse, load, dual-target cost, determinism class, time-to-playable, slate synergy) with evidence-or-assumed stamped per axis, name the Torogao layer or record a TOROGAO-MODEL-GAP, score a slate, and apply the T0-T9 studio template to produce a repo PHORGE-PLAN. Use when planning a new game, phorge-planning a title, scoring a slate, or writing a PHORGE-PLAN.md. Trigger keywords: phorge, plan a new game with phorge, phorge-path, TOROGAO-MODEL-GAP, studio template, T0-T9, slate scoring.",
-   "entry": "/registry/skills/v1/local-phorge-pipeline.json"
+   "entry": "/registry/skills/v1/local-phorge-pipeline.json",
+   "page": "/skills/local-phorge-pipeline/",
+   "profile": "/registry/skills/profiles/local-phorge-pipeline.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-pixel-art-micro-loops",
    "dir_name": "local-pixel-art-micro-loops",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the pixel-art micro-loop grammar admitted at the stage-3 walk (2026-11-23) as family N-2: silent pixel-art loops at low delivery rates (founding 9–17 fps), every frame unique, exact repeats 0, still runs ≤ 1, spans 0.7–20 s — micro-motion (breathing, idle shifts) on a pixel field. Admitted by medium at the walk's eye pass, not by envelope alone. Use for companion/NPC pixel idle loops. Trigger keywords: pixel art, micro-loop, idle loop, low fps loop, N-2.",
-   "entry": "/registry/skills/v1/local-pixel-art-micro-loops.json"
+   "entry": "/registry/skills/v1/local-pixel-art-micro-loops.json",
+   "page": "/skills/local-pixel-art-micro-loops/",
+   "profile": "/registry/skills/profiles/local-pixel-art-micro-loops.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-pixel-staging",
    "dir_name": "local-pixel-staging",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the pixel staging grammar measured by WS1 family B1-3: a fixed pixel composition with a retained grid, dark graphic boundaries and discrete value ramps, where long exposure beats and staged state changes (panels, reticles, overlays, door states, interface frames) carry the narrative while short local idle cycles (5 f, 16 f) run underneath. The interface is part of the composition. Use when authoring or reviewing pixel-art scenes staged as a fixed frame with independently timed layers. Trigger keywords: pixel staging, pixel art scene, staged panels, interface composition, retained pixel grid, B1-3.",
-   "entry": "/registry/skills/v1/local-pixel-staging.json"
+   "entry": "/registry/skills/v1/local-pixel-staging.json",
+   "page": "/skills/local-pixel-staging/",
+   "profile": "/registry/skills/profiles/local-pixel-staging.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-plate-level-packages",
    "dir_name": "local-plate-level-packages",
    "content_label": "nsfw",
    "description": "Build plate-derived level packages for MoonDeep: decompose the actual background plate into parallax bands so the zero-parallax composed frame matches the plate slice at 0 differing pixels, freeze the package, and gate it with the consumer suite, the level_dump gate stream, a planted tamper control, a twin freeze, and an OE-1b ambient census — then run the Owner admission sequence, where admission is an eye act after viewing and a stopped admission leaves main untouched. Use when a MoonDeep level package is built from a static plate, when a shell/consumer route's band art is judged against the plate, or when admitting/merging a level package. Trigger keywords: plate-derived level package, plate decomposition, parallax bands from plate, moondeep-candlelit-chamber, level_dump gates, plate package admission, G-L1.",
-   "entry": "/registry/skills/v1/local-plate-level-packages.json"
+   "entry": "/registry/skills/v1/local-plate-level-packages.json",
+   "page": "/skills/local-plate-level-packages/",
+   "profile": "/registry/skills/profiles/local-plate-level-packages.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-remake-a-game",
    "dir_name": "local-remake-a-game",
    "content_label": "nsfw",
    "description": "Run one D-1563 rebuild: take an NTRanch game — an original jam title or a Lane D study target — to native Linux + Android, Rust, English, with systems/play parity against its oracle. Covers population sort and rung verification, the R0 consolidation audit, spec assembly under the grade vocabulary, the D-1560 translation inventory, parity-checklist + obligations-ledger construction, the S4/S5 build anatomy and Android route, the G1–G10 gate set with the planted-error control protocol, and the lessons close-out that feeds skills and MCP tooling. Doctrine lives in the programme PIPELINE.md; this skill is the procedure. Use when starting, staging, or gating a D-1563 rebuild run; writing a wave brief; consolidating an S5-lineage title; or closing out a rebuilt title. Trigger keywords: remake a game, D-1563 run, wave brief, rebuild pipeline, parity checklist, obligations ledger.",
-   "entry": "/registry/skills/v1/local-remake-a-game.json"
+   "entry": "/registry/skills/v1/local-remake-a-game.json",
+   "page": "/skills/local-remake-a-game/",
+   "profile": "/registry/skills/profiles/local-remake-a-game.json",
+   "category": "fathom-re",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-seamless-micro-loops",
    "dir_name": "local-seamless-micro-loops",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the seamless micro-loop grammar measured by WS1 family B2-2: a short locked-camera loop (2.9–10.0 s) built from one continuous micro-cycle — a 3-frame local period at every measured frame rate — with every frame unique, no holds, and construction-level closure (seam MAE 0.212–1.938 on the 96 px measure). Silent. Use when a piece must loop invisibly at small scale. Trigger keywords: seamless loop, micro-loop, loop closure, 3-frame period, B2-2.",
-   "entry": "/registry/skills/v1/local-seamless-micro-loops.json"
+   "entry": "/registry/skills/v1/local-seamless-micro-loops.json",
+   "page": "/skills/local-seamless-micro-loops/",
+   "profile": "/registry/skills/profiles/local-seamless-micro-loops.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-short-cycle-vignettes",
    "dir_name": "local-short-cycle-vignettes",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the short-cycle full-cadence vignette grammar admitted at the stage-3 walk (2026-11-23) as family N-4: short sounded pieces of 4.3–10.0 s at ~30 fps built around ONE slow cycle of 0.5–4.6 s (median 2.13 s) — only ~2–5 cycles per piece — full cadence, no holds, no repeats. A vignette: a single cyclic idea stated once, briefly. Use for short-form beats and interstitials. Trigger keywords: vignette, short cycle, brief loop piece, N-4.",
-   "entry": "/registry/skills/v1/local-short-cycle-vignettes.json"
+   "entry": "/registry/skills/v1/local-short-cycle-vignettes.json",
+   "page": "/skills/local-short-cycle-vignettes/",
+   "profile": "/registry/skills/profiles/local-short-cycle-vignettes.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-smooth-3d-interpolation",
    "dir_name": "local-smooth-3d-interpolation",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the smooth 3D interpolation grammar measured by WS1 walk family W-1: real-time 3D scenes at 30 fps with continuous interpolation and no drawn holds — phrases separated by repositioning beats (accent beats are large state changes, luma 40–74), secondary motion running on an independent offset cycle, coverage alternating wide/close on one set. Spans 8–121 s; one member is a single-pose full-span loop. Use for long smooth 3D scenes. Trigger keywords: smooth 3D, continuous interpolation, repositioning beats, offset secondary cycle, W-1.",
-   "entry": "/registry/skills/v1/local-smooth-3d-interpolation.json"
+   "entry": "/registry/skills/v1/local-smooth-3d-interpolation.json",
+   "page": "/skills/local-smooth-3d-interpolation/",
+   "profile": "/registry/skills/profiles/local-smooth-3d-interpolation.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-smutbase-census",
    "dir_name": "local-smutbase-census",
    "content_label": "nsfw",
    "description": "Census and dereference one SmutBase collection in two phases: a registry that is only a title/position index, then a per-project dereference that produces the verified record (files with sizes, licence string, downloads) keyed by a UUID copied character-for-character from the live listing href. Screening and tiering are computed locally afterwards, never taken from the source. Use when censusing or dereferencing the SmutBase \"NSFW Blender\" collection, correcting a registry UUID, or preparing a dereferenced record for local screening. Trigger keywords: smutbase, smutba.se, NSFW Blender collection, collection census, project dereference.",
-   "entry": "/registry/skills/v1/local-smutbase-census.json"
+   "entry": "/registry/skills/v1/local-smutbase-census.json",
+   "page": "/skills/local-smutbase-census/",
+   "profile": "/registry/skills/profiles/local-smutbase-census.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-strobe-asset-intake",
    "dir_name": "local-strobe-asset-intake",
    "content_label": "nsfw",
    "description": "Screen third-party models, rigs, and packs for the publishable Strobe game (Track B): inventory a drop in the Strobe trials inbox on primo, read its license in full before any technical inspection, run Blender headless dumps (armatures, meshes, shape keys, actions, textures), and verdict it on the PUBLISHABLE-CLEAN / REFERENCE-ONLY / REJECT / NOT PROCESSED scale into VERDICTS.md, staging only publishable-clean material with attribution. Use when the Owner drops files into the Strobe trials inbox, when screening any third-party asset for Strobe, or when asked what a dropped model/rig/pack actually is and whether it can ship. Trigger keywords: strobe asset intake, strobe trials inbox, third-party asset screening, publishable-clean, asset verdict.",
-   "entry": "/registry/skills/v1/local-strobe-asset-intake.json"
+   "entry": "/registry/skills/v1/local-strobe-asset-intake.json",
+   "page": "/skills/local-strobe-asset-intake/",
+   "profile": "/registry/skills/profiles/local-strobe-asset-intake.json",
+   "category": "nsfw-lane",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-strobe-game",
    "dir_name": "local-strobe-game",
    "content_label": "nsfw",
    "description": "Develop Strobe, NTRanch's adult session game: the one-phone six-app hub (Status, Session, Store, Protocols, Feed, Aftercare), Response x Corruption played to each heroine's learnable frequency across Voice/Gaze/Touch/Rhythm tracks, six-stage arcs and seasons, the Rust+Bevy workspace (strobe-core/-game/-bridge/-tui), the Rust-vs-C# port parity proof, and stories/CHARACTERS.md cast-book authoring. Use when building, tuning, testing, or authoring content for Strobe the game. Distinct from local-strobe-asset-intake (screening third-party assets) and local-strobe-publish (shipping it). Trigger keywords: strobe game, strobe-core, phone hub, Response Corruption, frequency, heroine arc, strobe stories, golden hash, C# parity.",
-   "entry": "/registry/skills/v1/local-strobe-game.json"
+   "entry": "/registry/skills/v1/local-strobe-game.json",
+   "page": "/skills/local-strobe-game/",
+   "profile": "/registry/skills/profiles/local-strobe-game.json",
+   "category": "game-titles",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-strobe-publish",
    "dir_name": "local-strobe-publish",
    "content_label": "nsfw",
    "description": "Prepare Strobe for publication per its PUBLICATION.md: the D4 route Steam first, then EroLabs (Android), then Nutaku phase two, plus the staged itch.io upload as the studio's existing channel. Use when preparing a Strobe store page, build, disclosure, or upload checklist for any of these platforms, or when checking what a platform requires. Preparation and checklists only: actual submissions, uploads, fee payments, and account/tax acts are Owner acts and this skill must never present them as agent-executable. Distinct from local-strobe-game (building the game) and other titles' publish skills, which do not transfer. Trigger keywords: strobe publish, strobe steam, PUBLICATION.md, strobe itch upload, butler strobe, erolabs, nutaku, D4 route.",
-   "entry": "/registry/skills/v1/local-strobe-publish.json"
+   "entry": "/registry/skills/v1/local-strobe-publish.json",
+   "page": "/skills/local-strobe-publish/",
+   "profile": "/registry/skills/profiles/local-strobe-publish.json",
+   "category": "publishing-release",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-torogao-cli",
    "dir_name": "local-torogao-cli",
    "content_label": "nsfw",
    "description": "Drive Torogao through its CLI, MCP and A2A surface: the torogao binary (crates/torogao-cli, server.json registry listing io.github.NTRanch/torogao), the decide-apply-op-log manifest verbs (49 rig verbs, 27 game verbs), torogao-format and torogao-canon-gap work, torogao-edit-broker, render3d rung gates, the mobile Slint/GPUI bake-off, and release version sync. Use when calling torogao as a tool/server, scripting it, checking its tool census, migrating formats, running render3d gates, or cutting a Torogao release. Distinct from local-torogao-editor (the GUI app) and local-animate-a-character (animation construction). Trigger keywords: torogao cli, torogao mcp, server.json, torogao-cli, edit-broker, canon-gap, render3d rung, mobile bake-off, torogao release sync.",
-   "entry": "/registry/skills/v1/local-torogao-cli.json"
+   "entry": "/registry/skills/v1/local-torogao-cli.json",
+   "page": "/skills/local-torogao-cli/",
+   "profile": "/registry/skills/profiles/local-torogao-cli.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-torogao-editor",
    "dir_name": "local-torogao-editor",
    "content_label": "nsfw",
    "description": "Operate the Torogao editor app itself as a user: the 12 Persona areas (Playroom, Creator, Scenes, Effects, Audio, Writer, Video, Tracking, Toolbox, Convert, Tutorials, Settings), Persona stage vs Nerd mode, rig/scene/playroom workflows, and the editor command skeleton. Use when opening, driving, touring, or teaching Torogao the application, when a lane must use the editor UI rather than author animation through code, or when checking what an area does. Distinct from local-animate-a-character (which owns animation construction routes and gates) and local-torogao-cli (the CLI/MCP surface). Trigger keywords: torogao editor, Persona stage, Nerd mode, Playroom, Creator area, torogao-app, area previews, --persona-audit.",
-   "entry": "/registry/skills/v1/local-torogao-editor.json"
+   "entry": "/registry/skills/v1/local-torogao-editor.json",
+   "page": "/skills/local-torogao-editor/",
+   "profile": "/registry/skills/profiles/local-torogao-editor.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-torori-catalogue",
    "dir_name": "local-torori-catalogue",
    "content_label": "nsfw",
-   "description": "Operate torori's catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: the 114-entry catalogue and its governed status state machine (torori_catalogue_search / _get / _stats / _transition), GAP5 trigger pair validation — validate a trigger pair against rules R1–R7 and battery V1–V8 with torori_pair_validate — cue-bundle ingest from neemu (torori_bundle_validate / _ingest / _list — quarantine-copy, validate, promote, idempotent on content hash), deterministic DSP SFX rendering (torori_sfx_render, BIT-EXACT instruments), and Route C comp assembly under the §4.3 numeric ship gate (torori_comp_assemble, NO-SHIP semantics). Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through its statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.",
-   "entry": "/registry/skills/v1/local-torori-catalogue.json"
+   "description": "Operate torori's catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: 114-entry catalogue, governed status state machine (torori_catalogue_search / _get / _stats / _transition), GAP5 trigger pair validation against rules R1–R7 and battery V1–V8 with torori_pair_validate, cue-bundle ingest from neemu (torori_bundle_validate / _ingest / _list — quarantine-copy, validate, promote, idempotent on hash), deterministic DSP SFX rendering (torori_sfx_render, BIT-EXACT instruments), and Route C comp assembly under §4.3 ship gate (torori_comp_assemble, NO-SHIP semantics). Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.",
+   "entry": "/registry/skills/v1/local-torori-catalogue.json",
+   "page": "/skills/local-torori-catalogue/",
+   "profile": "/registry/skills/profiles/local-torori-catalogue.json",
+   "category": "corpus-research",
+   "audit": "unaudited",
+   "demo": true
   },
   {
    "name": "local-tweened-panel-motion",
    "dir_name": "local-tweened-panel-motion",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the tweened panel motion grammar measured by WS1 family B1-4: continuously interpolated (tweened) foreground motion in a fixed composition, running under an independently timed graphic layer — panel state changes, recurring state icons, full-frame exposure/dim layers, blackouts — that carries the beats. Warm figure ramps mix soft modeling with dark boundaries. Use when authoring or reviewing a piece whose foreground tweens while its graphic layer changes state on its own clock. Trigger keywords: tweened panel motion, panel layer, exposure layer, graphic beats over motion, shared clock triptych, B1-4.",
-   "entry": "/registry/skills/v1/local-tweened-panel-motion.json"
+   "entry": "/registry/skills/v1/local-tweened-panel-motion.json",
+   "page": "/skills/local-tweened-panel-motion/",
+   "profile": "/registry/skills/profiles/local-tweened-panel-motion.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-tweened-puppet-loops",
    "dir_name": "local-tweened-puppet-loops",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the tweened puppet-loop grammar admitted at the stage-3 walk (2026-11-23) as family N-3: silent short loops (0.9–8.0 s) of rigged 2D puppet pieces — full-body sway, blink/breath rig cycles — all tweened, every frame unique, no holds, no measured period (the rig cycles, the record shows no autocorrelation period). Use for Live2D-style rig loops and the 2D puppet route. Trigger keywords: puppet loop, Live2D loop, rig cycle, tweened loop, N-3.",
-   "entry": "/registry/skills/v1/local-tweened-puppet-loops.json"
+   "entry": "/registry/skills/v1/local-tweened-puppet-loops.json",
+   "page": "/skills/local-tweened-puppet-loops/",
+   "profile": "/registry/skills/profiles/local-tweened-puppet-loops.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-two-body-verdict",
    "dir_name": "local-two-body-verdict",
    "content_label": "nsfw",
    "description": "Judge a two-body (two-character) scene the estate way: contact is a declared relation between named anchors on two rigs — authored, frozen, and evaluated like a clip — never emergent collision physics. A bounded corrector solves toward the declared relations (root offsets → G-4 IK limbs → G-4 look-at head/neck), contact events couple into G-2 state parameters as reaction, and the verdict pack is judged by 17 criteria in three classes (instrument gates / performance measurements / finished-form eye gates) with planted controls in the same run. Use when building, checking, or preparing a verdict pack for any scene where two rigs touch, lean, grip, or nearly touch. Trigger keywords: two-body, contact set, anchors, interpenetration, verdict pack, G-9, grip, ear-lean, reaction coupling, TS-1, planted controls.",
-   "entry": "/registry/skills/v1/local-two-body-verdict.json"
+   "entry": "/registry/skills/v1/local-two-body-verdict.json",
+   "page": "/skills/local-two-body-verdict/",
+   "profile": "/registry/skills/profiles/local-two-body-verdict.json",
+   "category": "measurement-gates",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-voice-pipeline",
    "dir_name": "local-voice-pipeline",
    "content_label": "nsfw",
    "description": "Build and admit a cast member's voice end to end: author the direction from canon (VOICE-SPECS entry, or a pack-carried brief where no entry exists), generate the lock pack (Qwen3-TTS VoiceDesign primary + ZONOS3-Mini clone set), assemble the hash-verified ear-pass pack, take the Owner's ear admission, and ingest a field-strict voice-record/1 record into the torori registry under the admission law Designed < Anchored < EarAdmitted — with provisional flags carried everywhere and any swap treated as a fresh admission (Aria discipline). Use when building a voice pack, running an ear pass, admitting or swapping a voice, or ingesting voice records into torori. Trigger keywords: voice pack, ear pass, voice-record/1, voice ingest, EarAdmitted, Anchored, Designed, provisional voice, voice lock, torori voice registry.",
-   "entry": "/registry/skills/v1/local-voice-pipeline.json"
+   "entry": "/registry/skills/v1/local-voice-pipeline.json",
+   "page": "/skills/local-voice-pipeline/",
+   "profile": "/registry/skills/profiles/local-voice-pipeline.json",
+   "category": "media-generation",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-voiced-long-form-scenes",
    "dir_name": "local-voiced-long-form-scenes",
    "content_label": "nsfw-pure",
    "description": "Author original animation in the voiced long-form scene grammar measured by WS1 family B2-3: narrative scenes of 41–109 s that do not cycle, built on stepped (held-cel) cadence inside a continuous picture span, with full AAC tracks — detected voiced spans plus a dense spectral-flux onset field written as a neemu cue sheet (onset, frame, decay proxy, spectral class, centroid, flatness). Use when authoring or reviewing a minute-scale voiced scene. Trigger keywords: long-form scene, voiced spans, neemu cue sheet, narrative scene, onset field, B2-3.",
-   "entry": "/registry/skills/v1/local-voiced-long-form-scenes.json"
+   "entry": "/registry/skills/v1/local-voiced-long-form-scenes.json",
+   "page": "/skills/local-voiced-long-form-scenes/",
+   "profile": "/registry/skills/profiles/local-voiced-long-form-scenes.json",
+   "category": "animation-grammar",
+   "audit": "unaudited",
+   "demo": false
   },
   {
    "name": "local-wan-native-parity",
    "dir_name": "local-wan-native-parity",
    "content_label": "nsfw",
    "description": "Iterate Wan native parity in torogao: hypothesis-lane discipline against the ComfyUI/Diffusers oracle — one hypothesis per lane, both sides' data extracted two independent ways, planted-perturbation controls, and verdict discipline where a confirmed delta is not a confirmed cause. Use when running or commissioning a Wan parity hypothesis lane, when comparing the native route against the oracle, or when reading the parity state of record. Trigger keywords: Wan native parity, parity hypothesis lane, LANE-I, sigma sequence divergence, H8 eliminated as cause, H9 first-step prediction resumption point, oracle comparison, frame-80 retention.",
-   "entry": "/registry/skills/v1/local-wan-native-parity.json"
+   "entry": "/registry/skills/v1/local-wan-native-parity.json",
+   "page": "/skills/local-wan-native-parity/",
+   "profile": "/registry/skills/profiles/local-wan-native-parity.json",
+   "category": "game-engines-makers",
+   "audit": "unaudited",
+   "demo": false
   }
  ]
 }

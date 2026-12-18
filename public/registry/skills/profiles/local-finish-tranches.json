@@ -1,0 +1,67 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "(a) Lightmap UV — append-only TEXCOORD_2",
+   "(b) AO bake — Cycles, control first, cross-checked",
+   "(c) Hair audit — per girl, against her own keeper (D-H1 pattern).",
+   "(d) Toon integration check",
+   "(e) Rig preservation — accessor byte-identity",
+   "Verdict pack (rule 9, throughout)",
+   "Cast-derivation template. Transfers unchanged to every girl: the island-rule TEXCOORD_2 authoring, the validated Cycles bake settings + its planted control, the flood-fill…",
+   "Sources of record. ~/workspace/finish-programme-20261201/PROGRAMME.md (gate set, pilot order, the TEXCOORD_2 amendment) + PRIMA-RECORD.md (all measurements cited above, tooling…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "fec6e4198e99d4045875d98b1b9640e7e264ed593991e8884afc701727f3a71b",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+ }
+}

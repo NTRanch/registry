@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Hold the figure and the render register constant across the set — that constancy is the set's identity; it is verified by eye (D-1410 thumbnail recognizability), not by timing…",
+   "Assign each piece a construction type from the menu; do not blend types inside a piece.",
+   "Do not impose a house cadence across animators: the corpus proves a set coheres without one.",
+   "Audio per piece in neemu cue form (corpus: AAC 48 kHz, 43–70 onsets, f0 medians 203–279 Hz, short voiced phrases)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "5fddcef39feb3c646c9926666e7ee982166a4895c846d2b37d037fa39c1b4cd6",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; the figure is a provenance fact, never an authoring asset.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

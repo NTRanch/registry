@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-netorare - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-netorare</h1>
+<ul class="tags"><li><a href="/skills/category/mcp-fleet/">MCP servers</a></li></ul>
+<p>Route model-alignment work on the NTRanch NSFW fleet through netorare, its model-alignment MCP front desk: netorare_info, fleet_census, model_census, and alignment_plan are live; since the tracks…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version e36a1d5d762d, 9340 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Route model-alignment work on the NTRanch NSFW fleet through netorare, its model-alignment MCP front desk: netorare_info, fleet_census, model_census, and alignment_plan are live; since the tracks build (0.3.0), abliteration_run, finetune_run, and lora_train are live as gated jobs, and NR-GATED is the typed refusal a named gate returns when it fails. Use when you need to check a model for alignment, census the fleet&#x27;s models, plan an abliteration / fine-tune / LoRA operation, or state the law a run would run under — above all the GGUF intake gate (gguf-radar before first load; the poisoned 2026-11 repos hard-excluded). This skill routes and states law; it does not authorize runs. Trigger keywords: netorare, check a model for alignment, fleet_census, model_census, alignment_plan, NR-GATED, GGUF intake gate, abliteration, LoRA training.</p>
+<h2>When to use it</h2>
+<p>Use when you need to check a model for alignment, census the fleet&#x27;s models, plan an abliteration / fine-tune / LoRA operation, or state the law a run would run under — above all the GGUF intake gate (gguf-radar before first load; the poisoned 2026-11 repos hard-excluded). This skill routes and states law; it does not authorize runs. Trigger keywords: netorare, check a model for alignment, fleet_census, model_census, alignment_plan, NR-GATED, GGUF intake gate, abliteration, LoRA training.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>GGUF intake gate — before first load, no exceptions.</li>
+<li>Census is never clearance. model_census reports a model&#x27;s GGUF intake state as data; presence on disk is never clearance, and the census loads nothing.</li>
+<li>Primo-local runs only. Abliteration, fine-tuning, and training runs execute on the estate workstation only. No external APIs.</li>
+<li>Provenance before usable. Every output artefact records its full lineage — base hash, method, parameters, output hash — before it is usable.</li>
+<li>Rose serves; netorare aligns. Serving stays with rose, the estate&#x27;s serving route of record.</li>
+<li>NSFW-side only. Netorare is an NTRanch server. Nothing here crosses to the SFW side.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-netorare.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (53 KB)</summary>
+<img src="/registry/skills/demos/local-netorare.gif" alt="Terminal recording. A two-line dataset frozen into a manifest, changed, and then refused by the verifier." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">A two-line dataset frozen into a manifest, changed, and then refused by the verifier. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, adaptation-basis-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>e36a1d5d762d9859297403be1b9b16aa4bed13683a5ee4027835f69a759a78c4</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-netorare.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

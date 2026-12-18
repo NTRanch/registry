@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. One stage parameter drives the scene. The companion skill's faces (local-nsfw-face-states §§1–3) are staged on PROFILES.md's shared scale — S0 composed · S1 warming · S2…",
+   "2. The operational surface. The full surface lives in references/VOCALIZATION-STAGING.md: stage definitions with their rig beats; the stage→sound coverage map over the vox."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "f54dac834b2da01c0d54b1c537ad5ead49c9babf0bde4dafc202013c875f0e8a",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

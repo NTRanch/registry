@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "publishing-release",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Documented adult (18+) cast — CHARACTERS.md is the evidence base; keep it current.",
+   "Complete, truthful content disclosure, including AI use.",
+   "Store art reviewed too: gameplay screenshots only on Steam, no explicit covers anywhere.",
+   "Payment-processor limits are the practical floor everywhere: no non-consensual, incest/pseudo-incest, bestiality, rape/coercion, trafficking, voyeur/hidden-cam, or…",
+   "Identity, tax, and banking readiness precede revenue on every route — none can be improvised at launch.",
+   "Regional law is the developer's problem: withhold the title from territories where its sale would be unlawful."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ce9723be365cfa17689e002c7c630ac790c98cfe9da6e220fd085f31a69acac2",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Publishes to a live store or registry. Recording it would mean a real release."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-voice-direction",
+ "dir_name": "local-nsfw-voice-direction",
+ "home": "custom-skills",
+ "description": "Direct an NSFW scene's voice performance instead of assembling it: write the performance sheet from the scene's S0–S4 stage arc (per-segment level targets and dynamic-range bands, crest placement, floor discipline), verify the generation seat before any take (model snapshot present and hashed, runtime importable, output seat exists, pins recorded), run directed continuous takes on estate-local voice routes under the locked voice of record, and accept or re-take by measured per-second RMS against the sheet — never by ear alone and never by gain-riding. Trigger when a scene needs performed vox rather than catalogue stems, when an arc measures flat, when staging continuous takes after a sound-design sheet, or when the request is vague — \"make her sound more into it\", \"the audio feels flat\", \"record the scene's voice\".",
+ "version": "e55239b4ae5a",
+ "content_sha256": "e55239b4ae5a40b16ad192582fecfb88b84ad7fba5039be3d846dff465bdf25d",
+ "content_bytes": 6550,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-18 under Pax ruling 4 of 2026-12-17 — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

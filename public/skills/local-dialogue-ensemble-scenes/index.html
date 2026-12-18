@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-dialogue-ensemble-scenes - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-dialogue-ensemble-scenes</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the dialogue-ensemble grammar measured by WS1 walk family W-6: 3D ensemble scenes where a shared framing is held and speech beats are carried by head turns, expression…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 74ae5c8ca17e, 6615 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the dialogue-ensemble grammar measured by WS1 walk family W-6: 3D ensemble scenes where a shared framing is held and speech beats are carried by head turns, expression swaps, and reaction timing across the lineup — body motion stays small, in-scene text cards appear as physical props, and both measured scenes close near-seamlessly (seam MAE 0.193 and 1.575). Use for dialogue-led ensemble scenes that must loop. Trigger keywords: dialogue ensemble, reaction timing, expression swap, text cards, ensemble loop, W-6.</p>
+<h2>When to use it</h2>
+<p>Use for dialogue-led ensemble scenes that must loop. Trigger keywords: dialogue ensemble, reaction timing, expression swap, text cards, ensemble loop, W-6.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Stage the lineup: one shared framing, all speakers in frame, arranged so a head turn reads across the group.</li>
+<li>Score speech as reactions: each line is a beat chain — speaker&#x27;s head/expression move, then reactions ripple across the lineup with timed offsets.</li>
+<li>Keep bodies small: below reaction scale, bodies stay; reserve one full-size event per long scene at most (corpus: one, at 74.6 s of 83.1 s).</li>
+<li>Close the loop: the final beat returns the lineup to the opening arrangement; a short closing park (≤ ~0.55 s) at the seam is the measured shape.</li>
+<li>Text cards as props: any in-scene text is a physical object in the set, authored, English.</li>
+<li>Sound: voiced phrases at speech lengths (0.2–2.0 s); cue field in neemu form; no stem claims.</li>
+<li>Freeze and double-render; verify the seam across two iterations (D-1397).</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Clean-room: measured grammar and method only; no dialogue content, cast designs, or sets reproduced.</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>74ae5c8ca17e982867de1539341c8179e3b8c739570119b83b1b7275d5d0c3cd</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-dialogue-ensemble-scenes.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

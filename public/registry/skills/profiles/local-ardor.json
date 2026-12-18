@@ -1,0 +1,76 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Inspect first. Census the project's existing assets and the target surface's technical frame — formats, size budgets, rig and texture constraints — before producing anything.",
+   "Lock the technical frame. Formats, budgets, and naming are fixed in writing before production; a change to any of them re-opens step 1.",
+   "Asset manifest. Every planned asset gets a manifest entry in assets/asset-manifest.json before it is produced.",
+   "Hero target first. Produce ONE hero asset to full standard and get it approved before producing its family. Families are never produced ahead of their hero.",
+   "Deterministic normalisation. Family members are normalised by scripted, re-runnable transforms — same input, same output — never by hand-tweaks that exist only in a session.",
+   "Scripted QA gate. Run scripts/asset_report.py project_dir (stdlib only; it reads project_dir/assets/asset-manifest.json, or a manifest path given directly)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "949b4324d1e8a4c8e80a705e8298f82ddd02fdf9eddc96810d13636939437455",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Attribution: the six-step structure is adapted from gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, HEAD 38c4a026), skills/disciplines/create-game-assets/SKILL.md; all…",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 3,
+    "at": "SKILL.md:61",
+    "text": "`./target/release/ardor [--home <dir>]` (Rust pin in"
+   },
+   "credentials": {
+    "found": true,
+    "count": 8,
+    "at": "SKILL.md:11",
+    "text": "release handoff to 47 channels, and channel credential references. Use for"
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 5,
+   "fail": 4,
+   "skip": 2,
+   "failed": [
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-ardor.gif",
+  "poster": "local-ardor.webp",
+  "bytes": 31446,
+  "sha256": "df4093a284179a2381e5191eabffaf5952d7bc260deed5ae474989dd15b9606b",
+  "seconds": 6.5,
+  "recorded": "2026-12-17",
+  "caption": "A new adult project refused because it declares no age gate, then accepted once it does.",
+  "network": false
+ }
+}

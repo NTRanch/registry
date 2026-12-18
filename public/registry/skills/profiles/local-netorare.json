@@ -1,0 +1,72 @@
+{
+ "category": {
+  "primary": "mcp-fleet",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "GGUF intake gate — before first load, no exceptions.",
+   "Census is never clearance. model_census reports a model's GGUF intake state as data; presence on disk is never clearance, and the census loads nothing.",
+   "Primo-local runs only. Abliteration, fine-tuning, and training runs execute on the estate workstation only. No external APIs.",
+   "Provenance before usable. Every output artefact records its full lineage — base hash, method, parameters, output hash — before it is usable.",
+   "Rose serves; netorare aligns. Serving stays with rose, the estate's serving route of record.",
+   "NSFW-side only. Netorare is an NTRanch server. Nothing here crosses to the SFW side."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "e36a1d5d762d9859297403be1b9b16aa4bed13683a5ee4027835f69a759a78c4",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-netorare.gif",
+  "poster": "local-netorare.webp",
+  "bytes": 53652,
+  "sha256": "f00af5b0ad453b3199d867aa8df9ad308db410e6abea063acef8a82b30961c93",
+  "seconds": 8.8,
+  "recorded": "2026-12-17",
+  "caption": "A two-line dataset frozen into a manifest, changed, and then refused by the verifier.",
+  "network": false
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "T0 — Walk the eleven axes. Selection method / stamping rules: every axis value carries its evidence or the word assumed — an unstamped assumed cell is a defect (the current slate…",
+   "T0–T9 — Studio template (apply to produce a PHORGE-PLAN)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "c621ce0a5b0fc1c0928368da964c470d8e5fff198088e9f7db12e6b008a9bcbf",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 6,
+   "fail": 4,
+   "skip": 1,
+   "failed": [
+    "attribution-present",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

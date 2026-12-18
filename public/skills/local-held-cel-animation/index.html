@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-held-cel-animation - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-held-cel-animation</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the held-cel grammar measured by WS1 family B2-4: at scene scale (17.8–48.0 s) the hold is the default state and motion is the interruption — 127–243 measured hold runs…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version ab1ce1b7c7e2, 6486 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the held-cel grammar measured by WS1 family B2-4: at scene scale (17.8–48.0 s) the hold is the default state and motion is the interruption — 127–243 measured hold runs per piece at the ≤0.20/255 stillness threshold, exact-repeat shares up to ~11%, long holds of 36–65 frames at act boundaries. Mostly silent; the one sounded member&#x27;s onsets are not cycle-locked. Use when authoring economical long-form drawn animation. Trigger keywords: held cel, hold economy, hold runs, limited animation, B2-4.</p>
+<h2>When to use it</h2>
+<p>Use when authoring economical long-form drawn animation. Trigger keywords: held cel, hold economy, hold runs, limited animation, B2-4.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Budget the motion. Decide the hold-run target first (family density: roughly 4–9 runs per second of span at the stillness threshold — 127–243 runs over 18–48 s).</li>
+<li>Draw poses to be held. Each keypose must survive a 36–65 frame park at act boundaries; compose holds as finished frames, not as in-between leftovers.</li>
+<li>Choose the hold shape per passage: parked holds (long runs, exact or near repeats) or phased micro-holds (short runs riding a slow local cycle, family reference 6 frames).</li>
+<li>Place the principal beat sparsely — the corpus&#x27;s largest incoming changes are single events (luma 20.959, 6.685, 33.188); the beat reads because the field is still.</li>
+<li>Camera locked (or ≤ 1 px drift); reframing spends motion budget like any other event.</li>
+<li>Sound, if any, is commentary: discrete onsets in neemu cue form, deliberately not locked to the visual cycle; silence is the family default (two of three).</li>
+<li>Freeze the spec and double-render.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Clean-room: measured grammar and method only.</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>ab1ce1b7c7e2ace94a5ff594275bb6324fd7b84e60570f7125cf7026f4f6dfd5</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-held-cel-animation.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

@@ -2,15 +2,20 @@
  "name": "local-ache",
  "dir_name": "local-ache",
  "home": "custom-skills",
- "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind one gated tool surface of 16 tools. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), when configuring the server (ACHE_MCP_CONFIG, the 42 TOML options), when building or testing it, or whenever its safety contract is in question: master-off by default, the pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and the heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.",
- "version": "8338a91c44c8",
- "content_sha256": "8338a91c44c852cabde1afff57410b928db26396391181682e8a1b61ebe12429",
- "content_bytes": 31376,
+ "description": "Operate or develop ache, NTRanch's unified haptics MCP server: Lovense local, embedded Buttplug, opt-in Lovense Server API and XToys webhook routes, and TCode devices behind a gated 16-tool surface. Use when calling ache's tools (lovense_status, lovense_arm, lovense_function, lovense_pattern, lovense_preset, lovense_stop, ache_devices, ache_program_*, ache_score_start, ache_pairing), configuring the server (ACHE_MCP_CONFIG, 42 TOML options), building or testing it, or when its safety contract is in question: master-off by default, pure decide() gate, over-ceiling refusal (never clamping), synchronous stop, and heartbeat watchdog. Trigger keywords: ache, haptics MCP, lovense_arm, decide() gate, intensity ceiling, over_ceiling, send_stop_strict, Buttplug, XToys webhook, TCode, ache.rumble/v1, ache.game/v1, game event haptics, character haptic profiles, threshold_stop, ACHE_SERVER, ACHE_COMPANION_ASSETS, census a new haptics device, device onboarding, Class E marking, XToys bring-up.",
+ "version": "974059b64088",
+ "content_sha256": "974059b640885f4d5da0873cc0bceac051845f914f1deadd88368a81edaacf9c",
+ "content_bytes": 31333,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "8338a91c44c8",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Finish the composition first — a complete drawing that can carry the whole span unaided. This is the family's real cost centre; budget for it.",
+   "Decompose into cycle layers: breathing, hair, cloth, blink — each an independent small-amplitude cycle with its own period (corpus reference ~1.1 s for the principal cycle)…",
+   "Amplitude discipline: keep every cycle small enough that the accent-beat series stays whisper-scale (≤ ~4 luma over a long span; ≤ ~9 in a short piece's closing passage).",
+   "Build, don't cut: intensity accumulates by cycle amplitude/frequency drift over the span (the long member's slow build), never by re-posing.",
+   "Optional slow push-in as a layer scale tween on short pieces.",
+   "Declare the endpoint: near-return one-shot, hard stop, or a deliberately phase-closed loop.",
+   "Freeze the spec (drawing + cycle layers) and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "10c26314606739b8abe9b3d8ebe62a32a9022cbc8fea941130727b6510ad7aa9",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source drawings reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

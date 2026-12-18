@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [
+   "media-generation"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Study the corpus — corroborated subset only (§2).",
+   "Author estate-original text (§1 law): session script structured per T6; hidden set per T4.",
+   "Voice via torori — locked reference performance per heroine (Aria discipline); a reference swap is a re-approval.",
+   "Assemble layers per T3, stems kept separate for T8.",
+   "Encode the hidden layer with T1/T2 via converter (a) — landed (§5; subliminal-encode/1 in crates/torogao-cli/src/subliminal.rs, present at origin/main e8a7847d, 2026-12-01).",
+   "Verify with T11 null-calibrated decode (§3). Ship only with the Addition D provenance manifest (§4)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ec298f7100ebf7126c215f760b4d8d7f39b3b97f3631a9cb72a06cae2d472eb7",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 7,
+   "fail": 3,
+   "skip": 1,
+   "failed": [
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

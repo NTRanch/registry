@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [
+   "mesh-3d-pipeline"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "A tap/verdict given before the Owner has viewed the frames is not an admission.",
+   "A stopped admission leaves main untouched — verify before re-dispatch: after the stop, MoonDeep main was verified still at the pin (075722af…) before anything else proceeded.",
+   "Admission of record = a fresh verdict, after viewing, on a fresh presentation (14:40 PT: \"they look the exact same\" → admit tap).",
+   "Only then merge: re-verify live main == the pin immediately before the merge (clean descendant merge, force: false), merge commit with the branch tree unchanged, read-back…",
+   "Post-merge smoke on a fresh worktree at the merge commit: consumer suite at baseline, level tests, level_dump 9/9 PASS, twin-run byte-identical, plan digest and record freeze as…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "55161107e9ba951539b58142c468a8386f4cec94d3e1da2c04edaaff96f793cd",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:57",
+    "text": "record header; verify the pin live twice (connector API and `git fetch` in"
+   },
+   "shell": {
+    "found": true,
+    "count": 4,
+    "at": "SKILL.md:57",
+    "text": "record header; verify the pin live twice (connector API and `git fetch` in"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 6,
+   "fail": 3,
+   "skip": 2,
+   "failed": [
+    "adaptation-basis-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

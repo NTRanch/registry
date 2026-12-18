@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Compose the single frame. Build the full composition at pixel scale: field, boundary clusters, figure placement, and any interface frame, all present from frame 0.",
+   "Fix the value system. Discrete ramps only (stepped shades, no gradients); dark boundaries at the family's register (median 3–6 px dark runs at the lane's measure).",
+   "Set the idle clock. One short local cycle (family range 5–16 f) for the element that must stay alive. Everything not on the idle clock is held.",
+   "Write the stage score. List the state changes in order with their times: panel phases, overlay cues, door/state bookends, reveals.",
+   "Offset independent tracks. Where several elements react, stagger their beats (2528513 offsets reactions across the lineup) instead of firing them together.",
+   "End by state return. Close on a reprise of an earlier state (exact, near, or partial — declare which), or on a held terminal exposure. Do not force a seamless tile.",
+   "Freeze the scene spec (D-1397) and double-render."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "10077e7ff6dc0886b609c630b726382b0ab19f6a0fd352185acdc16ab56a13df",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source frames, sprites, or layouts reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

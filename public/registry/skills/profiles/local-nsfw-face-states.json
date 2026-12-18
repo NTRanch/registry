@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Write the state spec first — target bands on all eight channels, from references/FACE-STATES.md, adjusted per character only where identity demands it.",
+   "Pick the recipe — references/RECIPES.md (base stack, edge recipe, gone stack, per-state deltas and negatives).",
+   "Roll a seed series (6–12 candidates per face), one recipe variable changed per round, never two.",
+   "Measure every candidate and select by spec, not by vibe — companion skill local-face-state-measurement. Name the runner-up and the condition under which it becomes the swap.",
+   "Log the keeper — seed, recipe id, LoRA stack + weights, measured channel values, file hash. A face without a log entry cannot be reproduced and is not a keeper yet.",
+   "Set check — if the face joins a set, run Law 6 differentiation + the display-size read before presenting."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "fad7744540a59375945b0e668eb2d687af3d2bf13ad4d58bd9cb872aea8b2bdb",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 1,
+   "fail": 8,
+   "skip": 2,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "licence-matches-record",
+    "adaptation-basis-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

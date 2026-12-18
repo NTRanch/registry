@@ -3,14 +3,19 @@
  "dir_name": "local-remake-a-game",
  "home": "custom-skills",
  "description": "Run one D-1563 rebuild: take an NTRanch game — an original jam title or a Lane D study target — to native Linux + Android, Rust, English, with systems/play parity against its oracle. Covers population sort and rung verification, the R0 consolidation audit, spec assembly under the grade vocabulary, the D-1560 translation inventory, parity-checklist + obligations-ledger construction, the S4/S5 build anatomy and Android route, the G1–G10 gate set with the planted-error control protocol, and the lessons close-out that feeds skills and MCP tooling. Doctrine lives in the programme PIPELINE.md; this skill is the procedure. Use when starting, staging, or gating a D-1563 rebuild run; writing a wave brief; consolidating an S5-lineage title; or closing out a rebuilt title. Trigger keywords: remake a game, D-1563 run, wave brief, rebuild pipeline, parity checklist, obligations ledger.",
- "version": "0f8be3405d76",
- "content_sha256": "0f8be3405d762f308b2750612bc29efc6b841628948952fe7422da58ca65da0c",
- "content_bytes": 18043,
+ "version": "9f06dd696512",
+ "content_sha256": "9f06dd696512a127df4ea49a19d85325272408b7dacb4927cd619cd65fba477d",
+ "content_bytes": 18065,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "0f8be3405d76",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

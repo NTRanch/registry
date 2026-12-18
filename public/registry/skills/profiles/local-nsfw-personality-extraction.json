@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Step-0 identity lock — the governing reference governs canon; the Owner's eye on recognizability is the gate, not a metric.",
+   "Ledger rule — no field without status + (for EVIDENCED) a source/quote pointer; a field that cannot cite is PROPOSED or NO-DATA, never quietly upgraded.",
+   "Evidence-class honesty — text-only and prose-derived fields are labelled with their class and their known failure modes (§5).",
+   "Age law — \"mature\" = early-20s adult portrayal; a character who reads young is held out of the adult pipeline pending an age-up redesign passing the Owner's eye (§3 determinations…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "a148e3dca55db6d2c2b4a5986bcd32000c451f9057110d3f2b4bfdd7ac2d080d",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 6,
+   "fail": 4,
+   "skip": 1,
+   "failed": [
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+ }
+}

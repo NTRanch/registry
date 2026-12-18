@@ -2,15 +2,20 @@
  "name": "local-boudoir-templates",
  "dir_name": "local-boudoir-templates",
  "home": "custom-skills",
- "description": "Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the estate's NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and validate_all gates, planted refusal controls, and Bloch labels from boudoir's closed label set. Use when a templatable thing from an NSFW workflow needs a home, when adding a family or kind to boudoir, when enrolling a structure or instance document, or when checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.",
- "version": "31f6193d948a",
- "content_sha256": "31f6193d948a8d135c96fdabdcc8528bc760dcfd822df2885af3ededd5a3498c",
- "content_bytes": 21051,
+ "description": "Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and validate_all gates, planted refusal controls, and Bloch labels from the closed label set. Use when a thing from an NSFW workflow needs a home, adding a family or kind to boudoir, enrolling a structure or instance document, or checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.",
+ "version": "60a7b596f698",
+ "content_sha256": "60a7b596f698532ba4ade9e48fcc66d19879fa3a7c9907b342c6ba6dd627b52a",
+ "content_bytes": 19749,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "31f6193d948a",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

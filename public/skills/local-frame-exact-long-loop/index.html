@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-frame-exact-long-loop - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-frame-exact-long-loop</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the frame-exact long-loop construction measured by WS1 walk family W-5: a multi-beat 3D scene of 56.7 s whose terminal state returns to its opening state at seam MAE…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version f2de74360918, 7131 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the frame-exact long-loop construction measured by WS1 walk family W-5: a multi-beat 3D scene of 56.7 s whose terminal state returns to its opening state at seam MAE 0.003 — frame-exact at measurement precision — with six full-size accent beats inside the loop. Codified from a single closing exemplar; its same-hand sibling does not close and is the control. Use when a long scene must loop invisibly. Trigger keywords: frame-exact loop, long loop, seam MAE, loop construction, W-5.</p>
+<h2>When to use it</h2>
+<p>Use when a long scene must loop invisibly. Trigger keywords: frame-exact loop, long loop, seam MAE, loop construction, W-5.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Author the loop as a cycle from frame 0: in the scene spec (D-1397), the terminal state is the opening state — same configuration, same phase for every secondary cycle.</li>
+<li>Block the arc as returning phrases: accent beats are excursions; each phrase&#x27;s exit configuration is the next phrase&#x27;s entry, and the final phrase&#x27;s exit is the opening…</li>
+<li>Give the span an internal long cycle (corpus reference ~6 s) so sub-phrases breathe at loop scale.</li>
+<li>No seam devices: no fade, dip, or cut at the boundary; if the render needs one, the construction has failed.</li>
+<li>Verify at the measure: decode first and last states; seam MAE on the 96 px gray raster must land at measurement precision (target ≤ 0.01; corpus 0.003), and the endpoint must be…</li>
+<li>Audio separately: score the track as a one-shot field unless an audio loop is separately constructed and measured.</li>
+<li>Freeze and double-render — for a loop, render two consecutive iterations and verify the seam inside the render, not just the spec.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>5 passed, 5 failed, 1 could not be judged. Failed: source-named, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Clean-room: measured grammar and method only.</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>f2de74360918278501b21e1d891421048051216578b7e3f094b185521a7bc169</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-frame-exact-long-loop.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

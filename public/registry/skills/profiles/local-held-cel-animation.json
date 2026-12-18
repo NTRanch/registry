@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Budget the motion. Decide the hold-run target first (family density: roughly 4–9 runs per second of span at the stillness threshold — 127–243 runs over 18–48 s).",
+   "Draw poses to be held. Each keypose must survive a 36–65 frame park at act boundaries; compose holds as finished frames, not as in-between leftovers.",
+   "Choose the hold shape per passage: parked holds (long runs, exact or near repeats) or phased micro-holds (short runs riding a slow local cycle, family reference 6 frames).",
+   "Place the principal beat sparsely — the corpus's largest incoming changes are single events (luma 20.959, 6.685, 33.188); the beat reads because the field is still.",
+   "Camera locked (or ≤ 1 px drift); reframing spends motion budget like any other event.",
+   "Sound, if any, is commentary: discrete onsets in neemu cue form, deliberately not locked to the visual cycle; silence is the family default (two of three).",
+   "Freeze the spec and double-render."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ab1ce1b7c7e2ace94a5ff594275bb6324fd7b84e60570f7125cf7026f4f6dfd5",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

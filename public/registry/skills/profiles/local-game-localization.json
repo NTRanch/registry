@@ -1,0 +1,71 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Extract the full inventory exactly as in B step 1, carrier tags on, templates stored in their {0} form as extracted.",
+   "Lock the glossary (§3.1) before drafting.",
+   "Translate (local draft + human review, §3.2).",
+   "Ship as a pre-populated XUnity translation file via loc_pack_xunity (§3.3), live MT disabled or local-only so unmatched strings surface visibly instead of being silently…",
+   "Font handling pointed at the game's own dynamic SDF; verify in-game.",
+   "Image carriers handled statically by override, never reinjection: ResourceRedirector texture override for the logo class — no .assets rewrite.",
+   "QA playthrough + workbook fix loop (§4)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4d92e33e40d87567dcd3b2f2b9fde000e7828fec5fc29f86ccdb1c6847823c8b",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 4,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-game-localization.gif",
+  "poster": "local-game-localization.webp",
+  "bytes": 9390,
+  "sha256": "bc79a88ea0f122d1360f4b99600dd4aaba447dcbc37cc37ec042ea6cb70e252f",
+  "seconds": 4.1,
+  "recorded": "2026-12-17",
+  "caption": "A localisation workspace opened on a tiny made-up game.",
+  "network": false
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Attribution accuracy — the speaker-attribution mechanism is validated on planted controls before its output is trusted (the mechanism is one of the four SFW-crossable extracts…",
+   "Register evidence — a character's register (formality, verbal tics, address forms) traces to their script corpus or ledger; invented register is the P2 hallucination failure…",
+   "English production law (D-472) — all shipped text English, UI strings idiomatic (\"Start\"/\"Continue\"); foreign text in studied games is RE material, never shipped.",
+   "Voice gate — per-character synthetic English voices, locked reference, versioned; swap = re-approval; the Owner's ear admits."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "9e5e17826d7430083e28e24a483f995ee0fcc33c3316fa96f391b60c3ab0fe61",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

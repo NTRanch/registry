@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-reframe",
+ "dir_name": "local-nsfw-reframe",
+ "home": "custom-skills",
+ "description": "Translate plain-language direction for an NSFW build into the estate's expert vocabulary, then rewrite the direction in those terms: start from the operator's own words and the artefact in front of them, teach 8–12 terms drawn only from estate taxonomies of record (the face-state channels and named states, the S0–S4 stage scale, the kink-mechanism catalogue, full-body motion channels, contact anchors, the vox catalogue), each ranked by how much it changes what gets built, then rewrite the direction so a lane can spec against it. Trigger when direction for an adult scene, face, voice, or mechanic arrives vague or in lay terms — \"barely any movement\", \"the face is wrong\", \"make her sound more into it\", \"more like the source\" — or before any NSFW brief is frozen into a spec.",
+ "version": "5f07ef8ec4b0",
+ "content_sha256": "5f07ef8ec4b0edfbbea12d071e4d33bdea0dd72072545825f8ddb17f1cd8c066",
+ "content_bytes": 5930,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-18 under Pax ruling 4 of 2026-12-17 — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

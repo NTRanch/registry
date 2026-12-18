@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "process-craft",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "Before Pass 0 — intake screening (fail-closed)",
+   "Pass 0 — Intake (before watching). Record source (URL, video ID, title, creator, duration, upload date).",
+   "Pass 1 — Timed observation. Watch at 1× with a timestamp log: timestamp, what the hands did, what the screen showed, what the result was.",
+   "Pass 2 — Distillation. Rewrite the log as a technique sheet: inputs, steps, invariants, failure modes, and the mechanism (why it works, in the underlying system's terms — rig…",
+   "Pass 3 — Clean-room rebuild. Rebuild each Adopt/Adapt technique from the technique sheet alone, in the estate's toolchain, without the video open; if the rebuild needs the video…",
+   "Pass 4 — Application and gate. Apply to one real estate target named in the plan and one SFW translation target where the plan names one (the crossing is named, never assumed…",
+   "Standing rules. Reference only (nothing lifted from a source video or its subject files into shipped work); mechanism over mimicry; adult material stays in its lane."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4d5992d53986d5415f66789cf9eb75c9f1b8279a00072eca841daada457c793c",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

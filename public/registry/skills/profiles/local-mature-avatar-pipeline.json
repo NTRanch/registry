@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [
+   "character-art-rigging"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. Write the Lua helpers first. No character is touched until the helpers exist.",
+   "2. Trial on ONE character in scratch space. Pick one character (Séraphine was the trial subject). Run headless:",
+   "3. Adversarial cases. Feed the script malformed inputs (missing sprite, wrong color mode, missing params, out-of-range values) and verify each is rejected with a precise error…",
+   "4. Compare against the reference — honestly.",
+   "5. Phone-readable comparison, then fleet approval.",
+   "6. Atlas contract is sacred. Variant sheets keep the identical grid as the base sheets (light-show: 96x192 cells, 4 frames/row, 6 mood rows) so they stay drop-in compatible.",
+   "Activation. A dedicated activation tool wraps this skill at load time.",
+   "Available connectors. Use muse.connector_search to find the current connector docs before following recovered instructions."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "839cc9e187f0410f06217b7b76d591f27d66c77f00bee179134e9e0a7442a3f8",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

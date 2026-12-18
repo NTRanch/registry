@@ -3,14 +3,19 @@
  "dir_name": "local-full-cadence-scenes",
  "home": "custom-skills",
  "description": "Author original animation in the full-cadence grammar measured by WS1 family B2-5: motion on essentially every frame — 0–4 measured hold runs per piece, near-zero exact repeats — usually over a 3-frame local cycle, at spans from 8.0 s one-shots to a 51.3 s exactly-closing loop. Sound ranges from dense onset fields to a digitally silent track. Use when a scene must never park. Trigger keywords: full cadence, no holds, continuous motion, 3-frame cycle, one-shot, B2-5.",
- "version": "e16d0d98f524",
- "content_sha256": "e16d0d98f5249893d229af0718d776491823b28b6404f4ef59f0d02367d492d9",
- "content_bytes": 9764,
+ "version": "c9ef3dfe394b",
+ "content_sha256": "c9ef3dfe394bfb53525b3bc59f0d8e968cb4acb5b90dc32e28654d2cb00cfaac",
+ "content_bytes": 6273,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "e16d0d98f524",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

@@ -1,0 +1,498 @@
+{
+ "format": "skill-categories/1",
+ "note": "One primary category per skill. source \"taxonomy\" is carried from the estate skill taxonomy (estate-skill-categories/1); source \"registry\" is assigned here because the taxonomy does not list the skill yet.",
+ "categories": {
+  "animation-grammar": {
+   "name": "Animation grammar",
+   "description": "Measured cadence and construction rules for authoring original animation."
+  },
+  "animation-production": {
+   "name": "Animation production",
+   "description": "Making character, scene and effect animation from start to finish."
+  },
+  "character-art-rigging": {
+   "name": "Character art and rigging",
+   "description": "Character design, art, rigs, and measuring faces and bodies."
+  },
+  "corpus-research": {
+   "name": "Corpus and research",
+   "description": "Finding, counting, admitting and searching source material."
+  },
+  "fathom-re": {
+   "name": "Reverse engineering",
+   "description": "Reading shipped files and games, and rebuilding from what was measured."
+  },
+  "game-engines-makers": {
+   "name": "Game engines and makers",
+   "description": "Building games, levels and scenes in the engines in use here."
+  },
+  "game-titles": {
+   "name": "Game titles",
+   "description": "Skills tied to one game."
+  },
+  "mcp-fleet": {
+   "name": "MCP servers",
+   "description": "Writing, testing and running MCP servers."
+  },
+  "measurement-gates": {
+   "name": "Measurement and gates",
+   "description": "Checks that measure something and return a verdict."
+  },
+  "media-generation": {
+   "name": "Media and audio",
+   "description": "Making or processing images, video, music, voice and transcripts."
+  },
+  "mesh-3d-pipeline": {
+   "name": "3D and mesh pipelines",
+   "description": "Scans, images and video turned into meshes, plus repair and sculpting."
+  },
+  "nsfw-lane": {
+   "name": "Adult lane",
+   "description": "Skills whose main subject is the adult content pipeline itself."
+  },
+  "process-craft": {
+   "name": "Process and craft",
+   "description": "Planning, review, teaching, memory and writing skills."
+  },
+  "publishing-release": {
+   "name": "Publishing and release",
+   "description": "Getting work into stores and registries, and checking it arrived."
+  }
+ },
+ "skills": {
+  "local-3d-scene-authoring": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": [
+    "game-engines-makers"
+   ],
+   "source": "registry"
+  },
+  "local-ache": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-animation-grammar-atlas": {
+   "primary": "measurement-gates",
+   "secondary": [
+    "animation-grammar"
+   ],
+   "source": "taxonomy"
+  },
+  "local-ardor": {
+   "primary": "game-engines-makers",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-audio-mechanisms": {
+   "primary": "media-generation",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-boudoir-templates": {
+   "primary": "nsfw-lane",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-cinematic-locked-3d": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-cups-measurement": {
+   "primary": "character-art-rigging",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-daddy-style": {
+   "primary": "game-titles",
+   "secondary": [
+    "process-craft"
+   ],
+   "source": "taxonomy"
+  },
+  "local-demucs-oracle": {
+   "primary": "media-generation",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-dialogue-ensemble-scenes": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-doujin-corpus": {
+   "primary": "corpus-research",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-drawn-pose-cadence": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-emissive-3d": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-finish-tranches": {
+   "primary": "character-art-rigging",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-fleet-parametric-builds": {
+   "primary": "character-art-rigging",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-frame-exact-long-loop": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-full-cadence-scenes": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-game-localization": {
+   "primary": "game-engines-makers",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-gametoml-cure": {
+   "primary": "game-titles",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-hands-on": {
+   "primary": "game-titles",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-held-cel-animation": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-held-composition-2d": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-house-style-3d-ensemble": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-hypno-technique": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "media-generation"
+   ],
+   "source": "taxonomy"
+  },
+  "local-image-chain-sequences": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-image-text-translation": {
+   "primary": "media-generation",
+   "secondary": [
+    "game-engines-makers"
+   ],
+   "source": "registry"
+  },
+  "local-kotama-style": {
+   "primary": "character-art-rigging",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-long-cycle-full-cadence": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-lovense-api": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-matte-harness": {
+   "primary": "media-generation",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-mature-avatar-pipeline": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "character-art-rigging"
+   ],
+   "source": "taxonomy"
+  },
+  "local-mesmer": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-mlp-energy-lora": {
+   "primary": "media-generation",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-moondeep": {
+   "primary": "game-titles",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-moondeep-animation": {
+   "primary": "animation-production",
+   "secondary": [
+    "game-titles"
+   ],
+   "source": "taxonomy"
+  },
+  "local-multi-animator-3d-set": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-netorare": {
+   "primary": "mcp-fleet",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-night-school-study": {
+   "primary": "process-craft",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-nsfw-ahegao-scenes": {
+   "primary": "character-art-rigging",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-content-generation": {
+   "primary": "media-generation",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-correct": {
+   "primary": "nsfw-lane",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-nsfw-dialogue": {
+   "primary": "nsfw-lane",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-nsfw-face-states": {
+   "primary": "character-art-rigging",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-nsfw-game-mechanics": {
+   "primary": "game-engines-makers",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-hypnosis-scenes": {
+   "primary": "animation-production",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-intimate-scenes": {
+   "primary": "animation-production",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-kink-systems": {
+   "primary": "game-engines-makers",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-personality-extraction": {
+   "primary": "character-art-rigging",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-reframe": {
+   "primary": "nsfw-lane",
+   "secondary": [],
+   "source": "registry"
+  },
+  "local-nsfw-vocalization": {
+   "primary": "media-generation",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-nsfw-voice-direction": {
+   "primary": "media-generation",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "registry"
+  },
+  "local-ntr-corpus": {
+   "primary": "corpus-research",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-opennsfw-library": {
+   "primary": "corpus-research",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-pattern-cards": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-phorge-pipeline": {
+   "primary": "game-engines-makers",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-pixel-art-micro-loops": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-pixel-staging": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-plate-level-packages": {
+   "primary": "game-titles",
+   "secondary": [
+    "mesh-3d-pipeline"
+   ],
+   "source": "taxonomy"
+  },
+  "local-remake-a-game": {
+   "primary": "fathom-re",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-seamless-micro-loops": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-short-cycle-vignettes": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-smooth-3d-interpolation": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-smutbase-census": {
+   "primary": "corpus-research",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-strobe-asset-intake": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "game-titles"
+   ],
+   "source": "taxonomy"
+  },
+  "local-strobe-game": {
+   "primary": "game-titles",
+   "secondary": [
+    "nsfw-lane"
+   ],
+   "source": "taxonomy"
+  },
+  "local-strobe-publish": {
+   "primary": "publishing-release",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-torogao-cli": {
+   "primary": "game-engines-makers",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-torogao-editor": {
+   "primary": "game-engines-makers",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-torori-catalogue": {
+   "primary": "corpus-research",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-tweened-panel-motion": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-tweened-puppet-loops": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-two-body-verdict": {
+   "primary": "measurement-gates",
+   "secondary": [
+    "animation-production"
+   ],
+   "source": "registry"
+  },
+  "local-voice-pipeline": {
+   "primary": "media-generation",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-voiced-long-form-scenes": {
+   "primary": "animation-grammar",
+   "secondary": [],
+   "source": "taxonomy"
+  },
+  "local-wan-native-parity": {
+   "primary": "game-engines-makers",
+   "secondary": [
+    "media-generation"
+   ],
+   "source": "taxonomy"
+  }
+ }
+}

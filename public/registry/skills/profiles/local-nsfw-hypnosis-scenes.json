@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "animation-production",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "§3 determination — CLEARED titles only for extraction-grain work (Modification App, Hypnosis App 1/2, Loop Train of record); UNDETERMINED/EXCLUDED material is not studied.",
+   "Consent spine — every session closes with emergence + aftercare; every installed trigger registers its removal procedure at installation; mesmer's decide() envelope is fail-closed…",
+   "Null-calibrated verification — a hidden audio layer must beat the bed-only null through the identical decode pipeline (T11); corroboration outranks signal.",
+   "Copyright spine — corpus texts are study material only: never reproduced, shipped, or fed to generation; affirmation sets are estate-original, versioned, with provenance."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "fd5e1a783048c5c0c19160d159ee29c6630bf7b2cc0d6d1f9087b2569f308ecc",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 4,
+   "skip": 3,
+   "failed": [
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

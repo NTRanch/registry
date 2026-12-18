@@ -3,14 +3,19 @@
  "dir_name": "local-strobe-asset-intake",
  "home": "custom-skills",
  "description": "Screen third-party models, rigs, and packs for the publishable Strobe game (Track B): inventory a drop in the Strobe trials inbox on primo, read its license in full before any technical inspection, run Blender headless dumps (armatures, meshes, shape keys, actions, textures), and verdict it on the PUBLISHABLE-CLEAN / REFERENCE-ONLY / REJECT / NOT PROCESSED scale into VERDICTS.md, staging only publishable-clean material with attribution. Use when the Owner drops files into the Strobe trials inbox, when screening any third-party asset for Strobe, or when asked what a dropped model/rig/pack actually is and whether it can ship. Trigger keywords: strobe asset intake, strobe trials inbox, third-party asset screening, publishable-clean, asset verdict.",
- "version": "4c0d90193c68",
- "content_sha256": "4c0d90193c683c288f79f2fc91c96f0bf241934898b899a3ab8ae3ee70afd5bf",
- "content_bytes": 16038,
+ "version": "a560aa56d8f2",
+ "content_sha256": "a560aa56d8f29ea890dcb52dca32ab2f1b87a3114f6273ad68a638270ef048b7",
+ "content_bytes": 7904,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "4c0d90193c68",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

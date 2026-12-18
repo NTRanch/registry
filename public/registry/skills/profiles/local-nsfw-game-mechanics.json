@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Round-trip exactness where a reader exists (event graphs re-emit byte-exact; saves parse whole or refuse by name).",
+   "One runtime source per fact — hit timing lives on the record, never in two places (MEC-3 decision).",
+   "Parity checklist + obligations ledger on rebuilds (D-1563), with planted-error controls; a control failure voids the run.",
+   "Eligibility gates study, never shipping — no original text, assets, or scenes ship in any estate build."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ed95add0080293610a452c43d4d871e78226be3308caac12a661d9c8d91b516f",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 4,
+   "skip": 3,
+   "failed": [
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [
+   "process-craft"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Explicit contracts. Every function states what it requires and what it guarantees.",
+   "Assertions stay in. Contract violations are defects, and defects fail loudly at the point of violation — in tests and in debug runs alike — never as silent fallbacks, defaulted…",
+   "Bounded work, named bounds. Every loop, queue, buffer, retry, and accumulation has a bound, and the bound is a named constant with a reason.",
+   "Typed errors. Failures travel as typed error values that name the refusal (the crate's LoopOpen { start, end } is the house shape).",
+   "Determinism. Progression is a pure function of ticks and events.",
+   "No hidden behavior. No hidden allocation on hot paths, no ambient state, no side effects a signature does not declare, no configuration that changes behavior from outside the…",
+   "Safety first. When a rule here conflicts with speed or convenience, safety wins and the tradeoff is written down where the next reader will find it."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "8d124cef646fb9d2c0b484fd1211199943fe4c315a8dc142352a064e5d721dd5",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 3,
+    "at": "SKILL.md:83",
+    "text": "- `cargo test` — the full suite, including the refusal-path"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "0. Governance and intake",
+   "1. Parametric build (D-654 builder)",
+   "2. Panel completion (36 → 57 targets). The builder authors 36 Fac_ targets per girl; the base panel of record carries 56 Fac_ keys.",
+   "3. Springs payload — derive by key, then probe.",
+   "4. Gates — A10.2 census + A10.1 battery",
+   "5. Pin admission. The panel-completed blend + GLB hashes are her pin artefacts of record; the raw build blend/GLB are retained beside them as the build artefact.",
+   "6. Ledger lessons that bind this route",
+   "7. The Alma pattern — when the only independent model is inadmissible."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "3e80b303b8e06bbc3d540957fcda2235293f4c9214dff66d33d515fbc5e186f6",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:69",
+    "text": "`blender --python build_character.py -- <workdir> <spec.json>`"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Build read. A true plane section of her admitted build at her authored apex station (spec bust.z × z_scale) with the section instrument (triangle-cut loops; the torso loop is the…",
+   "Calibration + inversion. L4 fills at h = 1 across the slider range, read with both instruments (ring 24 and the plane section at its centre).",
+   "Adaptive local refinement. The coarse sweep's convex segment misreads under piecewise-linear inversion (Sadie: −0.6674 cm of circumference before refinement).",
+   "Fill. GIRL set = defaults + the inverted slider + the height solve; twin-bake; read rings 24/18; delta → nearest rung of the v1.1.0 ladder."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "d134006461e56a325558b3af978f38913c1b14897da56ecfb42e566b7e91a3d3",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+ }
+}

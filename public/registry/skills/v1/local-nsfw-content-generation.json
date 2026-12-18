@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-content-generation",
+ "dir_name": "local-nsfw-content-generation",
+ "home": "custom-skills",
+ "description": "Generate NSFW visual content on estate-local routes only — no paid API: wai originates stills (txt2img), iris unifies face/eyes, the primo Qwen edit route changes an existing canvas, TRELLIS/Blender builds 3D, Inochi2D authors Live2D, pixel routes make sprites. Six style families — 2D, Live2D, 2.5D, 3D, doujin, hentai — each bound to character canon (keeper portrait governs, identity locked at Step 0), the NSFW kink-system catalogue as content vocabulary, and boudoir templates. Output is candidate-stage, Owner eye-gated, never self-passed. Trigger when generating adult art, glamour, boudoir, pin-up, doujin or hentai imagery, building a consistent-character series, or when the request is vague — \"generate her\", \"make NSFW art of this character\", \"keep her consistent across styles\".",
+ "version": "94accdb220d2",
+ "content_sha256": "94accdb220d280d454130153c4c615609c7434a90d9c2de4d492b0599c02d5b3",
+ "content_bytes": 12501,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-18 under Pax ruling 4 of 2026-12-17 — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

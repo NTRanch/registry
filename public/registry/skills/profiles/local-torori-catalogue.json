@@ -1,0 +1,76 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Quarantine-copy — the source is copied into quarantine first; nothing validates in place.",
+   "Schema version (BUNDLE_SCHEMA_VERSION 1).",
+   "Content hashes — every named asset against its manifest.",
+   "Provenance-chain completeness.",
+   "Tier-stamp consistency.",
+   "target_voice resolution against the voice registry.",
+   "Pairs V1–V8 — any pair records in the bundle pass the full §2 battery."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "90521d8253d86de594a99a141fa9e6e1ead9e5bab1bd9a05070bff8ad80f7ac5",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:384",
+    "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-torori-catalogue.gif",
+  "poster": "local-torori-catalogue.webp",
+  "bytes": 46219,
+  "sha256": "5b57b46861bb788fba6e4c001d08e99130e675b86e7f5882e075e60a189a26d3",
+  "seconds": 6.9,
+  "recorded": "2026-12-17",
+  "caption": "The catalogue's status in a fresh sandbox, then one plain impact sound rendered by the built-in synth.",
+  "network": false
+ }
+}

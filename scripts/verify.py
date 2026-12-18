@@ -12,7 +12,7 @@ a fresh clone of the remote, or a tree fetched over the onion
 Usage: python3 scripts/verify.py [root]   (default: repo root)
 Exit 0 = all checks pass.
 """
-import hashlib, json, os, sys
+import hashlib, html, json, os, re, sys
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else
@@ -57,10 +57,61 @@ for e in skills["entries"]:
     try:
         ent = json.load(open(p))
         check(ent["content_sha256"] == e["content_sha256"]
+              and ent["content_bytes"] == e["content_bytes"]
               and ent["content_label"] == e["content_label"],
               "skill " + e["dir_name"], "published entry == snapshot entry")
     except Exception as ex:
         check(False, "skill " + e["dir_name"], str(ex))
+
+# The skill pages, read back on their own terms: the generator's code is
+# not used here, so a page it gets wrong cannot pass by agreement.
+doc = json.load(open(os.path.join(ROOT, "registry", "skill-profiles.json")))
+prof = doc["profiles"]
+site = os.path.join(ROOT, "public", "skills")
+want = sorted(e["dir_name"] for e in skills["entries"])
+def page(*parts):
+    with open(os.path.join(site, *parts, "index.html"), encoding="utf-8") as f:
+        return f.read()
+def linked(text):
+    return sorted(set(re.findall(r'href="/skills/([a-z0-9-]+)/"', text)))
+check(sorted(d for d in os.listdir(site) if os.path.isdir(os.path.join(site, d)) and d != "category") == want
+      == linked(page()) == sorted(prof[e["name"]] and e["dir_name"] for e in skills["entries"]),
+      "skill pages", f"{len(want)} in snapshot, profiles, index and pages")
+for e in skills["entries"]:
+    p, text, why = prof[e["name"]], page(e["dir_name"]), []
+    plain = html.unescape(text)
+    for part in ('id="audit"', 'id="demo"', e["content_sha256"], " ".join(e["description"].split())):
+        if part not in " ".join(plain.split()):
+            why.append(part[:40])
+    r = p["audit"]["review"]
+    if (f"Reviewed {r['date']}" if r else "Unaudited") not in text:
+        why.append("audit status")
+    if p["audit"]["skill_md_sha256"] != e["content_sha256"]:
+        why.append("profile hash")
+    d = p["demo"]
+    if "file" in d:
+        f = os.path.join(pub, "skills", "demos", d["file"])
+        data = open(f, "rb").read() if os.path.isfile(f) else b""
+        if d["file"] not in text or hashlib.sha256(data).hexdigest() != d["sha256"]:
+            why.append("demo")
+        if len(data) > doc["demo_cap_bytes"]:
+            why.append("demo over cap")
+    elif d["none"] not in plain:
+        why.append("demo reason")
+    if json.load(open(os.path.join(pub, "skills", "profiles", e["dir_name"] + ".json"))) != p:
+        why.append("published profile")
+    check(not why, "page " + e["dir_name"], ", ".join(why) or "audit, demo and description present")
+cats = {}
+for e in skills["entries"]:
+    c = prof[e["name"]]["category"]
+    for k in [c["primary"], *c["secondary"]]:
+        cats.setdefault(k, []).append(e["dir_name"])
+check(sorted(os.listdir(os.path.join(site, "category"))) == sorted(cats)
+      and all(linked(page("category", k)) == sorted(v) for k, v in cats.items()),
+      "category pages", f"{len(cats)} list exactly their members")
+outside = [f for base, _, fs in os.walk(site) for f in fs
+           if re.search(r'(?:href|src|action)="(?:[a-z]+:)?//', open(os.path.join(base, f), encoding="utf-8").read())]
+check(not outside, "no outside links", ", ".join(outside) or "every link stays on this surface")
 
 tooling = json.load(open(os.path.join(ROOT, "registry", "tooling-snapshot.json")))
 tidx = json.load(open(os.path.join(pub, "tooling", "v1", "index.json")))

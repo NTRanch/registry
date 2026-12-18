@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Fix the production frame first: 1080p, 60 fps, one set, one low frontal framing, locked for the whole span. Any urge to move the camera is a different family.",
+   "Choose the phrase cadence (0.150–0.550 s) and state it in the scene spec; all phrase motion phases to it.",
+   "Author beats as tempo maps, not pose changes: the phrase accelerates/decelerates; verify in the change series that accent beats stay small (≤ ~12 luma) — a big jump means a…",
+   "Place rests in 0.300 s units (18 f at 60 fps) as phrase punctuation; a terminal rest cluster (coda) is the family's measured closing shape in two members.",
+   "Light the set for rhythm: one practical/neon/bokeh source family carries background interest so the locked frame stays alive without camera help.",
+   "Sound as one cue field in neemu form, dense short voiced phrases over transient onsets; no stem claims.",
+   "Span 60–100 s, one shot. Freeze and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4a982d359e729b287fa85945c769784b1a02593373f2a6e41fa6b9737d6ce4f1",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no source models or sets reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

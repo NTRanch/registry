@@ -3,14 +3,19 @@
  "dir_name": "local-opennsfw-library",
  "home": "custom-skills",
  "description": "Govern the OpenNSFW audio library (SFX pack + voice pack) for the NTRanch/adult lane: the pack terms operationalized (attribution, no-repackaging, no AI likeness replication, per-file CC checks on Freesound-sourced files), the staged primo voice-pack tree and how to pull a clip from it into a project manifest, the ingest procedure and catalog schema for new packs, and the trigger + seed spec for graduating the library into an NTRanch MCP. Use when pulling OpenNSFW primitives for comped audio assembly or reaction-engine assets, ingesting an OpenNSFW pack, checking whether an adult SFX/voice clip may ship, or when the MCP build is commissioned. Trigger keywords: OpenNSFW, OpenNSFWSP, NSFW sound pack, voice pack, adult SFX library, audio primitives, per-file CC check, NTRanch audio.",
- "version": "ccb88e542244",
- "content_sha256": "ccb88e542244b213de78a9c5dbc7d9b6756a2420e4f6eb0f514e8045e09b945c",
- "content_bytes": 16113,
+ "version": "ed0af5f2ee82",
+ "content_sha256": "ed0af5f2ee8272a64ae7c002a88806b44393ed4d64a86d6f0465a6beb2e6bf30",
+ "content_bytes": 16150,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "ccb88e542244",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

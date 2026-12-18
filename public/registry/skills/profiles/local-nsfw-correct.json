@@ -1,0 +1,61 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Frozen-spec schema. A required field or enumerated set in the spec format itself, so an under-scoped spec cannot freeze.",
+   "Validator / gate script. A bespoke check or a measured gate the artefact must pass: per-region flow-census bands against the source, per-segment RMS bands against the performance…",
+   "Verdict battery. A new criterion in the standing verdict sets (the 17-criterion intimate-scene verdict, the face plausibility / face-state gates), with a planted control proving…",
+   "Owning-skill checklist. A step in the workflow skill that produces the artefact (e.g. seat verification in local-nsfw-voice-direction §4).",
+   "Prose lesson. Last resort, and labelled as such in the table: a prose rule is a known-weak enforcement, kept only when no higher layer can hold the class yet, with the intended…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "c94be9e15a68d6d0be3f692be0287c483bc51b397cf17563025467fb0d976c70",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 7,
+   "fail": 3,
+   "skip": 1,
+   "failed": [
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

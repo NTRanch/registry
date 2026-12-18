@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-audio-mechanisms - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-audio-mechanisms</h1>
+<ul class="tags"><li><a href="/skills/category/media-generation/">Media and audio</a></li></ul>
+<p>Design guidance for the estate&#x27;s two studied audio mechanisms: RVQ audio tokenization (EnCodec mechanism — prefix-nested codebook grids as an estate-internal analysis/census representation, spec…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 79d7a2e65632, 7606 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Design guidance for the estate&#x27;s two studied audio mechanisms: RVQ audio tokenization (EnCodec mechanism — prefix-nested codebook grids as an estate-internal analysis/census representation, spec shape audio-token/1) and localized audio watermarking (AudioSeal mechanism — a tiled 16-bit in-band provenance payload with per-sample detection, spec shape audio-mark/1). Use when designing torori storage/transmission for audio, planning a corpus audio census representation, deciding whether a token grid or a watermark belongs in a flow, or scoping a clean-room build of either mechanism. Companion to local-torori-catalogue (torori operations) and local-voice-pipeline (Aria voice admission); this skill is the mechanism/design layer, not an operating skill. Trigger keywords: EnCodec, RVQ, audio tokenizer, codebook grid, audio-token/1, AudioSeal, watermark, provenance marking, audio-mark/1, stem census representation.</p>
+<h2>When to use it</h2>
+<p>Use when designing torori storage/transmission for audio, planning a corpus audio census representation, deciding whether a token grid or a watermark belongs in a flow, or scoping a clean-room build of either mechanism. Companion to local-torori-catalogue (torori operations) and local-voice-pipeline (Aria voice admission); this skill is the mechanism/design layer, not an operating skill. Trigger keywords: EnCodec, RVQ, audio tokenizer, codebook grid, audio-token/1, AudioSeal, watermark, provenance marking, audio-mark/1, stem census representation.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Weights are CC-BY-NC. EnCodec and AudioSeal pretrained weights are never downloaded, loaded, or run — not for evaluation, not &quot;just to check&quot;.</li>
+<li>Generation is not on the table. This skill covers tokenization as a representation and watermarking as provenance.</li>
+<li>Audio Silence Rule (from the torori skills) governs every flow designed here: files, hashes, metrics only; no playback path; ear verdicts are the Owner&#x27;s acts.</li>
+<li>Canon is never lossy. Locked references, admitted voices, and bit-exact DSP SFX are stored lossless.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is generated media. Nothing was generated for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>4 passed, 4 failed, 3 could not be judged. Failed: licence-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Two mechanisms studied clean-room from the audiocraft lineage (link-review RECORD §2, STUDY-ONLY for generation; studies of record…</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>79d7a2e656321b1d65e6b1a0f1418091ce273b4c6c4f405bac7da811ce9485d5</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-audio-mechanisms.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

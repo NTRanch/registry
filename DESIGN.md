@@ -30,7 +30,8 @@ mechanism crosses, content never does:
 - Skill index: the `qompass-skill-index/1` shape under its own
   name, `ntranch-skill-index/1`. One documented delta:
   `token_cost` is omitted (no shared tokenizer of record across
-  the surfaces); content size is carried as `content_bytes`.
+  the surfaces); content size is carried as
+  `content_bytes`, the size of SKILL.md alone (the bytes the sha256 covers).
 - Published layout mirrors the SFW published layout
   (`public/registry/v0.1/servers/<slug>/…`, skills under
   `public/registry/skills/v1/…`, an Atom change feed), with this

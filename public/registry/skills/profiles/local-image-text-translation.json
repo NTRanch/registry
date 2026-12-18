@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [
+   "game-engines-makers"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Extract. UnityPy (MIT, scripted) for the inventory + manifest; AssetRipper (GPL-3.0, script route only, never linked) for visual browsing.",
+   "Triage (manual, unavoidable). Classify each text-bearing texture: (a) flat UI/signage on solid or simple background, (b) text over illustration, (c) text integrated into the art…",
+   "Detect. Comic Text Detector (GPL-3.0 — external command only, never vendored/linked into ardor) gives boxes, text lines, and the per-pixel segmentation mask the inpaint and…",
+   "OCR. Per crop, §2. Via loc_ocr_image for singles (the image's sha256 is ledgered; the reading lands UNVERIFIED).",
+   "Translate. In context — whole texture / whole scene batch, glossary in hand — via the workspace's configured local engine (loc_translate_job class).",
+   "Inpaint. §3. Flat fill before neural, always.",
+   "Re-typeset. §4. Horizontal English, auto-fit to the cleaned mask.",
+   "Reinject or override. §5. Override is the default for Unity builds; reinjection is the exception with rules."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ffe081f864264bbd4b8717d0fd5d11cfe4fa5aa203b46315bc5785bc89e93507",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 6,
+   "skip": 1,
+   "failed": [
+    "source-named",
+    "adaptation-basis-stated",
+    "attribution-present",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Needs a GPU model run, and none was made for this page."
+ }
+}

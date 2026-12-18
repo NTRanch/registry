@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Acquire from the project's own hub (https://opennsfw.carrd.co/).",
+   "Per-file licence capture before cataloguing. For hub/direct files, the pack terms PDF (staged with the pack) governs. For Freesound-sourced files, run §2.4 per file.",
+   "Catalogue: one INDEX.tsv row per file, columns: file · pack · category · tags · duration_sec · intensity · license · license_source_url · author_credit · attribution_line ·…",
+   "Stage under primo ~/.local/share/ntranch/audio-library/pack/ (XDG rule), with the pack's terms PDF and an ATTRIBUTION.txt in the pack root, mirroring the voice tree's shape.",
+   "Nothing enters a project except through a manifest entry (§3.1 steps 2–3). UNDETERMINED and NOT CLEARED rows are excluded from pulls."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "ed0af5f2ee8272a64ae7c002a88806b44393ed4d64a86d6f0465a6beb2e6bf30",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 6,
+   "fail": 4,
+   "skip": 1,
+   "failed": [
+    "adaptation-basis-stated",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Stage the lineup: one shared framing, all speakers in frame, arranged so a head turn reads across the group.",
+   "Score speech as reactions: each line is a beat chain — speaker's head/expression move, then reactions ripple across the lineup with timed offsets.",
+   "Keep bodies small: below reaction scale, bodies stay; reserve one full-size event per long scene at most (corpus: one, at 74.6 s of 83.1 s).",
+   "Close the loop: the final beat returns the lineup to the opening arrangement; a short closing park (≤ ~0.55 s) at the seam is the measured shape.",
+   "Text cards as props: any in-scene text is a physical object in the set, authored, English.",
+   "Sound: voiced phrases at speech lengths (0.2–2.0 s); cue field in neemu form; no stem claims.",
+   "Freeze and double-render; verify the seam across two iterations (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "74ae5c8ca17e982867de1539341c8179e3b8c739570119b83b1b7275d5d0c3cd",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only; no dialogue content, cast designs, or sets reproduced.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

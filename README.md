@@ -19,6 +19,12 @@ manifests and a live census, never asserted.
 - `registry/skills-snapshot.json` — skill index
   (`ntranch-skill-index/1`): every skill whose frontmatter of
   record carries `content_label: nsfw` or `nsfw-pure`.
+- `registry/skill-profiles.json` — what the skill pages show
+  beyond the snapshot (`skill-profile/1`): category, main
+  instructions, audit facts, demo. Built by
+  `scripts/build-skill-profiles.py` from the skill tree and
+  `skill-categories.json`, `skill-demos.json` and, where one
+  exists, `skill-reviews.json`.
 - `registry/tooling-snapshot.json` — tooling index
   (`ntranch-tooling-index/1`): the lane's MCP servers, gateway,
   and cueing surface (Tasks, skills-over-MCP, extensions), each
@@ -28,6 +34,10 @@ manifests and a live census, never asserted.
   - `public/registry/v0.1/index.json` + `servers/<slug>/`
     (`server.json`, `entry.json`, `versions`)
   - `public/registry/skills/v1/index.json` + one JSON per skill
+  - `public/registry/skills/profiles/` one profile per skill, and
+    `public/registry/skills/demos/` the recordings (300 KiB cap)
+  - `public/skills/` the human pages: an index with filters, one
+    page per skill, one per category
   - `public/registry/tooling/v1/index.json` + one JSON per
     tooling member, and `public/registry/tooling/changes.atom`
   - `public/registry/changes.atom`
@@ -41,6 +51,7 @@ manifests and a live census, never asserted.
 ```
 python3 scripts/generate.py   # regenerate public/ from registry/
 python3 scripts/verify.py     # prove public/ matches the snapshots
+python3 scripts/test_skill_pages.py   # proofs for the pages and their gates
 ```
 
 Regeneration is deterministic; a snapshot change is the only

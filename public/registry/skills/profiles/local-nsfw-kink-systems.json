@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Catalogue citation — every mechanism claim cites a mech-slug entry or is filed NEW-CANDIDATE; force-fitting is a defect.",
+   "Consent architecture — every adapted device binds into the estate Wakener/Aftercare architecture, never the reverse (ADAPT-MODIFIED, corpus-wide law).",
+   "Ache gate law — any haptic output passes ache's pure decide() (master-off default, synchronous stop, over-ceiling refused whole, never clamped) via /opt/ache/bin/ache.",
+   "Adversarial sim gates — kink simulations carry conservation / threshold tests with planted failure cases, not tuning alone (Hands-On lesson, §5)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "db06a4ec3af85e9dc73b82beaccd603c2a066c8490d16c707aca9538b4be040f",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

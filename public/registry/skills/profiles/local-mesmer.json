@@ -1,0 +1,77 @@
+{
+ "category": {
+  "primary": "mcp-fleet",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "The consent profile is the consent act. Mesmer generates nothing for a user without a consent profile: a typed, versioned record the user creates in an alert state, beginning with…",
+   "The envelope bounds everything. Consent attaches to the envelope — the classes, themes, bounds, and ceiling in the profile.",
+   "Disclose-before-deliver, fail-closed. Everything mesmer delivers is written to the disclosure log in full — every line, layer, and encoded payload — before the caller sees it.",
+   "Consent cannot grow in trance. Envelope-widening amendments (adding a class, raising the ceiling, raising max session minutes, adding a grant) require a fresh alert-state act and…",
+   "Revocation is total, immediate, and ungated.",
+   "Longitudinal programmes are expiring grants.",
+   "Grounding and the off-ramp cannot be disabled.",
+   "Standing content rules. No suggestion class may target the user's ability to refuse, stop, or remember the disclosure log's existence."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "6e4089e73ba74b8187981f174caebddaa2ae6ad39e52a9ec2bd31fbd6b81dd97",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 2,
+    "at": "SKILL.md:312",
+    "text": "- Build and test in the repo: `cargo build --release`,"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 4,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-mesmer.gif",
+  "poster": "local-mesmer.webp",
+  "bytes": 8097,
+  "sha256": "17dbb19f702ff141eae810674d2f12cfecb4c2830ac26f26a1ee2a2a3a79fc26",
+  "seconds": 4.0,
+  "recorded": "2026-12-17",
+  "caption": "The server refusing to open a session when no consent profile exists.",
+  "network": false
+ }
+}

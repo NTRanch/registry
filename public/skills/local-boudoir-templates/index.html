@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-boudoir-templates - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-boudoir-templates</h1>
+<ul class="tags"><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li></ul>
+<p>Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version 60a7b596f698, 19749 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Enrol templatable artefacts from NSFW workflows into boudoir (NTRanch/boudoir), the NSFW template home: structure-first enrolment through Store::enrol / template_enrol, catalogue census and validate_all gates, planted refusal controls, and Bloch labels from the closed label set. Use when a thing from an NSFW workflow needs a home, adding a family or kind to boudoir, enrolling a structure or instance document, or checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.</p>
+<h2>When to use it</h2>
+<p>Use when a thing from an NSFW workflow needs a home, adding a family or kind to boudoir, enrolling a structure or instance document, or checking the catalogue state. Also covers consuming templates through template_resolve (binding a clothing template to a body-parameters/1 document under a parameter assignment, emitting resolved-garment/1 / resolved-hair/1) and authoring cookbook/1 plans against cookbook-template/1, link-record/1 freeze pinning, and skill-record/1 enrolment. Trigger keywords: boudoir, NSFW template home, template enrolment, Store::enrol, catalogue census, validate_all, cookbook fold, drama family, clothing-build family, template_resolve, resolved garment, cookbook authoring, link record.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ul>
+<li>1. Enrolment mechanics</li>
+<li>2. Gates (verifier clause)</li>
+<li>3. Bloch labels</li>
+<li>4. Families and version state of record. Versioning is the two-register rule: boudoir is in the development register (SemVer 0.MINOR.PATCH); a family landing is a MINOR bump…</li>
+<li>5. Consuming templates — template_resolve.</li>
+<li>6. Authoring — cookbooks, links, skills. The cookbook fold (0.4.0) made boudoir an authoring surface, not just a store.</li>
+<li>7. Landing discipline</li>
+<li>Install status (/opt) — INSTALLED, verified 2026-12-08.</li>
+</ul>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-boudoir-templates.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (12 KB)</summary>
+<img src="/registry/skills/demos/local-boudoir-templates.gif" alt="Terminal recording. The validator refusing a document whose format it does not know." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">The validator refusing a document whose format it does not know. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>6 passed, 3 failed, 2 could not be judged. Failed: adaptation-basis-stated, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>60a7b596f698532ba4ade9e48fcc66d19879fa3a7c9907b342c6ba6dd627b52a</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 2 lines. SKILL.md:100: <code>warnings, `cargo fmt --check` clean.</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-boudoir-templates.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

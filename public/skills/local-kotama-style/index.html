@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-kotama-style - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-kotama-style</h1>
+<ul class="tags"><li><a href="/skills/category/character-art-rigging/">Character art and rigging</a></li></ul>
+<p>Produce artwork of the estate&#x27;s own cast in the Kotama-style register — a codified stage of the character-art pipeline that re-renders an identity-locked character in a measured style grammar…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version eb9315bb8d2d, 19065 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Produce artwork of the estate&#x27;s own cast in the Kotama-style register — a codified stage of the character-art pipeline that re-renders an identity-locked character in a measured style grammar (palette, line, cel/shading structure, lighting, composition, proportions) without ever touching identity. Clean-room: style grammar only, never the source artist&#x27;s characters, assets, or compositions. Driven by a per-character job file (prompts-as-data) that a driver executes mechanically or a human runs by hand. Trigger when the Owner asks for cast artwork &quot;in the Kotama style&quot;, a Kotama-register portrait / full-body / expression piece, or to enrol / extend the Kotama-style pipeline.</p>
+<h2>When to use it</h2>
+<p>Trigger when the Owner asks for cast artwork &quot;in the Kotama style&quot;, a Kotama-register portrait / full-body / expression piece, or to enrol / extend the Kotama-style pipeline.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Fresh generation for a new piece (no snapshot resumption from another character&#x27;s or another register&#x27;s work — the loop&#x27;s fresh-round exception applies; the written job file…</li>
+<li>Chained focused edits from accepted snapshots only — one focused change per edit, named for the change it makes; rejected snapshots stay on disk, cause-named, never resumed.</li>
+<li>Keeper chain — every accepted version gets one line: file path | snapshot id | SHA-256 hash | what changed. The latest keeper is the only resume point.</li>
+<li>Budget — attempts per round are capped by the job file&#x27;s budget; a round that exhausts its budget stops and reports misses cause-named (Failure taxonomy), it does not silently…</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is finished art or a rig. Nothing was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>3 passed, 4 failed, 4 could not be judged. Failed: licence-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>eb9315bb8d2dffef4032df8b5a01b65c3e5f7ffa650a2b8b20dfd004dafb9db9</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 1 line. SKILL.md:263: <code>(`/opt/hatch/bin/remote-storage upload-file --path &lt;file&gt;`),</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-kotama-style.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

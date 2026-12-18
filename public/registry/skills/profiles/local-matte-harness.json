@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "The default cutout premultiplies. rembg's default is Image.composite(img, empty, mask) — RGB premultiplied against black and zeroed under alpha=0.",
+   "Background colour comes from the SOURCE, never a cutout.",
+   "Guarantee a probability alpha before normalising."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "d63baf43f8b8d96f5f451a3044f1ac77f3b7b49c8e2cc422049f636c67c5c125",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:179",
+    "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 6,
+   "fail": 4,
+   "skip": 1,
+   "failed": [
+    "source-named",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Needs a GPU model run, and none was made for this page."
+ }
+}

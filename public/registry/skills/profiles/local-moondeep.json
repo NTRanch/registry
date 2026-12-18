@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "game-titles",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "What this project is. A painterly fantasy adventure RPG: Solenne, a proud knight, and Umbra, the cursed alter ego who shares her body.",
+   "Documents of record",
+   "The architecture law",
+   "Numbers and determinism",
+   "Gate discipline",
+   "Style, texture, and audio rules",
+   "Attribution and hygiene",
+   "Shell — Slint + Android (centrally added)"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "eb90a47edfb4185b13cb306711ee65368bdbdde2d0a61bf912302eae8a171e95",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:144",
+    "text": "- Packaging precedent is Torogao Mobile's hand-rolled pipeline (`cargo ndk -t arm64-v8a -t x86_64`, `build.rs`…"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Works inside one game's private project, which isn't shown here."
+ }
+}

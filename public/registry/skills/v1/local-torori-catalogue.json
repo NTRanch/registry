@@ -2,15 +2,20 @@
  "name": "local-torori-catalogue",
  "dir_name": "local-torori-catalogue",
  "home": "custom-skills",
- "description": "Operate torori's catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: the 114-entry catalogue and its governed status state machine (torori_catalogue_search / _get / _stats / _transition), GAP5 trigger pair validation — validate a trigger pair against rules R1–R7 and battery V1–V8 with torori_pair_validate — cue-bundle ingest from neemu (torori_bundle_validate / _ingest / _list — quarantine-copy, validate, promote, idempotent on content hash), deterministic DSP SFX rendering (torori_sfx_render, BIT-EXACT instruments), and Route C comp assembly under the §4.3 numeric ship gate (torori_comp_assemble, NO-SHIP semantics). Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through its statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.",
- "version": "bde703d31e7b",
- "content_sha256": "bde703d31e7b4c7ea770dee37e0629704bf72d53e16c8cae22de5ad1bfeb691b",
- "content_bytes": 20789,
+ "description": "Operate torori's catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: 114-entry catalogue, governed status state machine (torori_catalogue_search / _get / _stats / _transition), GAP5 trigger pair validation against rules R1–R7 and battery V1–V8 with torori_pair_validate, cue-bundle ingest from neemu (torori_bundle_validate / _ingest / _list — quarantine-copy, validate, promote, idempotent on hash), deterministic DSP SFX rendering (torori_sfx_render, BIT-EXACT instruments), and Route C comp assembly under §4.3 ship gate (torori_comp_assemble, NO-SHIP semantics). Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.",
+ "version": "90521d8253d8",
+ "content_sha256": "90521d8253d86de594a99a141fa9e6e1ead9e5bab1bd9a05070bff8ad80f7ac5",
+ "content_bytes": 20715,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "bde703d31e7b",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

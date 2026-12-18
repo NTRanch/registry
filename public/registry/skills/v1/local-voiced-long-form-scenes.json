@@ -3,14 +3,19 @@
  "dir_name": "local-voiced-long-form-scenes",
  "home": "custom-skills",
  "description": "Author original animation in the voiced long-form scene grammar measured by WS1 family B2-3: narrative scenes of 41–109 s that do not cycle, built on stepped (held-cel) cadence inside a continuous picture span, with full AAC tracks — detected voiced spans plus a dense spectral-flux onset field written as a neemu cue sheet (onset, frame, decay proxy, spectral class, centroid, flatness). Use when authoring or reviewing a minute-scale voiced scene. Trigger keywords: long-form scene, voiced spans, neemu cue sheet, narrative scene, onset field, B2-3.",
- "version": "031b6ad0ffe1",
- "content_sha256": "031b6ad0ffe102e883384082a983737bca470cf07899197f53c758aab3fc30a8",
- "content_bytes": 12045,
+ "version": "9f7477fa62d6",
+ "content_sha256": "9f7477fa62d6c893e0c97829aba52a439b477aee36baf0306962573b67104142",
+ "content_bytes": 8150,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "031b6ad0ffe1",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

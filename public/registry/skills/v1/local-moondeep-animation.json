@@ -3,14 +3,19 @@
  "dir_name": "local-moondeep-animation",
  "home": "custom-skills",
  "description": "Author MoonDeep interaction and battle animation from the measured Kotama grammar: phase-chained battle timing and the pose+idle interaction grammar as build inputs, grammar-timed expression transitions (settle 32f / peak 16f / settle-after 24f), the emphasis pulse on register params, freeze-hash admission into the playback library (ADMITTED_CLIPS, CANON_PIN re-derived on admission, non-admitted refused by name), OE-1b gates, and the measured plate-route ceiling — plate rigs carry timing grammar and gesture-scale staging only; the 3D route is the fidelity path. Use when authoring MoonDeep clips, staging a contest turn, restaging an interaction scene, or admitting a clip to the library. Trigger keywords: MoonDeep animation, Kotama grammar, motion-clip freeze, ADMITTED_CLIPS, CANON_PIN, emphasis pulse, grammar-timed transition, plate ceiling, contest staging.",
- "version": "b237763e7ef8",
- "content_sha256": "b237763e7ef8c02b91b3c09d5b7eea03e68d5e699b7d9f46ba9637254bddd318",
- "content_bytes": 12246,
+ "version": "3752402fbdd6",
+ "content_sha256": "3752402fbdd6c8b91beca74993032f05ed31e47445e592e4faa1037eda702dae",
+ "content_bytes": 12275,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "b237763e7ef8",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-drawn-pose-cadence - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-drawn-pose-cadence</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the drawn pose cadence grammar measured by WS1 family B1-1: rhythm from discrete drawing substitution on a fixed base grid (never interpolation), a small bank of extended…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 6431bb8971e1, 8812 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the drawn pose cadence grammar measured by WS1 family B1-1: rhythm from discrete drawing substitution on a fixed base grid (never interpolation), a small bank of extended poses interrupted by long anchor exposures, dark contour runs (median 2–6 px) separating field and figure, and accent elements (iris state, hair, particles, graphic accents, late colour-state changes) running on independent timing tracks. Use when authoring or reviewing a short drawn loop or one-shot that should step between poses rather than tween. Trigger keywords: drawn pose cadence, drawing substitution, pose stepping, discrete cadence, accent track, B1-1.</p>
+<h2>When to use it</h2>
+<p>Use when authoring or reviewing a short drawn loop or one-shot that should step between poses rather than tween. Trigger keywords: drawn pose cadence, drawing substitution, pose stepping, discrete cadence, accent track, B1-1.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Fix the base grid first. Choose the substitution grid (100 ms steps, a 6-frame grid at 60 fps, or an image-index bank) and the drawing count.</li>
+<li>Cast the poses. Draw the extended poses the piece will spend its time in (4 extended poses carried 1657354&#x27;s 28 frames).</li>
+<li>Place the anchors. Assign the long exposures (0.5–1.9 s) to the poses that carry the beat — a turn, a held look, the terminal state.</li>
+<li>Decide the loop shape explicitly: exact closure, bank return, phrase near-return with extension, or one-shot to black.</li>
+<li>Add accent tracks on separate clocks. Iris/eye state, hair, particles, a graphic accent layer, a late colour-state change — each gets its own timing track, phase-offset from the…</li>
+<li>Grade and field. Commit to one flat field hue family and a dark contour of median 2–6 px at delivery raster. Keep any saturated accent under ~3% of sampled pixels.</li>
+<li>Audio last, if at all. Silence is the family default. If a track exists, keep it sparse and quiet (family reference: RMS ≈ −35 dBFS, onsets at ~2-cycle spacing).</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>6431bb8971e105df193b4347bf97c776a6ee1c7b7a5f48b9467f5b2ebde1e70d</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-drawn-pose-cadence.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

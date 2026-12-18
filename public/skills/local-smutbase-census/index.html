@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-smutbase-census - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-smutbase-census</h1>
+<ul class="tags"><li><a href="/skills/category/corpus-research/">Corpus and research</a></li></ul>
+<p>Census and dereference one SmutBase collection in two phases: a registry that is only a title/position index, then a per-project dereference that produces the verified record (files with sizes…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 4e0a5d26aaec, 8523 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Census and dereference one SmutBase collection in two phases: a registry that is only a title/position index, then a per-project dereference that produces the verified record (files with sizes, licence string, downloads) keyed by a UUID copied character-for-character from the live listing href. Screening and tiering are computed locally afterwards, never taken from the source. Use when censusing or dereferencing the SmutBase &quot;NSFW Blender&quot; collection, correcting a registry UUID, or preparing a dereferenced record for local screening. Trigger keywords: smutbase, smutba.se, NSFW Blender collection, collection census, project dereference.</p>
+<h2>When to use it</h2>
+<p>Use when censusing or dereferencing the SmutBase &quot;NSFW Blender&quot; collection, correcting a registry UUID, or preparing a dereferenced record for local screening. Trigger keywords: smutbase, smutba.se, NSFW Blender collection, collection census, project dereference.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ul>
+<li>1. When to use, when not</li>
+<li>2. Program shape — two phases, never merged.</li>
+<li>3. The UUID law — the failure this skill exists to prevent. History, stated so it is never repeated:</li>
+<li>4. Phase 2 record shape. Per project, exactly these fields:</li>
+<li>5. Access discipline</li>
+<li>6. Fetch law — byte-exact or it did not arrive. General law, proven on the danbooru atlas and binding on any later acquisition fetch connected with this census:</li>
+<li>7. After dereference — screening and tiering are local</li>
+<li>8. The .blend intake census (acquired files only).</li>
+</ul>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its output is explicit, so it was not recorded. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, adaptation-basis-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>4e0a5d26aaec357d034265196611d664d6cfa8362b9932461b8ef61658043012</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 1 line. SKILL.md:170: <code>python3 ~/workspace/custom-connectors/custom.blender/bin/blender_tools.py blend-census &lt;primo-path&gt;</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-smutbase-census.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-strobe-asset-intake - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-strobe-asset-intake</h1>
+<ul class="tags"><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li><li><a href="/skills/category/game-titles/">Game titles</a></li></ul>
+<p>Screen third-party models, rigs, and packs for the publishable Strobe game (Track B): inventory a drop in the Strobe trials inbox on primo, read its license in full before any technical inspection…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version a560aa56d8f2, 7904 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Screen third-party models, rigs, and packs for the publishable Strobe game (Track B): inventory a drop in the Strobe trials inbox on primo, read its license in full before any technical inspection, run Blender headless dumps (armatures, meshes, shape keys, actions, textures), and verdict it on the PUBLISHABLE-CLEAN / REFERENCE-ONLY / REJECT / NOT PROCESSED scale into VERDICTS.md, staging only publishable-clean material with attribution. Use when the Owner drops files into the Strobe trials inbox, when screening any third-party asset for Strobe, or when asked what a dropped model/rig/pack actually is and whether it can ship. Trigger keywords: strobe asset intake, strobe trials inbox, third-party asset screening, publishable-clean, asset verdict.</p>
+<h2>When to use it</h2>
+<p>Use when the Owner drops files into the Strobe trials inbox, when screening any third-party asset for Strobe, or when asked what a dropped model/rig/pack actually is and whether it can ship. Trigger keywords: strobe asset intake, strobe trials inbox, third-party asset screening, publishable-clean, asset verdict.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Inventory. Sizes, file census, model files, and every license/readme/credits file in the pack.</li>
+<li>Read the license in full — PDF terms via pdftotext, never the store-page summary.</li>
+<li>Technical inspection (only after 1–2). Blender headless dumps: armatures + bone names/count, per-mesh verts/tris, shape keys, actions, images/materials.</li>
+<li>Verdict on the scale below, written into VERDICTS.md with the evidence (counts, license quotes, hashes).</li>
+<li>Stage the clean. Hardlink tree into screened/, write ATTRIBUTION.txt from the license&#x27;s own words, generate INDEX.tsv (find -printf &#x27;%s\t%p&#x27;).</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its output is explicit, so it was not recorded. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>3 passed, 6 failed, 2 could not be judged. Failed: source-named, adaptation-basis-stated, study-marker-where-forbidden, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>a560aa56d8f29ea890dcb52dca32ab2f1b87a3114f6273ad68a638270ef048b7</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Found, 1 line. SKILL.md:149: <code>only audit rule explicitly denies `Bash(git push:*)`) and</code></td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-strobe-asset-intake.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Anchor exactness — the calibration battery for the code family (anchor points exact; a code that misses its anchors is not the code).",
+   "Rule-10 expression proof — judged-size stills with the moving mechanism named and probe-verified; a morph's name is never evidence of what it moves (hero-review rule 10…",
+   "Stage coherence — face, body, voice, SFX on the same stage at every beat (the I-11 law, local-nsfw-intimate-scenes §5).",
+   "Fluidity tiers — corpus-anchored F-tiers for the motion that carries the state (floor F1/F2/F4; exceed F3a/b/c conjunction)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4658d34b3df408b698465308484fec5ebd68467ad8e62c096f36b7e80fc66007",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "bloch-label",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

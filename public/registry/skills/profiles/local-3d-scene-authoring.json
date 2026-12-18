@@ -1,0 +1,63 @@
+{
+ "category": {
+  "primary": "mesh-3d-pipeline",
+  "secondary": [
+   "game-engines-makers"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "The shape of the target (what the study proved). Both references (Unity 6 + URP, mechanisms only — census §3):",
+   "The workflow — study → compose → light → stage → overlay → gate.",
+   "Phase-2 remainder (named, unproven — do not claim)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "f19e4798f1cd0d8921f0f7e3ee659ccc2560567e1916bcc89194979df9cfc8db",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 3,
+   "fail": 5,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished 3D scene or mesh. Nothing was made with the skill for this page."
+ }
+}

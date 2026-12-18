@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "character-art-rigging",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Fresh generation for a new piece (no snapshot resumption from another character's or another register's work — the loop's fresh-round exception applies; the written job file…",
+   "Chained focused edits from accepted snapshots only — one focused change per edit, named for the change it makes; rejected snapshots stay on disk, cause-named, never resumed.",
+   "Keeper chain — every accepted version gets one line: file path | snapshot id | SHA-256 hash | what changed. The latest keeper is the only resume point.",
+   "Budget — attempts per round are capped by the job file's budget; a round that exhausts its budget stops and reports misses cause-named (Failure taxonomy), it does not silently…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "eb9315bb8d2dffef4032df8b5a01b65c3e5f7ffa650a2b8b20dfd004dafb9db9",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:263",
+    "text": "(`/opt/hatch/bin/remote-storage upload-file --path <file>`),"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 4,
+   "skip": 4,
+   "failed": [
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+ }
+}

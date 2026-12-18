@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-ardor - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-ardor</h1>
+<ul class="tags"><li><a href="/skills/category/game-engines-makers/">Game engines and makers</a></li></ul>
+<p>Operate/develop ardor, NTRanch&#x27;s game/app maker MCP server (138 tools, 0.3.0, re-derived from src/contracts.rs, the census of record, verified against the /opt install&#x27;s tools/list on 2026-12-08)…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version 949b4324d1e8, 26082 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Operate/develop ardor, NTRanch&#x27;s game/app maker MCP server (138 tools, 0.3.0, re-derived from src/contracts.rs, the census of record, verified against the /opt install&#x27;s tools/list on 2026-12-08): new projects, Genesis defaults and name clearance, project creation with the age-gate invariant, cast and canon, canon census, scenes, dialogue and safety surfaces, portrait-lock registration, keeper-chain registry ops, media-instrument groups 11-16 (colour, sheet, clip verify, rig, verdict pack, paint, vector), release handoff to 47 channels, and channel credential references. Use for any ardor tool call, any new NTRanch title&#x27;s scaffolding, or any refusal from its write gate (secret_value_refused, auth_kind_mismatch, canon_unverified, census_stale). Trigger keywords: ardor, create_project, record_default_ruling, record_clearance_sheet, run_canon_census, register_portrait, lock_portrait, register_chain, prepare_handoff, publish_preflight, colour_sample, sheet_build, verdict_pack_build.</p>
+<h2>When to use it</h2>
+<p>Use for any ardor tool call, any new NTRanch title&#x27;s scaffolding, or any refusal from its write gate (secret_value_refused, auth_kind_mismatch, canon_unverified, census_stale). Trigger keywords: ardor, create_project, record_default_ruling, record_clearance_sheet, run_canon_census, register_portrait, lock_portrait, register_chain, prepare_handoff, publish_preflight, colour_sample, sheet_build, verdict_pack_build.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Inspect first. Census the project&#x27;s existing assets and the target surface&#x27;s technical frame — formats, size budgets, rig and texture constraints — before producing anything.</li>
+<li>Lock the technical frame. Formats, budgets, and naming are fixed in writing before production; a change to any of them re-opens step 1.</li>
+<li>Asset manifest. Every planned asset gets a manifest entry in assets/asset-manifest.json before it is produced.</li>
+<li>Hero target first. Produce ONE hero asset to full standard and get it approved before producing its family. Families are never produced ahead of their hero.</li>
+<li>Deterministic normalisation. Family members are normalised by scripted, re-runnable transforms — same input, same output — never by hand-tweaks that exist only in a session.</li>
+<li>Scripted QA gate. Run scripts/asset_report.py project_dir (stdlib only; it reads project_dir/assets/asset-manifest.json, or a manifest path given directly).</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-ardor.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (31 KB)</summary>
+<img src="/registry/skills/demos/local-ardor.gif" alt="Terminal recording. A new adult project refused because it declares no age gate, then accepted once it does." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">A new adult project refused because it declares no age gate, then accepted once it does. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>5 passed, 4 failed, 2 could not be judged. Failed: adaptation-basis-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Attribution: the six-step structure is adapted from gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, HEAD 38c4a026), skills/disciplines/create-game-assets/SKILL.md; all…</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>949b4324d1e8a4c8e80a705e8298f82ddd02fdf9eddc96810d13636939437455</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 3 lines. SKILL.md:61: <code>`./target/release/ardor [--home &lt;dir&gt;]` (Rust pin in</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Found, 8 lines. SKILL.md:11: <code>release handoff to 47 channels, and channel credential references. Use for</code></td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-ardor.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

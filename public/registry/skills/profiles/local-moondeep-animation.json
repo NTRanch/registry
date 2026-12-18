@@ -1,0 +1,64 @@
+{
+ "category": {
+  "primary": "animation-production",
+  "secondary": [
+   "game-titles"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Pose vocabulary. A strike's value is its silhouette (the Middle phase's extended pose); rotating a standing body plate cannot synthesize a strike silhouette — or locomotion, turn…",
+   "No Move/Turn/Hit plate material exists — the body plate is a single fixed silhouette; root translation would glide it.",
+   "Arm range: the binder's arm-z curves wrap/discontinue beyond roughly ±90–125° — wide swings and overhead strikes sit outside the plates' honest range."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "3752402fbdd6c8b91beca74993032f05ed31e47445e592e4faa1037eda702dae",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation or effect. No piece was made with the skill for this page."
+ }
+}

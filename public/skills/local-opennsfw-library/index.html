@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-opennsfw-library - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-opennsfw-library</h1>
+<ul class="tags"><li><a href="/skills/category/corpus-research/">Corpus and research</a></li><li><a href="/skills/category/nsfw-lane/">Adult lane</a></li></ul>
+<p>Govern the OpenNSFW audio library (SFX pack + voice pack) for the NTRanch/adult lane: the pack terms operationalized (attribution, no-repackaging, no AI likeness replication, per-file CC checks on…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version ed0af5f2ee82, 16150 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Govern the OpenNSFW audio library (SFX pack + voice pack) for the NTRanch/adult lane: the pack terms operationalized (attribution, no-repackaging, no AI likeness replication, per-file CC checks on Freesound-sourced files), the staged primo voice-pack tree and how to pull a clip from it into a project manifest, the ingest procedure and catalog schema for new packs, and the trigger + seed spec for graduating the library into an NTRanch MCP. Use when pulling OpenNSFW primitives for comped audio assembly or reaction-engine assets, ingesting an OpenNSFW pack, checking whether an adult SFX/voice clip may ship, or when the MCP build is commissioned. Trigger keywords: OpenNSFW, OpenNSFWSP, NSFW sound pack, voice pack, adult SFX library, audio primitives, per-file CC check, NTRanch audio.</p>
+<h2>When to use it</h2>
+<p>Use when pulling OpenNSFW primitives for comped audio assembly or reaction-engine assets, ingesting an OpenNSFW pack, checking whether an adult SFX/voice clip may ship, or when the MCP build is commissioned. Trigger keywords: OpenNSFW, OpenNSFWSP, NSFW sound pack, voice pack, adult SFX library, audio primitives, per-file CC check, NTRanch audio.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Acquire from the project&#x27;s own hub (https://opennsfw.carrd.co/).</li>
+<li>Per-file licence capture before cataloguing. For hub/direct files, the pack terms PDF (staged with the pack) governs. For Freesound-sourced files, run §2.4 per file.</li>
+<li>Catalogue: one INDEX.tsv row per file, columns: file · pack · category · tags · duration_sec · intensity · license · license_source_url · author_credit · attribution_line ·…</li>
+<li>Stage under primo ~/.local/share/ntranch/audio-library/pack/ (XDG rule), with the pack&#x27;s terms PDF and an ATTRIBUTION.txt in the pack root, mirroring the voice tree&#x27;s shape.</li>
+<li>Nothing enters a project except through a manifest entry (§3.1 steps 2–3). UNDETERMINED and NOT CLEARED rows are excluded from pulls.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its output is explicit, so it was not recorded. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>6 passed, 4 failed, 1 could not be judged. Failed: adaptation-basis-stated, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>ed0af5f2ee8272a64ae7c002a88806b44393ed4d64a86d6f0465a6beb2e6bf30</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-opennsfw-library.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

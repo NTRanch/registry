@@ -1,0 +1,61 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Weights are CC-BY-NC. EnCodec and AudioSeal pretrained weights are never downloaded, loaded, or run — not for evaluation, not \"just to check\".",
+   "Generation is not on the table. This skill covers tokenization as a representation and watermarking as provenance.",
+   "Audio Silence Rule (from the torori skills) governs every flow designed here: files, hashes, metrics only; no playback path; ear verdicts are the Owner's acts.",
+   "Canon is never lossy. Locked references, admitted voices, and bit-exact DSP SFX are stored lossless."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "79d7a2e656321b1d65e6b1a0f1418091ce273b4c6c4f405bac7da811ce9485d5",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Two mechanisms studied clean-room from the audiocraft lineage (link-review RECORD §2, STUDY-ONLY for generation; studies of record…",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 4,
+   "skip": 3,
+   "failed": [
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is generated media. Nothing was generated for this page."
+ }
+}

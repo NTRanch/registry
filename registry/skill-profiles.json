@@ -1,0 +1,5115 @@
+{
+ "format": "skill-profile/1",
+ "checked_at": "2026-12-17",
+ "demo_cap_bytes": 307200,
+ "categories": {
+  "animation-grammar": {
+   "name": "Animation grammar",
+   "description": "Measured cadence and construction rules for authoring original animation."
+  },
+  "animation-production": {
+   "name": "Animation production",
+   "description": "Making character, scene and effect animation from start to finish."
+  },
+  "character-art-rigging": {
+   "name": "Character art and rigging",
+   "description": "Character design, art, rigs, and measuring faces and bodies."
+  },
+  "corpus-research": {
+   "name": "Corpus and research",
+   "description": "Finding, counting, admitting and searching source material."
+  },
+  "fathom-re": {
+   "name": "Reverse engineering",
+   "description": "Reading shipped files and games, and rebuilding from what was measured."
+  },
+  "game-engines-makers": {
+   "name": "Game engines and makers",
+   "description": "Building games, levels and scenes in the engines in use here."
+  },
+  "game-titles": {
+   "name": "Game titles",
+   "description": "Skills tied to one game."
+  },
+  "mcp-fleet": {
+   "name": "MCP servers",
+   "description": "Writing, testing and running MCP servers."
+  },
+  "measurement-gates": {
+   "name": "Measurement and gates",
+   "description": "Checks that measure something and return a verdict."
+  },
+  "media-generation": {
+   "name": "Media and audio",
+   "description": "Making or processing images, video, music, voice and transcripts."
+  },
+  "mesh-3d-pipeline": {
+   "name": "3D and mesh pipelines",
+   "description": "Scans, images and video turned into meshes, plus repair and sculpting."
+  },
+  "nsfw-lane": {
+   "name": "Adult lane",
+   "description": "Skills whose main subject is the adult content pipeline itself."
+  },
+  "process-craft": {
+   "name": "Process and craft",
+   "description": "Planning, review, teaching, memory and writing skills."
+  },
+  "publishing-release": {
+   "name": "Publishing and release",
+   "description": "Getting work into stores and registries, and checking it arrived."
+  }
+ },
+ "profiles": {
+  "local-3d-scene-authoring": {
+   "category": {
+    "primary": "mesh-3d-pipeline",
+    "secondary": [
+     "game-engines-makers"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "The shape of the target (what the study proved). Both references (Unity 6 + URP, mechanisms only — census §3):",
+     "The workflow — study → compose → light → stage → overlay → gate.",
+     "Phase-2 remainder (named, unproven — do not claim)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "f19e4798f1cd0d8921f0f7e3ee659ccc2560567e1916bcc89194979df9cfc8db",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished 3D scene or mesh. Nothing was made with the skill for this page."
+   }
+  },
+  "local-ache": {
+   "category": {
+    "primary": "mcp-fleet",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Census first. Gather the device class's primary records: its Buttplug protocol definition, its IoST record, and/or the manufacturer specification.",
+     "Map class → capabilities. Translate each stated feature into the unified model: a gate-vocabulary feature (Vibrate 20, Rotate 20, Pump 3, Thrusting 20, Fingering 20, Suction 20…",
+     "Unmapped stays unmapped. A capability outside the gate's vocabulary — an electrical modality above all — is carried with no max, refused by the gate by name…",
+     "Class E marking. If the device is electrical, mark it Class E at declaration (class_e = true on an XToys declaration; class_marks on the unified device record) and set…",
+     "Verify by discovery. With the device declared/connected, call ache_devices / ache_device and check the unified record against the census: id, provider, capabilities and maxima…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "974059b640885f4d5da0873cc0bceac051845f914f1deadd88368a81edaacf9c",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 8,
+      "at": "SKILL.md:386",
+      "text": "Run: `cargo run` in `companion/` with those set. Tests:"
+     },
+     "credentials": {
+      "found": true,
+      "count": 8,
+      "at": "SKILL.md:125",
+      "text": "9. **No credentials in config, ever.** Config names"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 6,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "attribution-present",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-ache.gif",
+    "poster": "local-ache.webp",
+    "bytes": 24425,
+    "sha256": "d55d7ead5e2383abd99d2eedfe783749c7ff85b00d9a552447cd010a6da18578",
+    "seconds": 6.2,
+    "recorded": "2026-12-17",
+    "caption": "The server on its mock transport: it starts disarmed, and an output call is refused until someone arms it. No device is contacted.",
+    "network": false
+   }
+  },
+  "local-animation-grammar-atlas": {
+   "category": {
+    "primary": "measurement-gates",
+    "secondary": [
+     "animation-grammar"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Range first — frames 1–12 with matched end values (f12 = f1 at rest; wrap step 0.000000).",
+     "Keys second, sparse — 1, 3, 6, 9, 12.",
+     "Curves last — Auto family for the action; one deliberately pulled Free handle into the settle key."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "3ec94fad03e82b040dae1d3e78f53f9e18fa8d7db28a66b62a820ae1b2a4eed6",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:54",
+      "text": "- Fetch `GET https://danbooru.donmai.us/posts/<id>.json` through the estate connector's credential"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 4,
+     "fail": 3,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-ardor": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Inspect first. Census the project's existing assets and the target surface's technical frame — formats, size budgets, rig and texture constraints — before producing anything.",
+     "Lock the technical frame. Formats, budgets, and naming are fixed in writing before production; a change to any of them re-opens step 1.",
+     "Asset manifest. Every planned asset gets a manifest entry in assets/asset-manifest.json before it is produced.",
+     "Hero target first. Produce ONE hero asset to full standard and get it approved before producing its family. Families are never produced ahead of their hero.",
+     "Deterministic normalisation. Family members are normalised by scripted, re-runnable transforms — same input, same output — never by hand-tweaks that exist only in a session.",
+     "Scripted QA gate. Run scripts/asset_report.py project_dir (stdlib only; it reads project_dir/assets/asset-manifest.json, or a manifest path given directly)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "949b4324d1e8a4c8e80a705e8298f82ddd02fdf9eddc96810d13636939437455",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Attribution: the six-step structure is adapted from gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, HEAD 38c4a026), skills/disciplines/create-game-assets/SKILL.md; all…",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 3,
+      "at": "SKILL.md:61",
+      "text": "`./target/release/ardor [--home <dir>]` (Rust pin in"
+     },
+     "credentials": {
+      "found": true,
+      "count": 8,
+      "at": "SKILL.md:11",
+      "text": "release handoff to 47 channels, and channel credential references. Use for"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 5,
+     "fail": 4,
+     "skip": 2,
+     "failed": [
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-ardor.gif",
+    "poster": "local-ardor.webp",
+    "bytes": 31446,
+    "sha256": "df4093a284179a2381e5191eabffaf5952d7bc260deed5ae474989dd15b9606b",
+    "seconds": 6.5,
+    "recorded": "2026-12-17",
+    "caption": "A new adult project refused because it declares no age gate, then accepted once it does.",
+    "network": false
+   }
+  },
+  "local-audio-mechanisms": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Weights are CC-BY-NC. EnCodec and AudioSeal pretrained weights are never downloaded, loaded, or run — not for evaluation, not \"just to check\".",
+     "Generation is not on the table. This skill covers tokenization as a representation and watermarking as provenance.",
+     "Audio Silence Rule (from the torori skills) governs every flow designed here: files, hashes, metrics only; no playback path; ear verdicts are the Owner's acts.",
+     "Canon is never lossy. Locked references, admitted voices, and bit-exact DSP SFX are stored lossless."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "79d7a2e656321b1d65e6b1a0f1418091ce273b4c6c4f405bac7da811ce9485d5",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Two mechanisms studied clean-room from the audiocraft lineage (link-review RECORD §2, STUDY-ONLY for generation; studies of record…",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 4,
+     "skip": 3,
+     "failed": [
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is generated media. Nothing was generated for this page."
+   }
+  },
+  "local-boudoir-templates": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. Enrolment mechanics",
+     "2. Gates (verifier clause)",
+     "3. Bloch labels",
+     "4. Families and version state of record. Versioning is the two-register rule: boudoir is in the development register (SemVer 0.MINOR.PATCH); a family landing is a MINOR bump…",
+     "5. Consuming templates — template_resolve.",
+     "6. Authoring — cookbooks, links, skills. The cookbook fold (0.4.0) made boudoir an authoring surface, not just a store.",
+     "7. Landing discipline",
+     "Install status (/opt) — INSTALLED, verified 2026-12-08."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "60a7b596f698532ba4ade9e48fcc66d19879fa3a7c9907b342c6ba6dd627b52a",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 2,
+      "at": "SKILL.md:100",
+      "text": "warnings, `cargo fmt --check` clean."
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 6,
+     "fail": 3,
+     "skip": 2,
+     "failed": [
+      "adaptation-basis-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-boudoir-templates.gif",
+    "poster": "local-boudoir-templates.webp",
+    "bytes": 11394,
+    "sha256": "23b2412cf0e7190d9b03ce2172ba286e3be42773e6ecf2a83eb21b14a0b47ba8",
+    "seconds": 5.9,
+    "recorded": "2026-12-17",
+    "caption": "The validator refusing a document whose format it does not know.",
+    "network": false
+   }
+  },
+  "local-cinematic-locked-3d": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Fix the production frame first: 1080p, 60 fps, one set, one low frontal framing, locked for the whole span. Any urge to move the camera is a different family.",
+     "Choose the phrase cadence (0.150–0.550 s) and state it in the scene spec; all phrase motion phases to it.",
+     "Author beats as tempo maps, not pose changes: the phrase accelerates/decelerates; verify in the change series that accent beats stay small (≤ ~12 luma) — a big jump means a…",
+     "Place rests in 0.300 s units (18 f at 60 fps) as phrase punctuation; a terminal rest cluster (coda) is the family's measured closing shape in two members.",
+     "Light the set for rhythm: one practical/neon/bokeh source family carries background interest so the locked frame stays alive without camera help.",
+     "Sound as one cue field in neemu form, dense short voiced phrases over transient onsets; no stem claims.",
+     "Span 60–100 s, one shot. Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4a982d359e729b287fa85945c769784b1a02593373f2a6e41fa6b9737d6ce4f1",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source models or sets reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-cups-measurement": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Build read. A true plane section of her admitted build at her authored apex station (spec bust.z × z_scale) with the section instrument (triangle-cut loops; the torso loop is the…",
+     "Calibration + inversion. L4 fills at h = 1 across the slider range, read with both instruments (ring 24 and the plane section at its centre).",
+     "Adaptive local refinement. The coarse sweep's convex segment misreads under piecewise-linear inversion (Sadie: −0.6674 cm of circumference before refinement).",
+     "Fill. GIRL set = defaults + the inverted slider + the height solve; twin-bake; read rings 24/18; delta → nearest rung of the v1.1.0 ladder."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "d134006461e56a325558b3af978f38913c1b14897da56ecfb42e566b7e91a3d3",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+   }
+  },
+  "local-daddy-style": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [
+     "process-craft"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Explicit contracts. Every function states what it requires and what it guarantees.",
+     "Assertions stay in. Contract violations are defects, and defects fail loudly at the point of violation — in tests and in debug runs alike — never as silent fallbacks, defaulted…",
+     "Bounded work, named bounds. Every loop, queue, buffer, retry, and accumulation has a bound, and the bound is a named constant with a reason.",
+     "Typed errors. Failures travel as typed error values that name the refusal (the crate's LoopOpen { start, end } is the house shape).",
+     "Determinism. Progression is a pure function of ticks and events.",
+     "No hidden behavior. No hidden allocation on hot paths, no ambient state, no side effects a signature does not declare, no configuration that changes behavior from outside the…",
+     "Safety first. When a rule here conflicts with speed or convenience, safety wins and the tradeoff is written down where the next reader will find it."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "8d124cef646fb9d2c0b484fd1211199943fe4c315a8dc142352a064e5d721dd5",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 3,
+      "at": "SKILL.md:83",
+      "text": "- `cargo test` — the full suite, including the refusal-path"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-demucs-oracle": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "The seat",
+     "Weights gate — before ANY load, every time weights change.",
+     "The deterministic harness. scripts/demucs_harness.py --weights gated safetensors --input wav/ogg 44.1 kHz --outdir dir --device cpu|cuda:0",
+     "What the numbers said (proof of record). Synthetic control (four synthesised stems mixed by exact summation — ground truth known bit-for-bit; 44.1 kHz stereo, 24 s), gain-fit SDR…",
+     "Product shapes",
+     "Standing law for this seat",
+     "Skill-trust. Record the outcome at lane close via ~/workspace/bin/skill-trust.py record (self-reported unless independently gated)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "d35de6976aed0988f8d43555eaf8a41ab442329f7ab48d4977db5092a344f49e",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:182",
+      "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Needs a GPU model run, and none was made for this page."
+   }
+  },
+  "local-dialogue-ensemble-scenes": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Stage the lineup: one shared framing, all speakers in frame, arranged so a head turn reads across the group.",
+     "Score speech as reactions: each line is a beat chain — speaker's head/expression move, then reactions ripple across the lineup with timed offsets.",
+     "Keep bodies small: below reaction scale, bodies stay; reserve one full-size event per long scene at most (corpus: one, at 74.6 s of 83.1 s).",
+     "Close the loop: the final beat returns the lineup to the opening arrangement; a short closing park (≤ ~0.55 s) at the seam is the measured shape.",
+     "Text cards as props: any in-scene text is a physical object in the set, authored, English.",
+     "Sound: voiced phrases at speech lengths (0.2–2.0 s); cue field in neemu form; no stem claims.",
+     "Freeze and double-render; verify the seam across two iterations (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "74ae5c8ca17e982867de1539341c8179e3b8c739570119b83b1b7275d5d0c3cd",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no dialogue content, cast designs, or sets reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-doujin-corpus": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "neemu_register_work — §1/§5 intake: register the work (media hashed; idempotent by content hash). A Tier T claim requires rights evidence in the call.",
+     "neemu_validate_ingest — validate-first pre-flight; mints the PreflightRecord every extraction tool requires as preflight_id.",
+     "neemu_screen_work — §3: record the screen determination (evidence-based, fail-closed; a blocklist hit, any risk flag, or no positive adult evidence excludes, reason recorded).",
+     "Extraction (§4, cleared works only; every call takes work_id + preflight_id): neemu_segment_scene (deterministic scenes; read-only), neemu_extract_faces (→ EXPRESSIONS.md…",
+     "Voice lane: neemu_assess_voice_clonability (two-axis verdict — rights via a complete structured ConsentArtifact, plus technical sufficiency), neemu_derive_voice (a NEW estate…",
+     "Reads and export: neemu_list_records (bounded, paginated; gate records stay listable on excluded works — the refusal trail — while extraction kinds on a non-cleared work refuse)…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "76b2076cbab10058382967042f2dd0efb98a09a98e105570aa7d3c6d87084b57",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:69",
+      "text": "estate Danbooru connector's credential mechanism, paced at one"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 6,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-drawn-pose-cadence": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Fix the base grid first. Choose the substitution grid (100 ms steps, a 6-frame grid at 60 fps, or an image-index bank) and the drawing count.",
+     "Cast the poses. Draw the extended poses the piece will spend its time in (4 extended poses carried 1657354's 28 frames).",
+     "Place the anchors. Assign the long exposures (0.5–1.9 s) to the poses that carry the beat — a turn, a held look, the terminal state.",
+     "Decide the loop shape explicitly: exact closure, bank return, phrase near-return with extension, or one-shot to black.",
+     "Add accent tracks on separate clocks. Iris/eye state, hair, particles, a graphic accent layer, a late colour-state change — each gets its own timing track, phase-offset from the…",
+     "Grade and field. Commit to one flat field hue family and a dark contour of median 2–6 px at delivery raster. Keep any saturated accent under ~3% of sampled pixels.",
+     "Audio last, if at all. Silence is the family default. If a track exists, keep it sparse and quiet (family reference: RMS ≈ −35 dBFS, onsets at ~2-cycle spacing)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "6431bb8971e105df193b4347bf97c776a6ee1c7b7a5f48b9467f5b2ebde1e70d",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-emissive-3d": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Build the dark stage first. Environment at near-black with a single committed dark hue family; verify the frame edges read dark (family reference: edges ≥ ~60% darkest bin in the…",
+     "Shade the subject by surface, not contour. Fitted material shading + occlusion establish the silhouette; keep gradient rolloff soft at the boundary.",
+     "Add emission as its own component. A light/material layer whose intensity can pulse, travel, and trail secondary motion independently of the base shading.",
+     "Choose the camera shape: locked single view, or a small number of cuts on a regular spacing (family reference: 3 setups, 10.000 s apart). No drifting in-between.",
+     "Choose the motion regime: a short local drive (family reference: 10 f / 0.334 s, r = 0.805) with trailing secondary motion, or slow sway with travelling emission inside longer…",
+     "Audio: pick regime A (cycle-locked transients + ambience bed) or regime B (sparse accents + voiced bursts).",
+     "Freeze the scene spec (D-1397) and double-render to verify byte-identity before the piece counts as authored."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "28864b26113410e0bce1c40449f68e697221f61183af102dd4943702ad90a82c",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source frames, models, or audio reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-finish-tranches": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "(a) Lightmap UV — append-only TEXCOORD_2",
+     "(b) AO bake — Cycles, control first, cross-checked",
+     "(c) Hair audit — per girl, against her own keeper (D-H1 pattern).",
+     "(d) Toon integration check",
+     "(e) Rig preservation — accessor byte-identity",
+     "Verdict pack (rule 9, throughout)",
+     "Cast-derivation template. Transfers unchanged to every girl: the island-rule TEXCOORD_2 authoring, the validated Cycles bake settings + its planted control, the flood-fill…",
+     "Sources of record. ~/workspace/finish-programme-20261201/PROGRAMME.md (gate set, pilot order, the TEXCOORD_2 amendment) + PRIMA-RECORD.md (all measurements cited above, tooling…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "fec6e4198e99d4045875d98b1b9640e7e264ed593991e8884afc701727f3a71b",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+   }
+  },
+  "local-fleet-parametric-builds": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "0. Governance and intake",
+     "1. Parametric build (D-654 builder)",
+     "2. Panel completion (36 → 57 targets). The builder authors 36 Fac_ targets per girl; the base panel of record carries 56 Fac_ keys.",
+     "3. Springs payload — derive by key, then probe.",
+     "4. Gates — A10.2 census + A10.1 battery",
+     "5. Pin admission. The panel-completed blend + GLB hashes are her pin artefacts of record; the raw build blend/GLB are retained beside them as the build artefact.",
+     "6. Ledger lessons that bind this route",
+     "7. The Alma pattern — when the only independent model is inadmissible."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "3e80b303b8e06bbc3d540957fcda2235293f4c9214dff66d33d515fbc5e186f6",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:69",
+      "text": "`blender --python build_character.py -- <workdir> <spec.json>`"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+   }
+  },
+  "local-frame-exact-long-loop": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Author the loop as a cycle from frame 0: in the scene spec (D-1397), the terminal state is the opening state — same configuration, same phase for every secondary cycle.",
+     "Block the arc as returning phrases: accent beats are excursions; each phrase's exit configuration is the next phrase's entry, and the final phrase's exit is the opening…",
+     "Give the span an internal long cycle (corpus reference ~6 s) so sub-phrases breathe at loop scale.",
+     "No seam devices: no fade, dip, or cut at the boundary; if the render needs one, the construction has failed.",
+     "Verify at the measure: decode first and last states; seam MAE on the 96 px gray raster must land at measurement precision (target ≤ 0.01; corpus 0.003), and the endpoint must be…",
+     "Audio separately: score the track as a one-shot field unless an audio loop is separately constructed and measured.",
+     "Freeze and double-render — for a loop, render two consecutive iterations and verify the seam inside the render, not just the spec."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "f2de74360918278501b21e1d891421048051216578b7e3f094b185521a7bc169",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 5,
+     "fail": 5,
+     "skip": 1,
+     "failed": [
+      "source-named",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-full-cadence-scenes": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Set the clock: a 3-frame local cycle at the delivery rate (or declare the one-shot exception: no cycle, continuous cadence only).",
+     "Forbid holds in the spec: every frame changes; the hold-run count is a gate metric (target 0–4 per piece, none structural). Stillness, if wanted, is another family's grammar.",
+     "Declare the structure: exact/near loop (author the terminal state as the opening state), one-shot (terminal state free), or image-timed GIF structure (working delays + scored long…",
+     "Beats are amplitude, not pauses: the principal beat is the largest state change inside continuous motion (corpus luma peaks 4.104–57.206).",
+     "Sound by declaration: dense onset field in neemu cue form, sparse commentary, no stream, or a declared null track.",
+     "Camera locked.",
+     "Freeze the spec and double-render."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "c9ef3dfe394bfb53525b3bc59f0d8e968cb4acb5b90dc32e28654d2cb00cfaac",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-game-localization": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Extract the full inventory exactly as in B step 1, carrier tags on, templates stored in their {0} form as extracted.",
+     "Lock the glossary (§3.1) before drafting.",
+     "Translate (local draft + human review, §3.2).",
+     "Ship as a pre-populated XUnity translation file via loc_pack_xunity (§3.3), live MT disabled or local-only so unmatched strings surface visibly instead of being silently…",
+     "Font handling pointed at the game's own dynamic SDF; verify in-game.",
+     "Image carriers handled statically by override, never reinjection: ResourceRedirector texture override for the logo class — no .assets rewrite.",
+     "QA playthrough + workbook fix loop (§4)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4d92e33e40d87567dcd3b2f2b9fde000e7828fec5fc29f86ccdb1c6847823c8b",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 4,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-game-localization.gif",
+    "poster": "local-game-localization.webp",
+    "bytes": 9390,
+    "sha256": "bc79a88ea0f122d1360f4b99600dd4aaba447dcbc37cc37ec042ea6cb70e252f",
+    "seconds": 4.1,
+    "recorded": "2026-12-17",
+    "caption": "A localisation workspace opened on a tiny made-up game.",
+    "network": false
+   }
+  },
+  "local-gametoml-cure": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Reproduce firsthand. Run the checker --full on the home yourself and read the finding from its output. Never cure from a census summary or another lane's report of the finding.",
+     "Close the attribution from sealed records.",
+     "Confirm the bytes are accounted before touching paper.",
+     "Back up inside scratch/. Copy the pre-edit game.toml to home/scratch/game.toml.bak-date-gametoml-cure and hash-verify it identical before editing.",
+     "Edit exactly two places.",
+     "Diff-verify. Diff the edited file against the backup: exactly the intended lines changed (the provenance append + the one removal-set line).",
+     "Re-verify. Re-run the checker --full: the home must read CLEAN, rc=0 (the standing notes — a host-tagged reference part not checked from here, scratch occupancy = your backup —…",
+     "Record + point. Seal the lane record with the finding, the attribution chain (seals cited), the diff, and the post-cure checker output."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "8cb4328607cba6da0c30637d4f024174a744abae0bde6674ab6f79a022a77c70",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:129",
+      "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-hands-on": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Pick the real system (fixed-step sim, reaction profile, safety router, format border) and name the real Rust module the learner will read after playing.",
+     "Design the exercise in CURRICULUM.md terms: the player performs the system's operation; success pays out as live feedback on the level's host, whose reactions run on the same…",
+     "Record the host first in CAST.md (identity, palette, kink/dynamic, sensitivity sketch, Evaluation block reading exactly pending — Owner play).",
+     "Author the reaction profile as data (SensitivityProfile: gain, threshold, reservoir_capacity, reservoir_rate, refractory_ticks) — a level never branches on who the host is.",
+     "Gate it: cargo build --release, ./target/release/hands-on --demo scripted smoke, plus the local-daddy-style gates. No verdict exists until the Owner plays it."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "a0463ee93f0c1b149bce4fe96278d5cc3ae2125851b6472519c0b64770565ea7",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:191",
+      "text": "5. **Gate it**: `cargo build --release`, `./target/release/hands-on --demo` scripted smoke, plus the…"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-held-cel-animation": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Budget the motion. Decide the hold-run target first (family density: roughly 4–9 runs per second of span at the stillness threshold — 127–243 runs over 18–48 s).",
+     "Draw poses to be held. Each keypose must survive a 36–65 frame park at act boundaries; compose holds as finished frames, not as in-between leftovers.",
+     "Choose the hold shape per passage: parked holds (long runs, exact or near repeats) or phased micro-holds (short runs riding a slow local cycle, family reference 6 frames).",
+     "Place the principal beat sparsely — the corpus's largest incoming changes are single events (luma 20.959, 6.685, 33.188); the beat reads because the field is still.",
+     "Camera locked (or ≤ 1 px drift); reframing spends motion budget like any other event.",
+     "Sound, if any, is commentary: discrete onsets in neemu cue form, deliberately not locked to the visual cycle; silence is the family default (two of three).",
+     "Freeze the spec and double-render."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ab1ce1b7c7e2ace94a5ff594275bb6324fd7b84e60570f7125cf7026f4f6dfd5",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-held-composition-2d": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Finish the composition first — a complete drawing that can carry the whole span unaided. This is the family's real cost centre; budget for it.",
+     "Decompose into cycle layers: breathing, hair, cloth, blink — each an independent small-amplitude cycle with its own period (corpus reference ~1.1 s for the principal cycle)…",
+     "Amplitude discipline: keep every cycle small enough that the accent-beat series stays whisper-scale (≤ ~4 luma over a long span; ≤ ~9 in a short piece's closing passage).",
+     "Build, don't cut: intensity accumulates by cycle amplitude/frequency drift over the span (the long member's slow build), never by re-posing.",
+     "Optional slow push-in as a layer scale tween on short pieces.",
+     "Declare the endpoint: near-return one-shot, hard stop, or a deliberately phase-closed loop.",
+     "Freeze the spec (drawing + cycle layers) and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "10c26314606739b8abe9b3d8ebe62a32a9022cbc8fea941130727b6510ad7aa9",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source drawings reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-house-style-3d-ensemble": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Fix the house look for the production line: one model family, one shading/lighting register per set type. The look is the invariant; hands may vary.",
+     "Build the architecture: one dressed interior, ensemble staging, one shot, 50–130 s. Block beats as a sequence of configurations of the same set.",
+     "Mark beats without cutting: choose the production's beat device — lighting-state changes, reframes/coverage alternation, or an in-scene display beat — and use it consistently.",
+     "Set the production's own phrase cadence (corpus range 0.150–0.500 s) in its spec; do not borrow another production's.",
+     "Holds only as devices: a title/framing park is allowed and measured (≤ ~2.7 s in corpus); parked cadence is not.",
+     "Sound: dense cue field in neemu form; dialogue-length spans are a declared second-half device, not a default.",
+     "Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4971cf2ee574f685075da5c26fd13f01f2b43bd60d770b68fa7d2cd55675b69f",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-hypno-technique": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [
+     "media-generation"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Study the corpus — corroborated subset only (§2).",
+     "Author estate-original text (§1 law): session script structured per T6; hidden set per T4.",
+     "Voice via torori — locked reference performance per heroine (Aria discipline); a reference swap is a re-approval.",
+     "Assemble layers per T3, stems kept separate for T8.",
+     "Encode the hidden layer with T1/T2 via converter (a) — landed (§5; subliminal-encode/1 in crates/torogao-cli/src/subliminal.rs, present at origin/main e8a7847d, 2026-12-01).",
+     "Verify with T11 null-calibrated decode (§3). Ship only with the Addition D provenance manifest (§4)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ec298f7100ebf7126c215f760b4d8d7f39b3b97f3631a9cb72a06cae2d472eb7",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 7,
+     "fail": 3,
+     "skip": 1,
+     "failed": [
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-image-chain-sequences": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Author the image bank first. Discrete images in a fixed order; each must be a deliberate pose/state, because the cut is the beat. Count the bank (family range 8–148 images).",
+     "Write the exposure table. One exposure per image, in the scene spec (D-1397): working images in the tens-to-hundreds of ms; structural images (opening, principal beat, closing) at…",
+     "Declare closure. Exact return to the opening image, near return, or open chain. If it closes, the last image's exposure is part of the loop's rhythm.",
+     "Optionally mark a sub-chain cycle in image indices (family reference: 11 images) for a recurring passage; verify by autocorrelation over image indices, not seconds.",
+     "Register the frames. Keep the frame locked or reframe by ≤ ~2 px between images; check registration visually across the principal beat.",
+     "Field and line. One field colour framing the subject where the composition wants it; hard-edged shading; line register 1–4 px median dark runs.",
+     "Freeze the spec (images + table) and double-render."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "467adb601eeb6ec345ddeba56b071e9a7aa60af154a91b1ece4f1aa87d6e16da",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source images reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-image-text-translation": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [
+     "game-engines-makers"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Extract. UnityPy (MIT, scripted) for the inventory + manifest; AssetRipper (GPL-3.0, script route only, never linked) for visual browsing.",
+     "Triage (manual, unavoidable). Classify each text-bearing texture: (a) flat UI/signage on solid or simple background, (b) text over illustration, (c) text integrated into the art…",
+     "Detect. Comic Text Detector (GPL-3.0 — external command only, never vendored/linked into ardor) gives boxes, text lines, and the per-pixel segmentation mask the inpaint and…",
+     "OCR. Per crop, §2. Via loc_ocr_image for singles (the image's sha256 is ledgered; the reading lands UNVERIFIED).",
+     "Translate. In context — whole texture / whole scene batch, glossary in hand — via the workspace's configured local engine (loc_translate_job class).",
+     "Inpaint. §3. Flat fill before neural, always.",
+     "Re-typeset. §4. Horizontal English, auto-fit to the cleaned mask.",
+     "Reinject or override. §5. Override is the default for Unity builds; reinjection is the exception with rules."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ffe081f864264bbd4b8717d0fd5d11cfe4fa5aa203b46315bc5785bc89e93507",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 6,
+     "skip": 1,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "attribution-present",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Needs a GPU model run, and none was made for this page."
+   }
+  },
+  "local-kotama-style": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Fresh generation for a new piece (no snapshot resumption from another character's or another register's work — the loop's fresh-round exception applies; the written job file…",
+     "Chained focused edits from accepted snapshots only — one focused change per edit, named for the change it makes; rejected snapshots stay on disk, cause-named, never resumed.",
+     "Keeper chain — every accepted version gets one line: file path | snapshot id | SHA-256 hash | what changed. The latest keeper is the only resume point.",
+     "Budget — attempts per round are capped by the job file's budget; a round that exhausts its budget stops and reports misses cause-named (Failure taxonomy), it does not silently…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "eb9315bb8d2dffef4032df8b5a01b65c3e5f7ffa650a2b8b20dfd004dafb9db9",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:263",
+      "text": "(`/opt/hatch/bin/remote-storage upload-file --path <file>`),"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 4,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+   }
+  },
+  "local-long-cycle-full-cadence": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Set the cycle in seconds first (estate range: 0.13–1.40 s; pick the period the beat needs, then derive the frame lag from the delivery rate — never the reverse).",
+     "Author all motion as phase of the cycle: poses, accents, and secondary motion share the cycle clock, as in B2-5 — but at this period the cycle is perceptible as rhythm, so phrase…",
+     "Keep cadence full: no hold longer than the family's incident scale (founding still runs ≤ 13, median 0); if a passage wants stillness, shrink phase amplitude instead.",
+     "Score the scene as sounded: voice/onset density is part of the founding signature (median 191 onsets); a silent render exits the grammar toward the loop families.",
+     "Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "dcb1abb8dac003db5345f1504e07b1b81514583f328ec4864090f873515c7c11",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-lovense-api": {
+   "category": {
+    "primary": "mcp-fleet",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Read references/API-REFERENCE.md; check the gaps register there before asserting anything about terms, rate limits, or the Unity plugin (all unverified as of 2026-10-18).",
+     "Design patterns against the reference ranges; author them as data (name, rule/strength or action list, bounded timeSec), never as ad-hoc strings in code paths.",
+     "Implement behind the bridge interface; extend the mock first, write the adversarial tests (clamp beyond ceiling, stop mid-pattern, disconnect mid-pattern, panic during connect)…",
+     "Report exactly what ran: build/test counts, which routes were exercised, and against mock or real hardware — never blur the two."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4093637821a3eb6540e11c3b837bf0722d7db5c18fee08f379819d8454142155",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:109",
+      "text": "- **the Owner's developer credentials are his.** The API key/token is never"
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-lovense-api.gif",
+    "poster": "local-lovense-api.webp",
+    "bytes": 12791,
+    "sha256": "bb4c8bac612279933beb5b2a93221b3374711351c42aac83da83c8cfdca5a308",
+    "seconds": 5.7,
+    "recorded": "2026-12-17",
+    "caption": "The call the API guide describes, sent to a disarmed server on its mock transport, and refused. No device is contacted.",
+    "network": false
+   }
+  },
+  "local-matte-harness": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "The default cutout premultiplies. rembg's default is Image.composite(img, empty, mask) — RGB premultiplied against black and zeroed under alpha=0.",
+     "Background colour comes from the SOURCE, never a cutout.",
+     "Guarantee a probability alpha before normalising."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "d63baf43f8b8d96f5f451a3044f1ac77f3b7b49c8e2cc422049f636c67c5c125",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:179",
+      "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 6,
+     "fail": 4,
+     "skip": 1,
+     "failed": [
+      "source-named",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Needs a GPU model run, and none was made for this page."
+   }
+  },
+  "local-mature-avatar-pipeline": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [
+     "character-art-rigging"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. Write the Lua helpers first. No character is touched until the helpers exist.",
+     "2. Trial on ONE character in scratch space. Pick one character (Séraphine was the trial subject). Run headless:",
+     "3. Adversarial cases. Feed the script malformed inputs (missing sprite, wrong color mode, missing params, out-of-range values) and verify each is rejected with a precise error…",
+     "4. Compare against the reference — honestly.",
+     "5. Phone-readable comparison, then fleet approval.",
+     "6. Atlas contract is sacred. Variant sheets keep the identical grid as the base sheets (light-show: 96x192 cells, 4 frames/row, 6 mood rows) so they stay drop-in compatible.",
+     "Activation. A dedicated activation tool wraps this skill at load time.",
+     "Available connectors. Use muse.connector_search to find the current connector docs before following recovered instructions."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "839cc9e187f0410f06217b7b76d591f27d66c77f00bee179134e9e0a7442a3f8",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-mesmer": {
+   "category": {
+    "primary": "mcp-fleet",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "The consent profile is the consent act. Mesmer generates nothing for a user without a consent profile: a typed, versioned record the user creates in an alert state, beginning with…",
+     "The envelope bounds everything. Consent attaches to the envelope — the classes, themes, bounds, and ceiling in the profile.",
+     "Disclose-before-deliver, fail-closed. Everything mesmer delivers is written to the disclosure log in full — every line, layer, and encoded payload — before the caller sees it.",
+     "Consent cannot grow in trance. Envelope-widening amendments (adding a class, raising the ceiling, raising max session minutes, adding a grant) require a fresh alert-state act and…",
+     "Revocation is total, immediate, and ungated.",
+     "Longitudinal programmes are expiring grants.",
+     "Grounding and the off-ramp cannot be disabled.",
+     "Standing content rules. No suggestion class may target the user's ability to refuse, stop, or remember the disclosure log's existence."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "6e4089e73ba74b8187981f174caebddaa2ae6ad39e52a9ec2bd31fbd6b81dd97",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 2,
+      "at": "SKILL.md:312",
+      "text": "- Build and test in the repo: `cargo build --release`,"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 4,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-mesmer.gif",
+    "poster": "local-mesmer.webp",
+    "bytes": 8097,
+    "sha256": "17dbb19f702ff141eae810674d2f12cfecb4c2830ac26f26a1ee2a2a3a79fc26",
+    "seconds": 4.0,
+    "recorded": "2026-12-17",
+    "caption": "The server refusing to open a session when no consent profile exists.",
+    "network": false
+   }
+  },
+  "local-mlp-energy-lora": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Intake. model_gate.py every source LoRA before any load — no exceptions; extracts are derived artefacts and get the same gate on the way out (step 5).",
+     "(Stacks only) Check pair interference in weight space — cheap, factors only, no ΔW materialisation:",
+     "Extract, one LoRA at a time:",
+     "Read the report before rendering anything.",
+     "Gate the extract with model_gate.py. The extract is a new artefact with the source's provenance stamp; it does not inherit the source's PASS.",
+     "Verify by render — three arms, everything else held constant (same base, prompt, seed, size, frame count; stacked arms at the same multipliers; step count at the driving LoRA's…",
+     "Measure, then show. Extract each arm to a PNG frame directory (frame_%04d.png) and run:",
+     "The eye verdict is the gate. Present contact sheet + clips to the Owner."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ea229a1210e70d2e31ee4b95ef1f8e27fc6b7ee91cdab5b0c02d78db817b8fc0",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 4,
+      "at": "SKILL.md:112",
+      "text": "python3 scripts/pair_analysis.py --a <loraA.safetensors> \\"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 6,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "study-marker-where-forbidden",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Needs a GPU model run, and none was made for this page."
+   }
+  },
+  "local-moondeep": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "What this project is. A painterly fantasy adventure RPG: Solenne, a proud knight, and Umbra, the cursed alter ego who shares her body.",
+     "Documents of record",
+     "The architecture law",
+     "Numbers and determinism",
+     "Gate discipline",
+     "Style, texture, and audio rules",
+     "Attribution and hygiene",
+     "Shell — Slint + Android (centrally added)"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "eb90a47edfb4185b13cb306711ee65368bdbdde2d0a61bf912302eae8a171e95",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:144",
+      "text": "- Packaging precedent is Torogao Mobile's hand-rolled pipeline (`cargo ndk -t arm64-v8a -t x86_64`, `build.rs`…"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-moondeep-animation": {
+   "category": {
+    "primary": "animation-production",
+    "secondary": [
+     "game-titles"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Pose vocabulary. A strike's value is its silhouette (the Middle phase's extended pose); rotating a standing body plate cannot synthesize a strike silhouette — or locomotion, turn…",
+     "No Move/Turn/Hit plate material exists — the body plate is a single fixed silhouette; root translation would glide it.",
+     "Arm range: the binder's arm-z curves wrap/discontinue beyond roughly ±90–125° — wide swings and overhead strikes sit outside the plates' honest range."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "3752402fbdd6c8b91beca74993032f05ed31e47445e592e4faa1037eda702dae",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation or effect. No piece was made with the skill for this page."
+   }
+  },
+  "local-multi-animator-3d-set": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Hold the figure and the render register constant across the set — that constancy is the set's identity; it is verified by eye (D-1410 thumbnail recognizability), not by timing…",
+     "Assign each piece a construction type from the menu; do not blend types inside a piece.",
+     "Do not impose a house cadence across animators: the corpus proves a set coheres without one.",
+     "Audio per piece in neemu cue form (corpus: AAC 48 kHz, 43–70 onsets, f0 medians 203–279 Hz, short voiced phrases)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "5fddcef39feb3c646c9926666e7ee982166a4895c846d2b37d037fa39c1b4cd6",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; the figure is a provenance fact, never an authoring asset.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-netorare": {
+   "category": {
+    "primary": "mcp-fleet",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "GGUF intake gate — before first load, no exceptions.",
+     "Census is never clearance. model_census reports a model's GGUF intake state as data; presence on disk is never clearance, and the census loads nothing.",
+     "Primo-local runs only. Abliteration, fine-tuning, and training runs execute on the estate workstation only. No external APIs.",
+     "Provenance before usable. Every output artefact records its full lineage — base hash, method, parameters, output hash — before it is usable.",
+     "Rose serves; netorare aligns. Serving stays with rose, the estate's serving route of record.",
+     "NSFW-side only. Netorare is an NTRanch server. Nothing here crosses to the SFW side."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "e36a1d5d762d9859297403be1b9b16aa4bed13683a5ee4027835f69a759a78c4",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-netorare.gif",
+    "poster": "local-netorare.webp",
+    "bytes": 53652,
+    "sha256": "f00af5b0ad453b3199d867aa8df9ad308db410e6abea063acef8a82b30961c93",
+    "seconds": 8.8,
+    "recorded": "2026-12-17",
+    "caption": "A two-line dataset frozen into a manifest, changed, and then refused by the verifier.",
+    "network": false
+   }
+  },
+  "local-night-school-study": {
+   "category": {
+    "primary": "process-craft",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "Before Pass 0 — intake screening (fail-closed)",
+     "Pass 0 — Intake (before watching). Record source (URL, video ID, title, creator, duration, upload date).",
+     "Pass 1 — Timed observation. Watch at 1× with a timestamp log: timestamp, what the hands did, what the screen showed, what the result was.",
+     "Pass 2 — Distillation. Rewrite the log as a technique sheet: inputs, steps, invariants, failure modes, and the mechanism (why it works, in the underlying system's terms — rig…",
+     "Pass 3 — Clean-room rebuild. Rebuild each Adopt/Adapt technique from the technique sheet alone, in the estate's toolchain, without the video open; if the rebuild needs the video…",
+     "Pass 4 — Application and gate. Apply to one real estate target named in the plan and one SFW translation target where the plan names one (the crossing is named, never assumed…",
+     "Standing rules. Reference only (nothing lifted from a source video or its subject files into shipped work); mechanism over mimicry; adult material stays in its lane."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4d5992d53986d5415f66789cf9eb75c9f1b8279a00072eca841daada457c793c",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-nsfw-ahegao-scenes": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Anchor exactness — the calibration battery for the code family (anchor points exact; a code that misses its anchors is not the code).",
+     "Rule-10 expression proof — judged-size stills with the moving mechanism named and probe-verified; a morph's name is never evidence of what it moves (hero-review rule 10…",
+     "Stage coherence — face, body, voice, SFX on the same stage at every beat (the I-11 law, local-nsfw-intimate-scenes §5).",
+     "Fluidity tiers — corpus-anchored F-tiers for the motion that carries the state (floor F1/F2/F4; exceed F3a/b/c conjunction)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4658d34b3df408b698465308484fec5ebd68467ad8e62c096f36b7e80fc66007",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "bloch-label",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-content-generation": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Canon first. Keeper portrait + canon spec (proportions, palette, hair, signature features, signature kink per §6) are the identity of record.",
+     "Derive, don't re-roll. The first frame of a series is generated from canon; later frames brief against canon and the accepted earlier frames, with seed and parameters recorded per…",
+     "Unify. iris passes face/eyes on every frame of the series; measurable defects are repaired deterministically (pixel math, targeted edit-route passes) in preference to regenerating.",
+     "Drift is a defect. A frame that drifts from canon is rejected in the record with its reason; the series' keeper chain (path + hash per accepted frame) is the consistency proof."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "94accdb220d280d454130153c4c615609c7434a90d9c2de4d492b0599c02d5b3",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room estate skill.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 6,
+     "fail": 4,
+     "skip": 1,
+     "failed": [
+      "source-named",
+      "attribution-present",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-correct": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Frozen-spec schema. A required field or enumerated set in the spec format itself, so an under-scoped spec cannot freeze.",
+     "Validator / gate script. A bespoke check or a measured gate the artefact must pass: per-region flow-census bands against the source, per-segment RMS bands against the performance…",
+     "Verdict battery. A new criterion in the standing verdict sets (the 17-criterion intimate-scene verdict, the face plausibility / face-state gates), with a planted control proving…",
+     "Owning-skill checklist. A step in the workflow skill that produces the artefact (e.g. seat verification in local-nsfw-voice-direction §4).",
+     "Prose lesson. Last resort, and labelled as such in the table: a prose rule is a known-weak enforcement, kept only when no higher layer can hold the class yet, with the intended…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "c94be9e15a68d6d0be3f692be0287c483bc51b397cf17563025467fb0d976c70",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 7,
+     "fail": 3,
+     "skip": 1,
+     "failed": [
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-dialogue": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Attribution accuracy — the speaker-attribution mechanism is validated on planted controls before its output is trusted (the mechanism is one of the four SFW-crossable extracts…",
+     "Register evidence — a character's register (formality, verbal tics, address forms) traces to their script corpus or ledger; invented register is the P2 hallucination failure…",
+     "English production law (D-472) — all shipped text English, UI strings idiomatic (\"Start\"/\"Continue\"); foreign text in studied games is RE material, never shipped.",
+     "Voice gate — per-character synthetic English voices, locked reference, versioned; swap = re-approval; the Owner's ear admits."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "9e5e17826d7430083e28e24a483f995ee0fcc33c3316fa96f391b60c3ab0fe61",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-face-states": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Write the state spec first — target bands on all eight channels, from references/FACE-STATES.md, adjusted per character only where identity demands it.",
+     "Pick the recipe — references/RECIPES.md (base stack, edge recipe, gone stack, per-state deltas and negatives).",
+     "Roll a seed series (6–12 candidates per face), one recipe variable changed per round, never two.",
+     "Measure every candidate and select by spec, not by vibe — companion skill local-face-state-measurement. Name the runner-up and the condition under which it becomes the swap.",
+     "Log the keeper — seed, recipe id, LoRA stack + weights, measured channel values, file hash. A face without a log entry cannot be reproduced and is not a keeper yet.",
+     "Set check — if the face joins a set, run Law 6 differentiation + the display-size read before presenting."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "fad7744540a59375945b0e668eb2d687af3d2bf13ad4d58bd9cb872aea8b2bdb",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 1,
+     "fail": 8,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "licence-matches-record",
+      "adaptation-basis-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-game-mechanics": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Round-trip exactness where a reader exists (event graphs re-emit byte-exact; saves parse whole or refuse by name).",
+     "One runtime source per fact — hit timing lives on the record, never in two places (MEC-3 decision).",
+     "Parity checklist + obligations ledger on rebuilds (D-1563), with planted-error controls; a control failure voids the run.",
+     "Eligibility gates study, never shipping — no original text, assets, or scenes ship in any estate build."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ed95add0080293610a452c43d4d871e78226be3308caac12a661d9c8d91b516f",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 4,
+     "skip": 3,
+     "failed": [
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-nsfw-hypnosis-scenes": {
+   "category": {
+    "primary": "animation-production",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "§3 determination — CLEARED titles only for extraction-grain work (Modification App, Hypnosis App 1/2, Loop Train of record); UNDETERMINED/EXCLUDED material is not studied.",
+     "Consent spine — every session closes with emergence + aftercare; every installed trigger registers its removal procedure at installation; mesmer's decide() envelope is fail-closed…",
+     "Null-calibrated verification — a hidden audio layer must beat the bed-only null through the identical decode pipeline (T11); corroboration outranks signal.",
+     "Copyright spine — corpus texts are study material only: never reproduced, shipped, or fed to generation; affirmation sets are estate-original, versioned, with provenance."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "fd5e1a783048c5c0c19160d159ee29c6630bf7b2cc0d6d1f9087b2569f308ecc",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 4,
+     "skip": 3,
+     "failed": [
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-intimate-scenes": {
+   "category": {
+    "primary": "animation-production",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Contact census — authored contact in band; unexplained interpenetration = 0; holds in contact ≥99% of span (A1–A6).",
+     "Determinism — solve / freeze / eval twins byte-identical (D-1397 discipline).",
+     "Stage coherence — face, body, voice, SFX on the same S0–S4 stage at every beat; a mismatch is a defect by law (§5, I-11).",
+     "Eye gates at judged size (C1–C6) — stills + phone-spec clip; a stills PASS never overrides a measurement FAIL.",
+     "Controls void the run — any planted-control (TS-4) failure voids every other A number in the run."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4624c58605cad843f3ca5788606d1494328515bf360b0afff5401e295874c359",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 5,
+     "fail": 5,
+     "skip": 1,
+     "failed": [
+      "adaptation-basis-stated",
+      "attribution-present",
+      "validation-note",
+      "bloch-label",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-kink-systems": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Catalogue citation — every mechanism claim cites a mech-slug entry or is filed NEW-CANDIDATE; force-fitting is a defect.",
+     "Consent architecture — every adapted device binds into the estate Wakener/Aftercare architecture, never the reverse (ADAPT-MODIFIED, corpus-wide law).",
+     "Ache gate law — any haptic output passes ache's pure decide() (master-off default, synchronous stop, over-ceiling refused whole, never clamped) via /opt/ache/bin/ache.",
+     "Adversarial sim gates — kink simulations carry conservation / threshold tests with planted failure cases, not tuning alone (Hands-On lesson, §5)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "db06a4ec3af85e9dc73b82beaccd603c2a066c8490d16c707aca9538b4be040f",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-personality-extraction": {
+   "category": {
+    "primary": "character-art-rigging",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Step-0 identity lock — the governing reference governs canon; the Owner's eye on recognizability is the gate, not a metric.",
+     "Ledger rule — no field without status + (for EVIDENCED) a source/quote pointer; a field that cannot cite is PROPOSED or NO-DATA, never quietly upgraded.",
+     "Evidence-class honesty — text-only and prose-derived fields are labelled with their class and their known failure modes (§5).",
+     "Age law — \"mature\" = early-20s adult portrayal; a character who reads young is held out of the adult pipeline pending an age-up redesign passing the Owner's eye (§3 determinations…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "a148e3dca55db6d2c2b4a5986bcd32000c451f9057110d3f2b4bfdd7ac2d080d",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 6,
+     "fail": 4,
+     "skip": 1,
+     "failed": [
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is finished art or a rig. Nothing was made with the skill for this page."
+   }
+  },
+  "local-nsfw-reframe": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Start from the operator's own material — their words verbatim, the reference clip/still, the current artefact.",
+     "Teach 8–12 terms, ranked by consequence. For each term: the word, one plain sentence of meaning, the part of the operator's direction it names, and what it lets them ask for that…",
+     "Rewrite the direction with the new words.",
+     "Read-back check. The operator confirms the rewrite still says what they meant. A rewrite that drifts from intent is a failed reframe, however expert it sounds."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "5f07ef8ec4b0edfbbea12d071e4d33bdea0dd72072545825f8ddb17f1cd8c066",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 8,
+     "fail": 2,
+     "skip": 1,
+     "failed": [
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-vocalization": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. One stage parameter drives the scene. The companion skill's faces (local-nsfw-face-states §§1–3) are staged on PROFILES.md's shared scale — S0 composed · S1 warming · S2…",
+     "2. The operational surface. The full surface lives in references/VOCALIZATION-STAGING.md: stage definitions with their rig beats; the stage→sound coverage map over the vox."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "f54dac834b2da01c0d54b1c537ad5ead49c9babf0bde4dafc202013c875f0e8a",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-nsfw-voice-direction": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Model snapshot present at its pinned revision, hash-checked.",
+     "Runtime importable in the env that will run (name the import).",
+     "Output seat exists and is writable by the lane.",
+     "Environment pins (model, snapshot, seed, sampling, env versions) written into the sitting's record before generation — the November provenance gap is the counterexample."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "e55239b4ae5a40b16ad192582fecfb88b84ad7fba5039be3d846dff465bdf25d",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 7,
+     "fail": 3,
+     "skip": 1,
+     "failed": [
+      "adaptation-basis-stated",
+      "attribution-present",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-ntr-corpus": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Tier P: studio-original, or third-party with redistribution granted by the rights holder (not a scraper-written licence).",
+     "Manifest complete (manifest-template.json), SHA-256 recorded and matching the file on disk.",
+     "Fictional adults only; no real person depicted; consent legible in the work where the scene implies a dynamic.",
+     "Tags from the Danbooru vocabulary (pixai-tagger set); rating from the Danbooru rating taxonomy.",
+     "Structured caption present (state-of-dress inventory, visible body parts, camera, mood palette).",
+     "Name sweep: no personal names anywhere (studio attribution only)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "6964a7012eb0e4fd18b1bb9858701a232290d0ca831f47bd5f75372152e0cc91",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-opennsfw-library": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Acquire from the project's own hub (https://opennsfw.carrd.co/).",
+     "Per-file licence capture before cataloguing. For hub/direct files, the pack terms PDF (staged with the pack) governs. For Freesound-sourced files, run §2.4 per file.",
+     "Catalogue: one INDEX.tsv row per file, columns: file · pack · category · tags · duration_sec · intensity · license · license_source_url · author_credit · attribution_line ·…",
+     "Stage under primo ~/.local/share/ntranch/audio-library/pack/ (XDG rule), with the pack's terms PDF and an ATTRIBUTION.txt in the pack root, mirroring the voice tree's shape.",
+     "Nothing enters a project except through a manifest entry (§3.1 steps 2–3). UNDETERMINED and NOT CLEARED rows are excluded from pulls."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ed0af5f2ee8272a64ae7c002a88806b44393ed4d64a86d6f0465a6beb2e6bf30",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 6,
+     "fail": 4,
+     "skip": 1,
+     "failed": [
+      "adaptation-basis-stated",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-pattern-cards": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "0. Lane and provenance",
+     "1. How to use a card. A card is a device: one construction trick, its measured signature, and the conditions under which it works.",
+     "2. Rules"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "d02d0070f523fac69ab6b995ce1f233dc99475d4b71ecfc6025dd8981a777337",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: each card carries measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-phorge-pipeline": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "T0 — Walk the eleven axes. Selection method / stamping rules: every axis value carries its evidence or the word assumed — an unstamped assumed cell is a defect (the current slate…",
+     "T0–T9 — Studio template (apply to produce a PHORGE-PLAN)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "c621ce0a5b0fc1c0928368da964c470d8e5fff198088e9f7db12e6b008a9bcbf",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 6,
+     "fail": 4,
+     "skip": 1,
+     "failed": [
+      "attribution-present",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-pixel-art-micro-loops": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Author at the pixel rate: design the loop at 9–17 fps on the pixel grid; do not author at 30/60 and downsample — the micro-motion must be drawn at delivery resolution.",
+     "Micro-motion only: breathing, weight shifts, blink-class events; amplitude stays in the idle register. Anything that reads as an action beat exits the grammar.",
+     "Every frame unique, no holds: advance the micro-cycle every frame; stillness is near-zero amplitude, never a repeated frame.",
+     "Keep spans short (founding ≤ ~20 s); the loop sustains by cycling, not by accumulating material.",
+     "Silent. Sound design, if any, lives outside the loop asset.",
+     "Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "56f44948f65328d007e39c447f2f15276fb51e79ccb4ec12fa58e2ec829dec90",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 6,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "attribution-present",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-pixel-staging": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Compose the single frame. Build the full composition at pixel scale: field, boundary clusters, figure placement, and any interface frame, all present from frame 0.",
+     "Fix the value system. Discrete ramps only (stepped shades, no gradients); dark boundaries at the family's register (median 3–6 px dark runs at the lane's measure).",
+     "Set the idle clock. One short local cycle (family range 5–16 f) for the element that must stay alive. Everything not on the idle clock is held.",
+     "Write the stage score. List the state changes in order with their times: panel phases, overlay cues, door/state bookends, reveals.",
+     "Offset independent tracks. Where several elements react, stagger their beats (2528513 offsets reactions across the lineup) instead of firing them together.",
+     "End by state return. Close on a reprise of an earlier state (exact, near, or partial — declare which), or on a held terminal exposure. Do not force a seamless tile.",
+     "Freeze the scene spec (D-1397) and double-render."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "10077e7ff6dc0886b609c630b726382b0ab19f6a0fd352185acdc16ab56a13df",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source frames, sprites, or layouts reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-plate-level-packages": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [
+     "mesh-3d-pipeline"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "A tap/verdict given before the Owner has viewed the frames is not an admission.",
+     "A stopped admission leaves main untouched — verify before re-dispatch: after the stop, MoonDeep main was verified still at the pin (075722af…) before anything else proceeded.",
+     "Admission of record = a fresh verdict, after viewing, on a fresh presentation (14:40 PT: \"they look the exact same\" → admit tap).",
+     "Only then merge: re-verify live main == the pin immediately before the merge (clean descendant merge, force: false), merge commit with the branch tree unchanged, read-back…",
+     "Post-merge smoke on a fresh worktree at the merge commit: consumer suite at baseline, level tests, level_dump 9/9 PASS, twin-run byte-identical, plan digest and record freeze as…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "55161107e9ba951539b58142c468a8386f4cec94d3e1da2c04edaaff96f793cd",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:57",
+      "text": "record header; verify the pin live twice (connector API and `git fetch` in"
+     },
+     "shell": {
+      "found": true,
+      "count": 4,
+      "at": "SKILL.md:57",
+      "text": "record header; verify the pin live twice (connector API and `git fetch` in"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 6,
+     "fail": 3,
+     "skip": 2,
+     "failed": [
+      "adaptation-basis-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-remake-a-game": {
+   "category": {
+    "primary": "fathom-re",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. Population sort. Find the title in the census and verify its rung yourself — records drift, and no rung is ever rounded up.",
+     "1a. Premise-only entry mode (amendment vi, 2026-12-02).",
+     "2. Run record setup (R0)",
+     "3. Spec assembly. Grade vocabulary MEASURED > DERIVED > REVIEW; every number cites its artifact (D-713); UNKNOWNs go in a register, never filled.",
+     "3a. Fathom disassembly — mandatory rung (D-1587).",
+     "3b. Adaptation tranche — from extraction to a named first tranche.",
+     "4. Translation inventory. Produce the D-1560 manifest (id, source text, detected language among zh/ja/ko/es/ar/it + English passthrough, direction, English translation, provenance).",
+     "5. Oracle construction. The parity checklist + D-1097 obligations ledger are authored and frozen before build work (run stage R3): checklist from the measured spec (study targets)…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "9f06dd696512a127df4ea49a19d85325272408b7dacb4927cd619cd65fba477d",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:216",
+      "text": "row lists `godot 3`), but neither fathom nor"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 4,
+     "fail": 4,
+     "skip": 3,
+     "failed": [
+      "licence-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-seamless-micro-loops": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Define the micro-cycle first: a 3-frame phase unit at the delivery rate.",
+     "Close by construction. The timeline's terminal state is the opening state: author the loop as a cycle in the scene spec (D-1397), never as a span with a fade or a cut at the seam.",
+     "No holds, no duplicates. Every delivered frame differs from its neighbour; if a passage wants stillness, express it as near-zero phase amplitude, not a repeated frame.",
+     "Lock the camera. No travel, no reframing; the field is fixed for the whole loop.",
+     "Compose on one field. A single field colour takes the frame edges (family reference: ≥ 99.8% of edge pixels in two members); keep the palette small and the line register light…",
+     "Length: 3–10 s of cycle phases; longer spans are the same cycle sustained, not new material.",
+     "Freeze and double-render."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "9f110bb44e850eb84db7b58fb03ac783a659f981210dc47cdb539d2b2dd16179",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-short-cycle-vignettes": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Choose the single cyclic idea and its period (0.5–4.6 s); the piece is that cycle, stated 2–5 times. If the material wants a second idea, it wants a longer form (N-1 or B2-3).",
+     "Author at ~30 fps, full cadence: no holds, no repeated frames; emphasis comes from the cycle's phase, not from parking on a pose.",
+     "Sound it: a short sounded field (voice/music) is part of the founding signature; a silent cut exits toward the loop families.",
+     "End by statement: cut at a phase boundary that reads as completion; do not engineer seam closure — 0/7 founding items close, and faking closure changes the form.",
+     "Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "67ab2d85d4bbca31db8be2c4ca1e7c66364c335f8a2064e8943da4ed5d480e13",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-smooth-3d-interpolation": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Block phrases, not poses: a small set of sustained configurations per set; join them with short repositioning beats. No cuts inside a set.",
+     "Interpolate everything: keys on the phrase shapes; zero held frames. If a passage must settle, settle the framing (the 4637817 pattern), not the figure.",
+     "Set the phrase clock where the motion has one: family reference 9 frames at 30 fps. Where it doesn't, leave the motion aperiodic — forcing a cycle reads as a loop error.",
+     "Run secondary motion on an independent offset cycle, deliberately out of phase with the phrase beats.",
+     "Cover by drift/reframe: wide ↔ close on the same set; keep the set dressed and soft behind the figures.",
+     "Beats land large: a repositioning beat should register as a state change (family luma range 40–74), not a nudge.",
+     "Sound: sparse cue field in neemu form + short voiced phrases; verify any whole-track \"span\" as the detector artifact it is before scoring to it.",
+     "Freeze the scene spec and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ae57500ea0eb7b64b1bb1f295d78dec84b2b40077d5b2db74edb69d875560d4b",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source models, sets, or figures reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-smutbase-census": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. When to use, when not",
+     "2. Program shape — two phases, never merged.",
+     "3. The UUID law — the failure this skill exists to prevent. History, stated so it is never repeated:",
+     "4. Phase 2 record shape. Per project, exactly these fields:",
+     "5. Access discipline",
+     "6. Fetch law — byte-exact or it did not arrive. General law, proven on the danbooru atlas and binding on any later acquisition fetch connected with this census:",
+     "7. After dereference — screening and tiering are local",
+     "8. The .blend intake census (acquired files only)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4e0a5d26aaec357d034265196611d664d6cfa8362b9932461b8ef61658043012",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:170",
+      "text": "python3 ~/workspace/custom-connectors/custom.blender/bin/blender_tools.py blend-census <primo-path>"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-strobe-asset-intake": {
+   "category": {
+    "primary": "nsfw-lane",
+    "secondary": [
+     "game-titles"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Inventory. Sizes, file census, model files, and every license/readme/credits file in the pack.",
+     "Read the license in full — PDF terms via pdftotext, never the store-page summary.",
+     "Technical inspection (only after 1–2). Blender headless dumps: armatures + bone names/count, per-mesh verts/tris, shape keys, actions, images/materials.",
+     "Verdict on the scale below, written into VERDICTS.md with the evidence (counts, license quotes, hashes).",
+     "Stage the clean. Hardlink tree into screened/, write ATTRIBUTION.txt from the license's own words, generate INDEX.tsv (find -printf '%s\\t%p')."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "a560aa56d8f29ea890dcb52dca32ab2f1b87a3114f6273ad68a638270ef048b7",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:149",
+      "text": "only audit rule explicitly denies `Bash(git push:*)`) and"
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 3,
+     "fail": 6,
+     "skip": 2,
+     "failed": [
+      "source-named",
+      "adaptation-basis-stated",
+      "study-marker-where-forbidden",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its output is explicit, so it was not recorded."
+   }
+  },
+  "local-strobe-game": {
+   "category": {
+    "primary": "game-titles",
+    "secondary": [
+     "nsfw-lane"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "Phone hub — six apps, hard cap (D7). Status (stage, baselines, her learnable frequency) · Session (the encounter) · Store (purchases are new verbs, never stat sticks) · Protocols…",
+     "Core systems",
+     "Workspace law (rust/). Dependency direction is one-way, written in rust/Cargo.toml: strobe-game and strobe-bridge depend on strobe-core; strobe-core depends on neither and on no…",
+     "Port parity proof — the discipline. The C# core is the executable specification: where Rust and C# disagree about a number, the C# as-built wins until a ruling changes it.",
+     "Content authoring"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "4567e49b4a535dcae34dd0f1373c31d3d0b46f45e5050a50d36d16d995132aa7",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Works inside one game's private project, which isn't shown here."
+   }
+  },
+  "local-strobe-publish": {
+   "category": {
+    "primary": "publishing-release",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Documented adult (18+) cast — CHARACTERS.md is the evidence base; keep it current.",
+     "Complete, truthful content disclosure, including AI use.",
+     "Store art reviewed too: gameplay screenshots only on Steam, no explicit covers anywhere.",
+     "Payment-processor limits are the practical floor everywhere: no non-consensual, incest/pseudo-incest, bestiality, rape/coercion, trafficking, voyeur/hidden-cam, or…",
+     "Identity, tax, and banking readiness precede revenue on every route — none can be improvised at launch.",
+     "Regional law is the developer's problem: withhold the title from territories where its sale would be unlawful."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "ce9723be365cfa17689e002c7c630ac790c98cfe9da6e220fd085f31a69acac2",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 3,
+     "fail": 5,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Publishes to a live store or registry. Recording it would mean a real release."
+   }
+  },
+  "local-torogao-cli": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "Manifest verbs: decide → apply → op-log. Authoring mutations (torogao-author) flow through one pipeline: decide() returns a verdict, apply runs only on Verdict::Apply, and every…",
+     "Format and canon-gap",
+     "Edit broker. torogao-edit-broker is the one primo service owning the ComfyUI edit queue (Torogao owns NSFW ComfyUI workflows): lanes submit jobs and poll instead of racing waiter…",
+     "render3d rung gates. torogao-render3d is the in-engine 3D renderer programme (gap analysis: docs/GAP-ANALYSIS.md, D-1213; bar = Laplace3D).",
+     "Mobile bake-off. Five crates: torogao-mobile-core, -rig, -facade, -slint, -gpui.",
+     "Release / version sync (known scatter — handle explicitly).",
+     "Install of record (/opt) — 2026-12-08. The surface of record is the /opt install on primo: /opt/torogao/bin/torogao (sha256 f9045a7f…), version 0.6.0, built from torogao-land main…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "903595f583d6c9640ad05c72abde3fb3376e4f7904e30d57a712fe9e59c7d79c",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-torogao-cli.gif",
+    "poster": "local-torogao-cli.webp",
+    "bytes": 38656,
+    "sha256": "f1a7da2dbae4382b00134774b0e8caed8920ed72f8b6c10469b7a4a76da16788",
+    "seconds": 6.5,
+    "recorded": "2026-12-17",
+    "caption": "The validator listing what is wrong with a broken conversation graph.",
+    "network": false
+   }
+  },
+  "local-torogao-editor": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Identify the area first, then its command list from persona.rs / the stage itself — never from memory.",
+     "Dual usability: anything done by hand must also be drivable to surgical precision through code (CLI/headless — see local-torogao-cli); if a workflow exists only as clicks, say so…",
+     "Headless checks before eye claims: --persona-audit for the Persona model, --headless-eval (headless.rs) for parameter evaluation.",
+     "Rigs, scenes, and playroom content are NSFW-lane material: keep worked examples in-lane (Bloch law)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "d9766bc02fab0d2a7a5ca9a06ec0b1da3320d9bac74911c63f6aafba651252eb",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-torori-catalogue": {
+   "category": {
+    "primary": "corpus-research",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Quarantine-copy — the source is copied into quarantine first; nothing validates in place.",
+     "Schema version (BUNDLE_SCHEMA_VERSION 1).",
+     "Content hashes — every named asset against its manifest.",
+     "Provenance-chain completeness.",
+     "Tier-stamp consistency.",
+     "target_voice resolution against the voice registry.",
+     "Pairs V1–V8 — any pair records in the bundle pass the full §2 battery."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "90521d8253d86de594a99a141fa9e6e1ead9e5bab1bd9a05070bff8ad80f7ac5",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": true,
+      "count": 1,
+      "at": "SKILL.md:384",
+      "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "file": "local-torori-catalogue.gif",
+    "poster": "local-torori-catalogue.webp",
+    "bytes": 46219,
+    "sha256": "5b57b46861bb788fba6e4c001d08e99130e675b86e7f5882e075e60a189a26d3",
+    "seconds": 6.9,
+    "recorded": "2026-12-17",
+    "caption": "The catalogue's status in a fresh sandbox, then one plain impact sound rendered by the built-in synth.",
+    "network": false
+   }
+  },
+  "local-tweened-panel-motion": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Fix the composition and the foreground loop.",
+     "Design the graphic layer as a separate score.",
+     "Place the graphic beats against the motion, not on it.",
+     "For multi-panel work, share one clock and offset only the follow-through across panels (9099617's 40 f cycle); do not run independent periods per panel.",
+     "End deliberately: terminal cut, black tail after a near-return, or phrase near-return — declare the shape in the spec.",
+     "Audio keys to graphic events: state changes get the cues; an audio dropout may mirror a dim/blackout beat.",
+     "Freeze the spec; double-render for byte-identity."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "12df2918107662abf79f31a495edb1c4d727415009689fa6b26046c6ecc99dc0",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no source frames, layouts, or audio reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-tweened-puppet-loops": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Build the rig first: the loop is parameter curves on a puppet rig (sway, breath, blink, hair secondary), authored in the scene spec (D-1397) — never drawn frame-by-frame.",
+     "Layer incommensurate cycles: set the component cycles at rates that don't share a short common period; the composite should read as alive, not metronomic.",
+     "Every frame unique: curves are continuous; if a curve parks, add a smaller-amplitude layer rather than repeating frames.",
+     "Keep it short and silent (founding ≤ 8 s); longer puppet material is a scene, not this loop family.",
+     "Freeze and double-render (D-1397)."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "65171d10a4082ef443c382eed5ed1c85c5e89ef4e7b996b778c10e39da108c5b",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 1,
+     "fail": 6,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-two-body-verdict": {
+   "category": {
+    "primary": "measurement-gates",
+    "secondary": [
+     "animation-production"
+    ],
+    "source": "registry"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Pose — G-2 state selection/blending, motion-clip/2 evaluation of both rigs.",
+     "Measure — every declared pair's anchor distance, plus whole-body interpenetration under the governing instrument (see the instrument reference).",
+     "Classify — every inside vertex is exactly one of authored (declared zone, within band), unexplained (anything else), or shell (hair/garment: counted, never classified).",
+     "Correct — the bounded hierarchy below; each step re-measured before the next is attempted.",
+     "Emit — an offset document (per-frame root offsets + IK goal adjustments, staging-consumable, frozen with its own hash) and the contact-event trace."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "854d8f11d65efeb78563104d4f492f600ab848e41feeb6f8df0363ec0bff0799",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+   }
+  },
+  "local-voice-pipeline": {
+   "category": {
+    "primary": "media-generation",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "sections",
+    "items": [
+     "1. Canon pin before authoring",
+     "2. Direction — authored from canon, marked as authored",
+     "3. Pack build (lock-pack layout). Pack home: ~/workspace/girl-voices-20261126/locks/girl/, layout identical to the sibling packs:",
+     "4. Ear-pass pack assembly",
+     "5. Owner ear admission. Admission is the Owner's ear and no one else's.",
+     "6. voice-record/1 ingest (torori). One record per heroine joining: spec (freeze-hashed VOICE-SPECS section, or the pack brief per §2) → direction (admitted/candidate + evidence) →…",
+     "7. Provisional-flag discipline. A provisional admission is recorded as provisional everywhere: the record's admission and direction evidence (verbatim quote, date, and an explicit…",
+     "8. Gates (verifier clause — every gate ships its control)"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "94ede4e8221f839398ca75c648cd51511bc88e56b0b9143075ac0a9a19d8a95b",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "partial",
+     "pass": 2,
+     "fail": 5,
+     "skip": 4,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is generated media. Nothing was generated for this page."
+   }
+  },
+  "local-voiced-long-form-scenes": {
+   "category": {
+    "primary": "animation-grammar",
+    "secondary": [],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "Block the scene narratively: opening phase, principal beat (the largest state change — in the corpus it lands anywhere from 5.5 s to 97.4 s in; place it deliberately), mid-scene…",
+     "Build motion from held cels at scene scale: hold runs are the default connective tissue; continuous passages are the exception (one member of six).",
+     "Keep the camera locked or near-locked (≤ ~2 px drift).",
+     "Write the sound as a neemu cue sheet in the WS1 form — one row per event: onset time, frame, decay-duration proxy (12 dB fall or next onset), spectral class (mid transient /…",
+     "Place voiced spans as short phrases (0.2–0.8 s typical) against the picture beats; SFX onsets carry the rhythm between phrases.",
+     "End on a composed state. If the scene fades through black, say so in the spec; do not present a black-state seam as a loop.",
+     "Freeze the spec (picture + cue sheet) and double-render picture; the audio render is a file for the Owner's ear, never played back by tooling."
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "9f7477fa62d6c893e0c97829aba52a439b477aee36baf0306962573b67104142",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "Clean-room: measured grammar and method only; no dialogue, voices, or audio content reproduced.",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "validation-note",
+      "bloch-label",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Its result is a finished animation. No piece was made with the skill for this page."
+   }
+  },
+  "local-wan-native-parity": {
+   "category": {
+    "primary": "game-engines-makers",
+    "secondary": [
+     "media-generation"
+    ],
+    "source": "taxonomy"
+   },
+   "steps": {
+    "kind": "steps",
+    "items": [
+     "One hypothesis per lane. Name it (Hn), state the mechanism it claims, and fix the verdict shapes in advance, before any run: what result confirms, what result eliminates, what the…",
+     "Read both sides from their own source first.",
+     "Extract both sides' data two independent ways.",
+     "Controls in the same session, always:",
+     "One-variable proof for any rebuild. A test build lives in a lane-local variant tree; the route of record is never disturbed.",
+     "Environmental faults are recorded as environmental, never waived — OOM by a foreign tenant, a host reboot mid-chain, a self-matching waiter (the primo waiter-loop trap family…"
+    ]
+   },
+   "audit": {
+    "format": {
+     "status": "well-formed",
+     "issues": []
+    },
+    "format_checked": "2026-12-17",
+    "skill_md_sha256": "92fbdce66adc97608fd4b98021a72e32c3b1090dd5ef55fa9dac4fb29a155456",
+    "provenance": {
+     "author": "",
+     "upstream": [],
+     "basis": "",
+     "licence": ""
+    },
+    "flags": {
+     "network": {
+      "found": false
+     },
+     "shell": {
+      "found": false
+     },
+     "credentials": {
+      "found": false
+     },
+     "installs": {
+      "found": false
+     }
+    },
+    "adapt": {
+     "verdict": "not-yet",
+     "pass": 2,
+     "fail": 6,
+     "skip": 3,
+     "failed": [
+      "source-named",
+      "licence-stated",
+      "adaptation-basis-stated",
+      "validation-note",
+      "links-resolve",
+      "record-reference"
+     ]
+    },
+    "review": null,
+    "status": "unaudited"
+   },
+   "demo": {
+    "none": "Needs a GPU model run, and none was made for this page."
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "category": {
+  "primary": "mcp-fleet",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Census first. Gather the device class's primary records: its Buttplug protocol definition, its IoST record, and/or the manufacturer specification.",
+   "Map class → capabilities. Translate each stated feature into the unified model: a gate-vocabulary feature (Vibrate 20, Rotate 20, Pump 3, Thrusting 20, Fingering 20, Suction 20…",
+   "Unmapped stays unmapped. A capability outside the gate's vocabulary — an electrical modality above all — is carried with no max, refused by the gate by name…",
+   "Class E marking. If the device is electrical, mark it Class E at declaration (class_e = true on an XToys declaration; class_marks on the unified device record) and set…",
+   "Verify by discovery. With the device declared/connected, call ache_devices / ache_device and check the unified record against the census: id, provider, capabilities and maxima…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "974059b640885f4d5da0873cc0bceac051845f914f1deadd88368a81edaacf9c",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 8,
+    "at": "SKILL.md:386",
+    "text": "Run: `cargo run` in `companion/` with those set. Tests:"
+   },
+   "credentials": {
+    "found": true,
+    "count": 8,
+    "at": "SKILL.md:125",
+    "text": "9. **No credentials in config, ever.** Config names"
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 6,
+   "skip": 2,
+   "failed": [
+    "source-named",
+    "adaptation-basis-stated",
+    "attribution-present",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-ache.gif",
+  "poster": "local-ache.webp",
+  "bytes": 24425,
+  "sha256": "d55d7ead5e2383abd99d2eedfe783749c7ff85b00d9a552447cd010a6da18578",
+  "seconds": 6.2,
+  "recorded": "2026-12-17",
+  "caption": "The server on its mock transport: it starts disarmed, and an output call is refused until someone arms it. No device is contacted.",
+  "network": false
+ }
+}

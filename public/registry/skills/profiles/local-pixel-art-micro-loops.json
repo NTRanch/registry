@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Author at the pixel rate: design the loop at 9–17 fps on the pixel grid; do not author at 30/60 and downsample — the micro-motion must be drawn at delivery resolution.",
+   "Micro-motion only: breathing, weight shifts, blink-class events; amplitude stays in the idle register. Anything that reads as an action beat exits the grammar.",
+   "Every frame unique, no holds: advance the micro-cycle every frame; stillness is near-zero amplitude, never a repeated frame.",
+   "Keep spans short (founding ≤ ~20 s); the loop sustains by cycling, not by accumulating material.",
+   "Silent. Sound design, if any, lives outside the loop asset.",
+   "Freeze and double-render (D-1397)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "56f44948f65328d007e39c447f2f15276fb51e79ccb4ec12fa58e2ec829dec90",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 6,
+   "skip": 2,
+   "failed": [
+    "source-named",
+    "attribution-present",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

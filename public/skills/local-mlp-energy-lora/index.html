@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-mlp-energy-lora - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-mlp-energy-lora</h1>
+<ul class="tags"><li><a href="/skills/category/media-generation/">Media and audio</a></li></ul>
+<p>Extract a small LoRA from a trained LoRA stack member: for each MLP module, keep the smallest rank (floor 4, cap 8) whose cumulative squared-singular-value energy reaches the threshold (0.995 of…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version ea229a1210e7, 11197 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Extract a small LoRA from a trained LoRA stack member: for each MLP module, keep the smallest rank (floor 4, cap 8) whose cumulative squared-singular-value energy reaches the threshold (0.995 of record), and drop every attention module entirely — the TenStrip MLP-energy method, estate-side, measured on the estate&#x27;s MiniMax-H3 LoRAs (1,956 MB → 44.8 MB; 2,386 MB → 86.0 MB). Use when a pipeline wants a LoRA&#x27;s MLP-borne character/motion seasoning without its attention behaviour, at a fraction of the size, and accepts the measured fidelity cost — or when asked to shrink, downrank, or make a LoRA stackable. Verification: three-arm render (base / original stack / extracted stack), frame metrics as diagnostics, Owner&#x27;s eye as gate: effect-retention correlation (Pearson 0.528 of record) never carries the usability verdict. Trigger keywords: MLP energy LoRA, extract a small LoRA from a full stack, energy downrank, resize_lora energy mode, attention-free LoRA patch, LoRA stackability.</p>
+<h2>When to use it</h2>
+<p>Use when a pipeline wants a LoRA&#x27;s MLP-borne character/motion seasoning without its attention behaviour, at a fraction of the size, and accepts the measured fidelity cost — or when asked to shrink, downrank, or make a LoRA stackable. Verification: three-arm render (base / original stack / extracted stack), frame metrics as diagnostics, Owner&#x27;s eye as gate: effect-retention correlation (Pearson 0.528 of record) never carries the usability verdict. Trigger keywords: MLP energy LoRA, extract a small LoRA from a full stack, energy downrank, resize_lora energy mode, attention-free LoRA patch, LoRA stackability.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Intake. model_gate.py every source LoRA before any load — no exceptions; extracts are derived artefacts and get the same gate on the way out (step 5).</li>
+<li>(Stacks only) Check pair interference in weight space — cheap, factors only, no ΔW materialisation:</li>
+<li>Extract, one LoRA at a time:</li>
+<li>Read the report before rendering anything.</li>
+<li>Gate the extract with model_gate.py. The extract is a new artefact with the source&#x27;s provenance stamp; it does not inherit the source&#x27;s PASS.</li>
+<li>Verify by render — three arms, everything else held constant (same base, prompt, seed, size, frame count; stacked arms at the same multipliers; step count at the driving LoRA&#x27;s…</li>
+<li>Measure, then show. Extract each arm to a PNG frame directory (frame_%04d.png) and run:</li>
+<li>The eye verdict is the gate. Present contact sheet + clips to the Owner.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Needs a GPU model run, and none was made for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>3 passed, 6 failed, 2 could not be judged. Failed: source-named, adaptation-basis-stated, study-marker-where-forbidden, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>ea229a1210e70d2e31ee4b95ef1f8e27fc6b7ee91cdab5b0c02d78db817b8fc0</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 4 lines. SKILL.md:112: <code>python3 scripts/pair_analysis.py --a &lt;loraA.safetensors&gt; \</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-mlp-energy-lora.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

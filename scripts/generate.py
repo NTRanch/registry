@@ -6,13 +6,37 @@ ensure_ascii=False, trailing newline) — the encoding discipline of
 record for this surface. Published server.json files are the
 snapshot's server_json_raw bytes, verbatim.
 
-Usage: python3 scripts/generate.py [repo-root]
+Usage: python3 scripts/generate.py [repo-root] [--skill-files DIR]
+
+With --skill-files, every skill entry is first checked against its
+DIR/<name>/SKILL.md; any mismatch stops the run before a write.
 """
-import json, os, sys
+import hashlib, json, os, shutil, sys
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else
+import skill_pages
+
+ARGS = sys.argv[1:]
+SKILL_FILES = None
+if "--skill-files" in ARGS:
+    at = ARGS.index("--skill-files")
+    if at + 1 >= len(ARGS):
+        sys.exit("--skill-files needs a directory")
+    SKILL_FILES = ARGS[at + 1]
+    del ARGS[at:at + 2]
+ROOT = os.path.abspath(ARGS[0] if ARGS else
                        os.path.join(os.path.dirname(__file__), ".."))
+
+def check_skill_files(entries):
+    """content_sha256 and content_bytes both describe SKILL.md alone."""
+    bad = []
+    for e in entries:
+        with open(os.path.join(SKILL_FILES, e["dir_name"], "SKILL.md"), "rb") as f:
+            raw = f.read()
+        if (hashlib.sha256(raw).hexdigest(), len(raw)) != (e["content_sha256"], e["content_bytes"]):
+            bad.append(e["dir_name"])
+    if bad:
+        sys.exit(f"REFUSED: snapshot disagrees with SKILL.md for {len(bad)}: {', '.join(bad)}")
 
 def dump(obj):
     return (json.dumps(obj, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
@@ -25,6 +49,13 @@ def write(path, data):
 def main():
     snap = json.load(open(os.path.join(ROOT, "registry", "snapshot.json")))
     skills = json.load(open(os.path.join(ROOT, "registry", "skills-snapshot.json")))
+    if SKILL_FILES:
+        check_skill_files(skills["entries"])
+    profiles = json.load(open(os.path.join(ROOT, "registry", "skill-profiles.json")))
+    bad = skill_pages.check_profiles(profiles, skills["entries"],
+                                     os.path.join(ROOT, "public", "registry", "skills", "demos"))
+    if bad:
+        sys.exit("REFUSED:\n  " + "\n  ".join(bad))
     gen_at = snap["snapshot"]["generated_at"]
     pub = os.path.join(ROOT, "public", "registry")
 
@@ -60,18 +91,32 @@ def main():
 
     skills_index = []
     for e in sorted(skills["entries"], key=lambda x: x["dir_name"]):
+        p = profiles["profiles"][e["name"]]
         write(os.path.join(pub, "skills", "v1", e["dir_name"] + ".json"), dump(e))
+        # Beside the entry, not in it: an entry must equal its snapshot row.
+        write(os.path.join(pub, "skills", "profiles", e["dir_name"] + ".json"), dump(p))
         skills_index.append({
             "name": e["name"], "dir_name": e["dir_name"],
             "content_label": e["content_label"],
             "description": e["description"],
             "entry": f"/registry/skills/v1/{e['dir_name']}.json",
+            "page": f"/skills/{e['dir_name']}/",
+            "profile": f"/registry/skills/profiles/{e['dir_name']}.json",
+            "category": p["category"]["primary"], "audit": p["audit"]["status"],
+            "demo": "file" in p["demo"],
         })
     write(os.path.join(pub, "skills", "v1", "index.json"), dump({
         "format": "ntranch-skill-index/1",
         "snapshot": skills["snapshot"],
         "skills": skills_index,
     }))
+
+    # The human pages. The directory is rebuilt whole so a page for a
+    # skill that left cannot linger.
+    pages = os.path.join(ROOT, "public", "skills")
+    shutil.rmtree(pages, ignore_errors=True)
+    for rel, data in skill_pages.render(skills, profiles).items():
+        write(os.path.join(pages, rel), data)
 
     # Tooling index (ntranch-tooling-index/1) — the lane's tooling
     # layer beside the skills layer, generated from its own snapshot

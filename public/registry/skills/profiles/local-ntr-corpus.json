@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Tier P: studio-original, or third-party with redistribution granted by the rights holder (not a scraper-written licence).",
+   "Manifest complete (manifest-template.json), SHA-256 recorded and matching the file on disk.",
+   "Fictional adults only; no real person depicted; consent legible in the work where the scene implies a dynamic.",
+   "Tags from the Danbooru vocabulary (pixai-tagger set); rating from the Danbooru rating taxonomy.",
+   "Structured caption present (state-of-dress inventory, visible body parts, camera, mood palette).",
+   "Name sweep: no personal names anywhere (studio attribution only)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "6964a7012eb0e4fd18b1bb9858701a232290d0ca831f47bd5f75372152e0cc91",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

@@ -3,14 +3,19 @@
  "dir_name": "local-lovense-api",
  "home": "custom-skills",
  "description": "The Lovense API contract for Strobe (the HYPNOSYNC mod / the original Strobe product): the published API families and which one Strobe uses, the Game Mode LAN transport behind the plugin's Lovense bridge, pattern design, toy discovery, ports-as-config, and the full contract tables in references/API-REFERENCE.md. Use when building, reviewing, or debugging any Lovense integration for Strobe, or for any question about what the Lovense APIs can and cannot do.",
- "version": "dd93a8c4cda8",
- "content_sha256": "dd93a8c4cda8d2ca011f579269b12dd65a0cfad61cbf3e3378f2644c70ffcc10",
- "content_bytes": 15036,
+ "version": "4093637821a3",
+ "content_sha256": "4093637821a3eb6540e11c3b837bf0722d7db5c18fee08f379819d8454142155",
+ "content_bytes": 7943,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch); frontmatter carried NO content_label at the 2026-12-14 content-sync census — classified 2026-12-14 by the unlabelled-residual lane from SKILL.md content (see audit record)",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "dd93a8c4cda8",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

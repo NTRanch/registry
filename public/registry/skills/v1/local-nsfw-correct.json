@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-correct",
+ "dir_name": "local-nsfw-correct",
+ "home": "custom-skills",
+ "description": "Turn a repeated NSFW production failure into an enforcement, not another lesson paragraph: mine lane records and Owner verdicts for mistake classes (a class counts at two occurrences), fix each class at the highest layer of the NSFW enforcement stack that can hold it — frozen-spec schema field, bespoke/gate validator, verdict-battery criterion, owning-skill checklist, prose last — and prove every new check fails on a real past artefact before it counts. Trigger when an NSFW scene, face, voice, or build fails the same way twice, when the Owner rejects two deliveries for the same shape of defect, or when a cure lane closes with a lesson nobody enforced.",
+ "version": "c94be9e15a68",
+ "content_sha256": "c94be9e15a68d6d0be3f692be0287c483bc51b397cf17563025467fb0d976c70",
+ "content_bytes": 6234,
+ "content_label": "nsfw",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-18 under Pax ruling 4 of 2026-12-17 — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

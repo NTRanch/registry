@@ -1,0 +1,68 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "The seat",
+   "Weights gate — before ANY load, every time weights change.",
+   "The deterministic harness. scripts/demucs_harness.py --weights gated safetensors --input wav/ogg 44.1 kHz --outdir dir --device cpu|cuda:0",
+   "What the numbers said (proof of record). Synthetic control (four synthesised stems mixed by exact summation — ground truth known bit-for-bit; 44.1 kHz stereo, 24 s), gain-fit SDR…",
+   "Product shapes",
+   "Standing law for this seat",
+   "Skill-trust. Record the outcome at lane close via ~/workspace/bin/skill-trust.py record (self-reported unless independently gated)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "d35de6976aed0988f8d43555eaf8a41ab442329f7ab48d4977db5092a344f49e",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:182",
+    "text": "`~/workspace/bin/skill-trust.py record` (self-reported unless"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 2,
+   "fail": 5,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Needs a GPU model run, and none was made for this page."
+ }
+}

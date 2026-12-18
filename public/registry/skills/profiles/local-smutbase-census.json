@@ -1,0 +1,70 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. When to use, when not",
+   "2. Program shape — two phases, never merged.",
+   "3. The UUID law — the failure this skill exists to prevent. History, stated so it is never repeated:",
+   "4. Phase 2 record shape. Per project, exactly these fields:",
+   "5. Access discipline",
+   "6. Fetch law — byte-exact or it did not arrive. General law, proven on the danbooru atlas and binding on any later acquisition fetch connected with this census:",
+   "7. After dereference — screening and tiering are local",
+   "8. The .blend intake census (acquired files only)."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "4e0a5d26aaec357d034265196611d664d6cfa8362b9932461b8ef61658043012",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:170",
+    "text": "python3 ~/workspace/custom-connectors/custom.blender/bin/blender_tools.py blend-census <primo-path>"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

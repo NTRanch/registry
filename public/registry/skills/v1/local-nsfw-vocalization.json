@@ -1,0 +1,16 @@
+{
+ "name": "local-nsfw-vocalization",
+ "dir_name": "local-nsfw-vocalization",
+ "home": "custom-skills",
+ "description": "Stage an adult-lane character's voice and scene SFX on the shared S0–S4 scale (composed, warming, aroused, peak, afterglow) that also drives her face and rig: the vox.* sound catalogue (49 entries: breath, gasp, moan, orgasm, afterglow, edge, affect, verbal) and the sfx.* bank (35 entries) under stage coverage, the vocal-profile tuning curves (pitch centre, register, breathiness, tempo law, intensity curve, crest type) applied as delivery deltas, the locked render protocol, and the six vox × sfx layering rules. Use when staging vocalization for a Strobe, Torogao, Hands-On, or MoonDeep scene, authoring vox cues or SFX stage curves, or building a character's vocalization library. Voice lock and admission live in local-voice-pipeline; faces in local-nsfw-face-states. Trigger keywords: vocalization, vox, moan staging, stage-graded vocal, SFX stage curves, vocal profile, intensity curve.",
+ "version": "f54dac834b2d",
+ "content_sha256": "f54dac834b2da01c0d54b1c537ad5ead49c9babf0bde4dafc202013c875f0e8a",
+ "content_bytes": 3409,
+ "content_label": "nsfw-pure",
+ "provenance": "custom-skills tree (hatch); joined 2026-12-18 under Pax ruling 4 of 2026-12-17 — frontmatter content_label of record",
+ "verification": {
+  "status": "well-formed",
+  "issues": []
+ },
+ "history": []
+}

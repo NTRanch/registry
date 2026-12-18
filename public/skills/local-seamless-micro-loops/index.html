@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-seamless-micro-loops - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-seamless-micro-loops</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the seamless micro-loop grammar measured by WS1 family B2-2: a short locked-camera loop (2.9–10.0 s) built from one continuous micro-cycle — a 3-frame local period at…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 9f110bb44e85, 5163 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the seamless micro-loop grammar measured by WS1 family B2-2: a short locked-camera loop (2.9–10.0 s) built from one continuous micro-cycle — a 3-frame local period at every measured frame rate — with every frame unique, no holds, and construction-level closure (seam MAE 0.212–1.938 on the 96 px measure). Silent. Use when a piece must loop invisibly at small scale. Trigger keywords: seamless loop, micro-loop, loop closure, 3-frame period, B2-2.</p>
+<h2>When to use it</h2>
+<p>Use when a piece must loop invisibly at small scale. Trigger keywords: seamless loop, micro-loop, loop closure, 3-frame period, B2-2.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Define the micro-cycle first: a 3-frame phase unit at the delivery rate.</li>
+<li>Close by construction. The timeline&#x27;s terminal state is the opening state: author the loop as a cycle in the scene spec (D-1397), never as a span with a fade or a cut at the seam.</li>
+<li>No holds, no duplicates. Every delivered frame differs from its neighbour; if a passage wants stillness, express it as near-zero phase amplitude, not a repeated frame.</li>
+<li>Lock the camera. No travel, no reframing; the field is fixed for the whole loop.</li>
+<li>Compose on one field. A single field colour takes the frame edges (family reference: ≥ 99.8% of edge pixels in two members); keep the palette small and the line register light…</li>
+<li>Length: 3–10 s of cycle phases; longer spans are the same cycle sustained, not new material.</li>
+<li>Freeze and double-render.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Clean-room: measured grammar and method only.</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>9f110bb44e850eb84db7b58fb03ac783a659f981210dc47cdb539d2b2dd16179</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-seamless-micro-loops.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

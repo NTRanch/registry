@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Set the clock: a 3-frame local cycle at the delivery rate (or declare the one-shot exception: no cycle, continuous cadence only).",
+   "Forbid holds in the spec: every frame changes; the hold-run count is a gate metric (target 0–4 per piece, none structural). Stillness, if wanted, is another family's grammar.",
+   "Declare the structure: exact/near loop (author the terminal state as the opening state), one-shot (terminal state free), or image-timed GIF structure (working delays + scored long…",
+   "Beats are amplitude, not pauses: the principal beat is the largest state change inside continuous motion (corpus luma peaks 4.104–57.206).",
+   "Sound by declaration: dense onset field in neemu cue form, sparse commentary, no stream, or a declared null track.",
+   "Camera locked.",
+   "Freeze the spec and double-render."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "c9ef3dfe394bfb53525b3bc59f0d8e968cb4acb5b90dc32e28654d2cb00cfaac",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

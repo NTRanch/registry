@@ -1,0 +1,65 @@
+{
+ "category": {
+  "primary": "animation-grammar",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Author the loop as a cycle from frame 0: in the scene spec (D-1397), the terminal state is the opening state — same configuration, same phase for every secondary cycle.",
+   "Block the arc as returning phrases: accent beats are excursions; each phrase's exit configuration is the next phrase's entry, and the final phrase's exit is the opening…",
+   "Give the span an internal long cycle (corpus reference ~6 s) so sub-phrases breathe at loop scale.",
+   "No seam devices: no fade, dip, or cut at the boundary; if the render needs one, the construction has failed.",
+   "Verify at the measure: decode first and last states; seam MAE on the 96 px gray raster must land at measurement precision (target ≤ 0.01; corpus 0.003), and the endpoint must be…",
+   "Audio separately: score the track as a one-shot field unless an audio loop is separately constructed and measured.",
+   "Freeze and double-render — for a loop, render two consecutive iterations and verify the seam inside the render, not just the spec."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "f2de74360918278501b21e1d891421048051216578b7e3f094b185521a7bc169",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "Clean-room: measured grammar and method only.",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 5,
+   "fail": 5,
+   "skip": 1,
+   "failed": [
+    "source-named",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its result is a finished animation. No piece was made with the skill for this page."
+ }
+}

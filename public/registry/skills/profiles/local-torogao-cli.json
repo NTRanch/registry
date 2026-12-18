@@ -1,0 +1,73 @@
+{
+ "category": {
+  "primary": "game-engines-makers",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "Manifest verbs: decide → apply → op-log. Authoring mutations (torogao-author) flow through one pipeline: decide() returns a verdict, apply runs only on Verdict::Apply, and every…",
+   "Format and canon-gap",
+   "Edit broker. torogao-edit-broker is the one primo service owning the ComfyUI edit queue (Torogao owns NSFW ComfyUI workflows): lanes submit jobs and poll instead of racing waiter…",
+   "render3d rung gates. torogao-render3d is the in-engine 3D renderer programme (gap analysis: docs/GAP-ANALYSIS.md, D-1213; bar = Laplace3D).",
+   "Mobile bake-off. Five crates: torogao-mobile-core, -rig, -facade, -slint, -gpui.",
+   "Release / version sync (known scatter — handle explicitly).",
+   "Install of record (/opt) — 2026-12-08. The surface of record is the /opt install on primo: /opt/torogao/bin/torogao (sha256 f9045a7f…), version 0.6.0, built from torogao-land main…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "903595f583d6c9640ad05c72abde3fb3376e4f7904e30d57a712fe9e59c7d79c",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 1,
+   "fail": 6,
+   "skip": 4,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "file": "local-torogao-cli.gif",
+  "poster": "local-torogao-cli.webp",
+  "bytes": 38656,
+  "sha256": "f1a7da2dbae4382b00134774b0e8caed8920ed72f8b6c10469b7a4a76da16788",
+  "seconds": 6.5,
+  "recorded": "2026-12-17",
+  "caption": "The validator listing what is wrong with a broken conversation graph.",
+  "network": false
+ }
+}

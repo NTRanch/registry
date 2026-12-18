@@ -3,14 +3,19 @@
  "dir_name": "local-pixel-art-micro-loops",
  "home": "custom-skills",
  "description": "Author original animation in the pixel-art micro-loop grammar admitted at the stage-3 walk (2026-11-23) as family N-2: silent pixel-art loops at low delivery rates (founding 9–17 fps), every frame unique, exact repeats 0, still runs ≤ 1, spans 0.7–20 s — micro-motion (breathing, idle shifts) on a pixel field. Admitted by medium at the walk's eye pass, not by envelope alone. Use for companion/NPC pixel idle loops. Trigger keywords: pixel art, micro-loop, idle loop, low fps loop, N-2.",
- "version": "93f5bb01f3cf",
- "content_sha256": "93f5bb01f3cfd1f77c84ba2d9a48da3c25d071964599ea4ade4cb73e60f57308",
- "content_bytes": 8019,
+ "version": "56f44948f653",
+ "content_sha256": "56f44948f65328d007e39c447f2f15276fb51e79ccb4ec12fa58e2ec829dec90",
+ "content_bytes": 4828,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "93f5bb01f3cf",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

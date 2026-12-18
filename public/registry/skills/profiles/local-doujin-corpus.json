@@ -1,0 +1,70 @@
+{
+ "category": {
+  "primary": "corpus-research",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "neemu_register_work — §1/§5 intake: register the work (media hashed; idempotent by content hash). A Tier T claim requires rights evidence in the call.",
+   "neemu_validate_ingest — validate-first pre-flight; mints the PreflightRecord every extraction tool requires as preflight_id.",
+   "neemu_screen_work — §3: record the screen determination (evidence-based, fail-closed; a blocklist hit, any risk flag, or no positive adult evidence excludes, reason recorded).",
+   "Extraction (§4, cleared works only; every call takes work_id + preflight_id): neemu_segment_scene (deterministic scenes; read-only), neemu_extract_faces (→ EXPRESSIONS.md…",
+   "Voice lane: neemu_assess_voice_clonability (two-axis verdict — rights via a complete structured ConsentArtifact, plus technical sufficiency), neemu_derive_voice (a NEW estate…",
+   "Reads and export: neemu_list_records (bounded, paginated; gate records stay listable on excluded works — the refusal trail — while extraction kinds on a non-cleared work refuse)…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "76b2076cbab10058382967042f2dd0efb98a09a98e105570aa7d3c6d87084b57",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:69",
+    "text": "estate Danbooru connector's credential mechanism, paced at one"
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 6,
+   "skip": 2,
+   "failed": [
+    "source-named",
+    "adaptation-basis-stated",
+    "validation-note",
+    "bloch-label",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

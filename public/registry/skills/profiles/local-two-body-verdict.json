@@ -1,0 +1,66 @@
+{
+ "category": {
+  "primary": "measurement-gates",
+  "secondary": [
+   "animation-production"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Pose — G-2 state selection/blending, motion-clip/2 evaluation of both rigs.",
+   "Measure — every declared pair's anchor distance, plus whole-body interpenetration under the governing instrument (see the instrument reference).",
+   "Classify — every inside vertex is exactly one of authored (declared zone, within band), unexplained (anything else), or shell (hair/garment: counted, never classified).",
+   "Correct — the bounded hierarchy below; each step re-measured before the next is attempted.",
+   "Emit — an offset document (per-frame root offsets + IK goal adjustments, staging-consumable, frozen with its own hash) and the contact-event trace."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "854d8f11d65efeb78563104d4f492f600ab848e41feeb6f8df0363ec0bff0799",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 2,
+   "fail": 6,
+   "skip": 3,
+   "failed": [
+    "source-named",
+    "licence-stated",
+    "adaptation-basis-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

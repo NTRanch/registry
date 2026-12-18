@@ -1,0 +1,69 @@
+{
+ "category": {
+  "primary": "nsfw-lane",
+  "secondary": [
+   "game-titles"
+  ],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Inventory. Sizes, file census, model files, and every license/readme/credits file in the pack.",
+   "Read the license in full — PDF terms via pdftotext, never the store-page summary.",
+   "Technical inspection (only after 1–2). Blender headless dumps: armatures + bone names/count, per-mesh verts/tris, shape keys, actions, images/materials.",
+   "Verdict on the scale below, written into VERDICTS.md with the evidence (counts, license quotes, hashes).",
+   "Stage the clean. Hardlink tree into screened/, write ATTRIBUTION.txt from the license's own words, generate INDEX.tsv (find -printf '%s\\t%p')."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "a560aa56d8f29ea890dcb52dca32ab2f1b87a3114f6273ad68a638270ef048b7",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:149",
+    "text": "only audit rule explicitly denies `Bash(git push:*)`) and"
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "partial",
+   "pass": 3,
+   "fail": 6,
+   "skip": 2,
+   "failed": [
+    "source-named",
+    "adaptation-basis-stated",
+    "study-marker-where-forbidden",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

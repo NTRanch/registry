@@ -3,14 +3,19 @@
  "dir_name": "local-held-composition-2d",
  "home": "custom-skills",
  "description": "Author original animation in the held-composition 2D grammar measured by WS1 walk family W-7: one drawn composition is never replaced — the entire motion budget goes to small-amplitude secondary cycles (breathing, hair, cloth, blink) layered over the held drawing, at spans from a 9.2 s single- illustration piece to a 115.9 s slow build on one keypose family. Admitted standalone; the Owner explicitly declined merging it into the pose-cadence family. Trigger keywords: held composition, single illustration, secondary cycles, layered cycles, slow push-in, W-7.",
- "version": "e079dbe1005f",
- "content_sha256": "e079dbe1005f9e8c24ab2512f2ba9ff73ccbf374b4ebbcbfbb6b352221fef75e",
- "content_bytes": 10883,
+ "version": "10c263146067",
+ "content_sha256": "10c26314606739b8abe9b3d8ebe62a32a9022cbc8fea941130727b6510ad7aa9",
+ "content_bytes": 8562,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "e079dbe1005f",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

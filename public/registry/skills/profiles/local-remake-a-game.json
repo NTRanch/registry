@@ -1,0 +1,68 @@
+{
+ "category": {
+  "primary": "fathom-re",
+  "secondary": [],
+  "source": "taxonomy"
+ },
+ "steps": {
+  "kind": "sections",
+  "items": [
+   "1. Population sort. Find the title in the census and verify its rung yourself — records drift, and no rung is ever rounded up.",
+   "1a. Premise-only entry mode (amendment vi, 2026-12-02).",
+   "2. Run record setup (R0)",
+   "3. Spec assembly. Grade vocabulary MEASURED > DERIVED > REVIEW; every number cites its artifact (D-713); UNKNOWNs go in a register, never filled.",
+   "3a. Fathom disassembly — mandatory rung (D-1587).",
+   "3b. Adaptation tranche — from extraction to a named first tranche.",
+   "4. Translation inventory. Produce the D-1560 manifest (id, source text, detected language among zh/ja/ko/es/ar/it + English passthrough, direction, English translation, provenance).",
+   "5. Oracle construction. The parity checklist + D-1097 obligations ledger are authored and frozen before build work (run stage R3): checklist from the measured spec (study targets)…"
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "9f06dd696512a127df4ea49a19d85325272408b7dacb4927cd619cd65fba477d",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": true,
+    "count": 1,
+    "at": "SKILL.md:216",
+    "text": "row lists `godot 3`), but neither fathom nor"
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 4,
+   "fail": 4,
+   "skip": 3,
+   "failed": [
+    "licence-stated",
+    "validation-note",
+    "links-resolve",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "This skill is instructions for an agent and ships nothing that runs by itself. Showing it work needs a recorded agent session, and none has been made."
+ }
+}

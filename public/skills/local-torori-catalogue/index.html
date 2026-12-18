@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-torori-catalogue - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-torori-catalogue</h1>
+<ul class="tags"><li><a href="/skills/category/corpus-research/">Corpus and research</a></li></ul>
+<p>Operate torori&#x27;s catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: 114-entry catalogue, governed status state machine (torori_catalogue_search / _get / _stats / _transition)…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">Has a demo</span></p>
+<p class="dim">Version 90521d8253d8, 20715 bytes, labelled nsfw.</p>
+<h2>What it does</h2>
+<p>Operate torori&#x27;s catalogue, trigger pair, cue-bundle, DSP SFX and Route C comp workflows: 114-entry catalogue, governed status state machine (torori_catalogue_search / _get / _stats / _transition), GAP5 trigger pair validation against rules R1–R7 and battery V1–V8 with torori_pair_validate, cue-bundle ingest from neemu (torori_bundle_validate / _ingest / _list — quarantine-copy, validate, promote, idempotent on hash), deterministic DSP SFX rendering (torori_sfx_render, BIT-EXACT instruments), and Route C comp assembly under §4.3 ship gate (torori_comp_assemble, NO-SHIP semantics). Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.</p>
+<h2>When to use it</h2>
+<p>Use when validating a trigger pair, ingesting a cue bundle, moving a catalogue entry through statuses, rendering an SFX cue, or assembling a comp. Trigger keywords: torori catalogue, torori_pair_validate, validate a trigger pair, trigger pair validation, GAP5 TriggerPair, cue bundle, ingest a cue bundle, torori_bundle_ingest, torori_sfx_render, torori_comp_assemble, Route C comp, §4.3 ship gate.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Quarantine-copy — the source is copied into quarantine first; nothing validates in place.</li>
+<li>Schema version (BUNDLE_SCHEMA_VERSION 1).</li>
+<li>Content hashes — every named asset against its manifest.</li>
+<li>Provenance-chain completeness.</li>
+<li>Tier-stamp consistency.</li>
+<li>target_voice resolution against the voice registry.</li>
+<li>Pairs V1–V8 — any pair records in the bundle pass the full §2 battery.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<figure>
+<details>
+<summary><img class="poster" src="/registry/skills/demos/local-torori-catalogue.webp" alt="The last frame of the recording" width="960" height="600" loading="lazy">Play the recording (46 KB)</summary>
+<img src="/registry/skills/demos/local-torori-catalogue.gif" alt="Terminal recording. The catalogue&#x27;s status in a fresh sandbox, then one plain impact sound rendered by the built-in synth." width="960" height="600" loading="lazy">
+</details>
+<figcaption class="dim">The catalogue&#x27;s status in a fresh sandbox, then one plain impact sound rendered by the built-in synth. Recorded 2026-12-17 in a sandbox with no account signed in.</figcaption>
+</figure>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>1 passed, 6 failed, 4 could not be judged. Failed: source-named, licence-stated, adaptation-basis-stated, validation-note, links-resolve, record-reference.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>90521d8253d86de594a99a141fa9e6e1ead9e5bab1bd9a05070bff8ad80f7ac5</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Found, 1 line. SKILL.md:384: <code>`~/workspace/bin/skill-trust.py record` (self-reported unless</code></td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-torori-catalogue.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

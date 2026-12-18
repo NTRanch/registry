@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>local-image-chain-sequences - NTRanch skills</title>
+<link rel="stylesheet" href="/skills/skills.css">
+</head>
+<body>
+<main>
+<p><a href="/skills/">All skills</a></p>
+<h1>local-image-chain-sequences</h1>
+<ul class="tags"><li><a href="/skills/category/animation-grammar/">Animation grammar</a></li></ul>
+<p>Author original animation in the image-chain grammar measured by WS1 family B2-1: no raster cadence at all — a discrete ordered set of images whose beats are image-to-image cuts, with timing carried…</p>
+<p><span class="badge">Unaudited</span> <span class="dim">No demo</span></p>
+<p class="dim">Version 467adb601eeb, 6247 bytes, labelled nsfw-pure.</p>
+<h2>What it does</h2>
+<p>Author original animation in the image-chain grammar measured by WS1 family B2-1: no raster cadence at all — a discrete ordered set of images whose beats are image-to-image cuts, with timing carried entirely by a per-image exposure table (holds are whole images). Chains run 8–148 images; some close exactly on their opening image, some deliberately do not. Silent. Use when authoring or reviewing ugoira/GIF image-chain pieces where the exposure table is the timing. Trigger keywords: image chain, ugoira, per-image exposure, image-to-image cuts, exposure table, B2-1.</p>
+<h2>When to use it</h2>
+<p>Use when authoring or reviewing ugoira/GIF image-chain pieces where the exposure table is the timing. Trigger keywords: image chain, ugoira, per-image exposure, image-to-image cuts, exposure table, B2-1.</p>
+<h2 id="steps">Main instructions</h2>
+<p class="dim">Taken from the skill's own text and shortened.</p>
+<ol>
+<li>Author the image bank first. Discrete images in a fixed order; each must be a deliberate pose/state, because the cut is the beat. Count the bank (family range 8–148 images).</li>
+<li>Write the exposure table. One exposure per image, in the scene spec (D-1397): working images in the tens-to-hundreds of ms; structural images (opening, principal beat, closing) at…</li>
+<li>Declare closure. Exact return to the opening image, near return, or open chain. If it closes, the last image&#x27;s exposure is part of the loop&#x27;s rhythm.</li>
+<li>Optionally mark a sub-chain cycle in image indices (family reference: 11 images) for a recurring passage; verify by autocorrelation over image indices, not seconds.</li>
+<li>Register the frames. Keep the frame locked or reframe by ≤ ~2 px between images; check registration visually across the principal beat.</li>
+<li>Field and line. One field colour framing the subject where the composition wants it; hard-edged shading; line register 1–4 px median dark runs.</li>
+<li>Freeze the spec (images + table) and double-render.</li>
+</ol>
+<h2 id="demo">Demo</h2>
+<p>There is no recording for this skill. Its result is a finished animation. No piece was made with the skill for this page. The instructions above are the written walkthrough.</p>
+<h2 id="audit">Audit</h2>
+<p>Unaudited. No review of this version is on record. The checks below are automated.</p>
+<table>
+<tr><th scope="row">Last reviewed</th><td>Never</td></tr>
+<tr><th scope="row">Format check</th><td>well-formed, 2026-12-17</td></tr>
+<tr><th scope="row">Source and licence check</th><td>2 passed, 6 failed, 3 could not be judged. Failed: source-named, licence-stated, validation-note, bloch-label, links-resolve, record-reference. The checker does not know the nsfw-pure label yet, which is why bloch-label fails.</td></tr>
+<tr><th scope="row">Author</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">Projects it cites</th><td>None</td></tr>
+<tr><th scope="row">How it was adapted</th><td>Clean-room: measured grammar and method only; no source images reproduced.</td></tr>
+<tr><th scope="row">Licence</th><td>Not stated in the skill</td></tr>
+<tr><th scope="row">SKILL.md SHA-256</th><td><code>467adb601eeb6ec345ddeba56b071e9a7aa60af154a91b1ece4f1aa87d6e16da</code></td></tr>
+<tr><th scope="row">Uses the network</th><td>Not found</td></tr>
+<tr><th scope="row">Runs commands</th><td>Not found</td></tr>
+<tr><th scope="row">Mentions credentials</th><td>Not found</td></tr>
+<tr><th scope="row">Installs software</th><td>Not found</td></tr>
+</table>
+<p class="dim">The last four rows come from a text search of the skill's SKILL.md and scripts, showing the first matching line. “Not found” means the search matched nothing, which is not proof that the skill is safe.</p>
+<h2>Get the record</h2>
+<pre><code>torsocks curl -fsS http://ADDRESS/registry/skills/profiles/local-image-chain-sequences.json</code></pre>
+<p>Replace ADDRESS with this site's onion address. This fetches the facts on this page as JSON. The skill's own files are not published.</p>
+</main>
+</body>
+</html>

@@ -2,15 +2,20 @@
  "name": "local-3d-scene-authoring",
  "dir_name": "local-3d-scene-authoring",
  "home": "custom-skills",
- "description": "Author 3D scenes/games clean-room in the Hypno Worker / Papakatsu manner: study a reference build's scene architecture at mechanism level (UnityPy census of serialized scenes — composition, lighting rigs, cameras, character staging, UI overlay — mechanisms only, nothing ships from the reference), then compose a scene as a scene-3d/1 document (hierarchical nodes: piece / character / light / camera / anchor; named lighting group; one active camera), light it with a baked-style base plus a grouped practical point/spot rig, stage characters as data-composed models spawned at anchors (never hand-placed), overlay the 2D UI grammar over the 3D frame, and gate on a twin-run hash-equal rendered proof frame. Engine surface: torogao-render3d (scene3d.rs, scene3d-still bin). Maker surface: ardor group 22 scene_build_* tools + MCP Tasks jobs, scaffolds (staging-lounge, tutorial-overlay), boudoir pattern templates for the five recurring scene shapes. Use when building, reviewing, or extending a 3D scene, a 3D title's presentation, or the estate's 3D scene capability. Trigger keywords: 3d scene, scene-3d/1, scene_build, scene3d-still, staging lounge, tutorial overlay, practical lights, portrait capture rig, additive environment, clean-room scene, Hypno Worker manner.",
- "version": "6839bfa77a63",
- "content_sha256": "6839bfa77a637c82344651e843d99fecf24653e0b6cc0028687656afecd2e9f5",
- "content_bytes": 9986,
+ "description": "Author 3D scenes/games, Hypno Worker / Papakatsu manner: study reference architecture (UnityPy serialized-scene census: composition/lighting rigs/cameras/character staging/UI overlay; mechanisms only, nothing ships), then compose scene-3d/1 (nodes piece/character/light/camera/anchor; named lighting group; one active camera), light: baked-style base + practical point/spot rig, stage data-composed characters at anchors (never hand-placed), overlay 2D UI grammar, gate on twin-run hash-equal proof frame. Engine: torogao-render3d (scene3d.rs, scene3d-still). Maker: ardor group 22 scene_build_* + MCP Tasks jobs; scaffolds staging-lounge/tutorial-overlay; boudoir templates, 5 recurring scene shapes. Use: build/review/extend 3D scenes, 3D title presentation, estate 3D scene capability. Trigger keywords: 3d scene, scene-3d/1, scene_build, scene3d-still, staging lounge, tutorial overlay, practical lights, portrait capture rig, additive environment, clean-room scene, Hypno Worker manner.",
+ "version": "f19e4798f1cd",
+ "content_sha256": "f19e4798f1cd0d8921f0f7e3ee659ccc2560567e1916bcc89194979df9cfc8db",
+ "content_bytes": 9693,
  "content_label": "nsfw",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "6839bfa77a63",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }

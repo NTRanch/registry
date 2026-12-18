@@ -1,0 +1,62 @@
+{
+ "category": {
+  "primary": "media-generation",
+  "secondary": [
+   "nsfw-lane"
+  ],
+  "source": "registry"
+ },
+ "steps": {
+  "kind": "steps",
+  "items": [
+   "Model snapshot present at its pinned revision, hash-checked.",
+   "Runtime importable in the env that will run (name the import).",
+   "Output seat exists and is writable by the lane.",
+   "Environment pins (model, snapshot, seed, sampling, env versions) written into the sitting's record before generation — the November provenance gap is the counterexample."
+  ]
+ },
+ "audit": {
+  "format": {
+   "status": "well-formed",
+   "issues": []
+  },
+  "format_checked": "2026-12-17",
+  "skill_md_sha256": "e55239b4ae5a40b16ad192582fecfb88b84ad7fba5039be3d846dff465bdf25d",
+  "provenance": {
+   "author": "",
+   "upstream": [],
+   "basis": "",
+   "licence": ""
+  },
+  "flags": {
+   "network": {
+    "found": false
+   },
+   "shell": {
+    "found": false
+   },
+   "credentials": {
+    "found": false
+   },
+   "installs": {
+    "found": false
+   }
+  },
+  "adapt": {
+   "verdict": "not-yet",
+   "pass": 7,
+   "fail": 3,
+   "skip": 1,
+   "failed": [
+    "adaptation-basis-stated",
+    "attribution-present",
+    "record-reference"
+   ]
+  },
+  "review": null,
+  "status": "unaudited"
+ },
+ "demo": {
+  "none": "Its output is explicit, so it was not recorded."
+ }
+}

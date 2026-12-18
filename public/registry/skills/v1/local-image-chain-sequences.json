@@ -3,14 +3,19 @@
  "dir_name": "local-image-chain-sequences",
  "home": "custom-skills",
  "description": "Author original animation in the image-chain grammar measured by WS1 family B2-1: no raster cadence at all — a discrete ordered set of images whose beats are image-to-image cuts, with timing carried entirely by a per-image exposure table (holds are whole images). Chains run 8–148 images; some close exactly on their opening image, some deliberately do not. Silent. Use when authoring or reviewing ugoira/GIF image-chain pieces where the exposure table is the timing. Trigger keywords: image chain, ugoira, per-image exposure, image-to-image cuts, exposure table, B2-1.",
- "version": "43e15d4165bc",
- "content_sha256": "43e15d4165bc36ea17b0625c99368464a4276a5464d62a2c959ee65e6e45af4e",
- "content_bytes": 8880,
+ "version": "467adb601eeb",
+ "content_sha256": "467adb601eeb6ec345ddeba56b071e9a7aa60af154a91b1ece4f1aa87d6e16da",
+ "content_bytes": 6247,
  "content_label": "nsfw-pure",
  "provenance": "custom-skills tree (hatch), mirrored to primo by the 2026-12-14 agent content sync",
  "verification": {
   "status": "well-formed",
   "issues": []
  },
- "history": []
+ "history": [
+  {
+   "version": "43e15d4165bc",
+   "snapshot_date": "2026-12-17T03:20:02Z"
+  }
+ ]
 }
