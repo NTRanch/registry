@@ -117,6 +117,7 @@ def main():
     shutil.rmtree(pages, ignore_errors=True)
     for rel, data in skill_pages.render(skills, profiles).items():
         write(os.path.join(pages, rel), data)
+    write(os.path.join(ROOT, "public", "llms.txt"), skill_pages.llms(ROOT))
 
     # Tooling index (ntranch-tooling-index/1) — the lane's tooling
     # layer beside the skills layer, generated from its own snapshot

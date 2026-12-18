@@ -88,6 +88,18 @@ with tempfile.TemporaryDirectory() as tmp:
         check(verify()[0] != 0, "verifier catches: " + label)
     with open(path, "w", encoding="utf-8") as f:
         f.write(good)
+    path = os.path.join(tmp, "public", "llms.txt")
+    good = open(path, encoding="utf-8").read()
+    entry = next(x for x in good.splitlines() if x.startswith(f"- [{slug}]("))
+    for label, bad in (("llms entry missing", good.replace(entry + "\n", "", 1)),
+                       ("llms entry twice", good.replace(entry, entry + "\n" + entry, 1)),
+                       ("llms neighbour that is not listed", good.replace("Not for: ", "Not for: x (`no-such-skill`); ", 1)),
+                       ("llms link to another site", good + "- [x](https://example.com/)\n")):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(bad)
+        check(verify()[0] != 0, "verifier catches: " + label)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(good)
     shutil.rmtree(os.path.join(site, slug))
     check(verify()[0] != 0, "verifier catches: missing page")
 

@@ -1,0 +1,179 @@
+{
+ "format": "skill-llms-notes/1",
+ "note": "Hand-written decisions behind the skills part of llms.txt. scopes: what a skill is for, in one phrase, printed on its neighbours. Neighbours themselves are found by scripts/skill_llms.py. A gap is checked: none of its absent terms may appear in a listed skill.",
+ "added_pairs": [
+  [
+   "ache-haptics",
+   "local-lovense-api"
+  ],
+  [
+   "local-ache",
+   "local-lovense-api"
+  ],
+  [
+   "local-cinematic-locked-3d",
+   "local-emissive-3d"
+  ],
+  [
+   "local-dialogue-ensemble-scenes",
+   "local-nsfw-dialogue"
+  ],
+  [
+   "local-game-localization",
+   "local-image-text-translation"
+  ],
+  [
+   "local-held-cel-animation",
+   "local-held-composition-2d"
+  ],
+  [
+   "local-house-style-3d-ensemble",
+   "local-multi-animator-3d-set"
+  ],
+  [
+   "local-hypno-technique",
+   "local-mesmer"
+  ],
+  [
+   "local-hypno-technique",
+   "local-nsfw-hypnosis-scenes"
+  ],
+  [
+   "local-moondeep",
+   "local-moondeep-animation"
+  ],
+  [
+   "local-nsfw-ahegao-scenes",
+   "local-nsfw-face-states"
+  ],
+  [
+   "local-nsfw-game-mechanics",
+   "local-remake-a-game"
+  ],
+  [
+   "local-nsfw-vocalization",
+   "local-nsfw-voice-direction"
+  ],
+  [
+   "local-nsfw-voice-direction",
+   "local-voice-pipeline"
+  ],
+  [
+   "local-opennsfw-library",
+   "local-torori-catalogue"
+  ],
+  [
+   "local-strobe-game",
+   "local-strobe-publish"
+  ]
+ ],
+ "rejected_pairs": [],
+ "scopes": {
+  "ache-haptics": "operating or developing ache, as the skill shipped in its repository (a near-duplicate)",
+  "ardor-name-clearance": "checking whether a title name is free to use",
+  "local-ache": "operating or developing ache, as the hand-maintained skill (a near-duplicate of the repository's own)",
+  "local-ardor": "operating or developing ardor as a whole",
+  "local-cinematic-locked-3d": "cinematic 3D from one locked low camera",
+  "local-dialogue-ensemble-scenes": "3D group scenes carried by speech and reactions",
+  "local-doujin-corpus": "building the hypnosis doujin corpus",
+  "local-emissive-3d": "glowing 3D motion in a dark setting",
+  "local-frame-exact-long-loop": "a long 3D scene whose last frame meets its first exactly",
+  "local-full-cadence-scenes": "continuous motion on a three-frame cycle",
+  "local-game-localization": "translating a whole shipped game",
+  "local-held-cel-animation": "scenes where the hold is normal and motion interrupts it",
+  "local-held-composition-2d": "one drawing that never changes, with small motion over it",
+  "local-house-style-3d-ensemble": "long one-shot 3D ensemble scenes in dressed interiors",
+  "local-hypno-technique": "authoring hypnosis audio",
+  "local-image-text-translation": "translating text drawn into images",
+  "local-long-cycle-full-cadence": "continuous motion on a cycle of up to about 1.4 seconds",
+  "local-lovense-api": "the Lovense interface that Strobe uses",
+  "local-mesmer": "operating the mesmer session server",
+  "local-moondeep": "building and gating MoonDeep",
+  "local-moondeep-animation": "animating MoonDeep's battles and interactions",
+  "local-multi-animator-3d-set": "one character carried across several separate 3D pieces",
+  "local-nsfw-ahegao-scenes": "climax face work for a scene",
+  "local-nsfw-dialogue": "writing and building the dialogue itself",
+  "local-nsfw-face-states": "naming and specifying adult face states",
+  "local-nsfw-game-mechanics": "rebuilding an adult game's mechanics from a studied source",
+  "local-nsfw-hypnosis-scenes": "building a hypnosis scene, session or title mechanic",
+  "local-nsfw-intimate-scenes": "authoring a two-body scene from contact to result",
+  "local-nsfw-kink-systems": "designing kink mechanics as game systems",
+  "local-nsfw-vocalization": "choosing voice and sound effects for each scene stage",
+  "local-nsfw-voice-direction": "directing one scene's voice performance",
+  "local-ntr-corpus": "admitting an item to the ntr corpus",
+  "local-opennsfw-library": "the licence terms and pulls of the OpenNSFW audio library",
+  "local-pixel-art-micro-loops": "short silent pixel-art loops",
+  "local-pixel-staging": "fixed pixel scenes that change in stages",
+  "local-remake-a-game": "rebuilding a whole game natively",
+  "local-seamless-micro-loops": "short locked-camera loops on a three-frame cycle",
+  "local-short-cycle-vignettes": "4 to 10 second sounded pieces built on one slow cycle",
+  "local-smooth-3d-interpolation": "real-time 3D with continuous motion and no drawn holds",
+  "local-strobe-asset-intake": "screening third-party models and packs for Strobe",
+  "local-strobe-game": "developing the Strobe game",
+  "local-strobe-publish": "preparing Strobe for stores",
+  "local-torogao-cli": "driving torogao from the command line or MCP",
+  "local-torogao-editor": "using the torogao editor app by hand",
+  "local-torori-catalogue": "working torori's own sound catalogue",
+  "local-tweened-puppet-loops": "short loops of rigged 2D puppets",
+  "local-two-body-verdict": "judging whether a two-body scene passes",
+  "local-voice-pipeline": "creating a cast member's voice",
+  "local-voiced-long-form-scenes": "voiced narrative scenes that do not loop"
+ },
+ "gaps": [
+  {
+   "need": "Running agents and lanes",
+   "evidence": "no skill in this registry is in the taxonomy's `agent-ops` category",
+   "empty_category": "agent-ops"
+  },
+  {
+   "need": "Neovim configuration and editor tooling",
+   "evidence": "no skill in this registry is in the taxonomy's `diver-nvim` category",
+   "empty_category": "diver-nvim"
+  },
+  {
+   "need": "Firebase",
+   "evidence": "no skill in this registry is in the taxonomy's `firebase-platform` category",
+   "empty_category": "firebase-platform"
+  },
+  {
+   "need": "Salesforce",
+   "evidence": "no skill in this registry is in the taxonomy's `salesforce` category",
+   "empty_category": "salesforce"
+  },
+  {
+   "need": "Security testing, cryptography and compliance",
+   "evidence": "no skill in this registry is in the taxonomy's `security-crypto` category",
+   "empty_category": "security-crypto"
+  },
+  {
+   "need": "The studio pipeline from concept to story closure",
+   "evidence": "no skill in this registry is in the taxonomy's `studio-pipeline` category",
+   "empty_category": "studio-pipeline"
+  },
+  {
+   "need": "Style guides for programming languages",
+   "evidence": "no skill in this registry is in the taxonomy's `tiger-style-languages` category",
+   "empty_category": "tiger-style-languages"
+  },
+  {
+   "need": "Interface motion",
+   "evidence": "no skill in this registry is in the taxonomy's `ui-motion` category",
+   "empty_category": "ui-motion"
+  },
+  {
+   "need": "Generating video from a text prompt",
+   "evidence": "`local-nsfw-content-generation` names this as a gap with no local route",
+   "absent": [
+    "text-to-video"
+   ]
+  },
+  {
+   "need": "Masked, region-exact inpainting of a generated canvas",
+   "evidence": "`local-nsfw-content-generation` names this as a gap",
+   "absent": [
+    "masked inpaint",
+    "region-exact"
+   ]
+  }
+ ]
+}

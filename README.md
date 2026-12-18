@@ -36,6 +36,9 @@ manifests and a live census, never asserted.
   - `public/registry/skills/v1/index.json` + one JSON per skill
   - `public/registry/skills/profiles/` one profile per skill, and
     `public/registry/skills/demos/` the recordings (300 KiB cap)
+  - `public/llms.txt` every skill, its neighbours and the known
+    gaps, for an agent choosing one; the hand-written half is
+    `registry/llms-notes.json`
   - `public/skills/` the human pages: an index with filters, one
     page per skill, one per category
   - `public/registry/tooling/v1/index.json` + one JSON per
@@ -52,6 +55,7 @@ manifests and a live census, never asserted.
 python3 scripts/generate.py   # regenerate public/ from registry/
 python3 scripts/verify.py     # prove public/ matches the snapshots
 python3 scripts/test_skill_pages.py   # proofs for the pages and their gates
+python3 scripts/test_skill_llms.py    # proofs for llms.txt
 ```
 
 Regeneration is deterministic; a snapshot change is the only

@@ -113,6 +113,33 @@ outside = [f for base, _, fs in os.walk(site) for f in fs
            if re.search(r'(?:href|src|action)="(?:[a-z]+:)?//', open(os.path.join(base, f), encoding="utf-8").read())]
 check(not outside, "no outside links", ", ".join(outside) or "every link stays on this surface")
 
+# llms.txt, read back by its own small parser.
+text = open(os.path.join(ROOT, "public", "llms.txt"), encoding="utf-8").read()
+blocks, section = {}, None
+repeats = []
+for line in text.splitlines():
+    if line.startswith("## "):
+        section, current = line[3:], None
+    m = re.match(r"- \[([a-z0-9-]+)\]\(/skills/([a-z0-9-]+)/\): When to use: (.+)$", line)
+    if m:
+        current = m[1]
+        repeats += [current] if current in blocks else []
+        blocks[current] = {"section": section, "slug": m[2], "lines": []}
+    elif section and section.startswith("Skills: ") and line.startswith("  - "):
+        blocks[current]["lines"].append(line[4:])
+check(sorted(blocks) == want and not repeats, "llms.txt entries", f"{len(blocks)} entries, {len(want)} in snapshot and pages")
+for e in skills["entries"]:
+    b, p = blocks.get(e["name"]), prof[e["name"]]
+    if b is None:
+        continue
+    ok = (b["slug"] == e["dir_name"] and b["section"] == "Skills: " + doc["categories"][p["category"]["primary"]]["name"]
+          and f"SKILL.md SHA-256: {e['content_sha256']}" in b["lines"]
+          and any(x.startswith("Install: `torsocks curl") and f"/{e['dir_name']}.json`" in x for x in b["lines"])
+          and all(n in blocks and n != e["name"] for x in b["lines"] if x.startswith("Not for: ")
+                  for n in re.findall(r"\(`([a-z0-9-]+)`\)", x)))
+    check(ok, "llms.txt " + e["name"], "section, link, hash, command and neighbours")
+check(not re.search(r"(?:https?:)?//(?!ADDRESS/)", text) and ".onion" not in text, "llms.txt links", "all on this site")
+
 tooling = json.load(open(os.path.join(ROOT, "registry", "tooling-snapshot.json")))
 tidx = json.load(open(os.path.join(pub, "tooling", "v1", "index.json")))
 check(sorted(m["slug"] for m in tidx["members"]) == sorted(e["slug"] for e in tooling["entries"]),

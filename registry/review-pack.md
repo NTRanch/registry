@@ -16,23 +16,27 @@ Both instruction sets together, without this file. Binary recordings count as fi
 | Path | Files | Added | Removed |
 |---|---|---|---|
 | `DESIGN.md` | 1 | 2 | 1 |
-| `README.md` | 1 | 11 | 0 |
+| `README.md` | 1 | 15 | 0 |
+| `public/llms.txt` | 1 | 353 | 0 |
 | `public/registry/` | 1 | 1 | 1 |
 | `public/registry/skills/demos/` | 20 | 0 | 0 |
 | `public/registry/skills/profiles/` | 78 | 5199 | 0 |
 | `public/registry/skills/v1/` | 51 | 997 | 251 |
 | `public/skills/` | 95 | 6007 | 0 |
 | `registry/category-review.md` | 1 | 46 | 0 |
+| `registry/llms-notes.json` | 1 | 179 | 0 |
 | `registry/skill-categories.json` | 1 | 512 | 0 |
 | `registry/skill-demos.json` | 1 | 177 | 0 |
 | `registry/skill-profiles.json` | 1 | 5264 | 0 |
 | `registry/skills-snapshot.json` | 1 | 478 | 171 |
 | `scripts/build-skill-profiles.py` | 1 | 298 | 0 |
-| `scripts/generate.py` | 1 | 48 | 3 |
-| `scripts/skill_pages.py` | 1 | 299 | 0 |
-| `scripts/test_skill_pages.py` | 1 | 95 | 0 |
-| `scripts/verify.py` | 1 | 52 | 1 |
-| **All** | 257 | 19486 | 428 |
+| `scripts/generate.py` | 1 | 49 | 3 |
+| `scripts/skill_llms.py` | 1 | 152 | 0 |
+| `scripts/skill_pages.py` | 1 | 322 | 0 |
+| `scripts/test_skill_llms.py` | 1 | 81 | 0 |
+| `scripts/test_skill_pages.py` | 1 | 107 | 0 |
+| `scripts/verify.py` | 1 | 79 | 1 |
+| **All** | 261 | 20318 | 428 |
 
 ## Failures that were there before
 
